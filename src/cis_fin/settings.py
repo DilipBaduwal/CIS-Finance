@@ -19,6 +19,7 @@ class Settings:
     extractor: str
     max_concurrent_ingestions: int
     ollama_base_url: str
+    ollama_embedding_base_url: str
     ollama_model: str
     ollama_embedding_model: str
     qdrant_collection: str
@@ -64,6 +65,7 @@ class Settings:
             extractor=configured("CIS_FIN_EXTRACTOR") or "docling",
             max_concurrent_ingestions=max_concurrent_ingestions,
             ollama_base_url=configured("OLLAMA_BASE_URL") or "http://127.0.0.1:11434",
+            ollama_embedding_base_url=configured("OLLAMA_EMBEDDING_BASE_URL") or configured("OLLAMA_BASE_URL") or "http://127.0.0.1:11434",
             ollama_model=configured("OLLAMA_MODEL") or "qwen3.5:9b",
             ollama_embedding_model=configured("OLLAMA_EMBEDDING_MODEL") or "nomic-embed-text:latest",
             qdrant_collection=qdrant_collection,

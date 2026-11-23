@@ -510,7 +510,7 @@ def index_document_chunks(
     if not settings.qdrant_url:
         raise VectorIndexError("Set QDRANT_URL before indexing vectors.")
     store = store or PostgresVectorStore(settings)
-    embedder = embedder or OllamaEmbedder(settings.ollama_base_url, settings.ollama_embedding_model)
+    embedder = embedder or OllamaEmbedder(settings.ollama_embedding_base_url, settings.ollama_embedding_model)
     qdrant = qdrant or QdrantRestClient(settings.qdrant_url, settings.qdrant_api_key)
     qdrant.ensure_collection(settings.qdrant_collection, EXPECTED_EMBEDDING_DIMENSIONS)
     total = 0

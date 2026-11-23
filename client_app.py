@@ -91,6 +91,19 @@ html, body, [data-testid="stAppViewContainer"], [data-testid="stHeader"] { backg
 .card b, .card strong, .card span, .card small, .section b, .section strong, .factor, .factor-value,
 [data-testid="stMarkdownContainer"] .card b, [data-testid="stMarkdownContainer"] .card span { color:#000000 !important; }
 .hero b, .hero strong, .hero span, .hero small { color:#ffffff !important; }
+/* Enforce the dark client palette consistently across Streamlit controls. */
+html, body, [data-testid="stApp"], [data-testid="stAppViewContainer"], [data-testid="stHeader"] { background:#0b1220 !important; color:#e5e7eb !important; }
+[data-testid="stAppViewContainer"] h1, [data-testid="stAppViewContainer"] h2, [data-testid="stAppViewContainer"] h3,
+[data-testid="stAppViewContainer"] p, [data-testid="stAppViewContainer"] label,
+[data-testid="stAppViewContainer"] .muted, [data-testid="stAppViewContainer"] strong, [data-testid="stAppViewContainer"] b { color:#e5e7eb !important; }
+.step, .card, .section { background:#111c2e !important; color:#e5e7eb !important; border-color:#263752 !important; }
+[data-testid="stTextInput"] input, [data-baseweb="select"] > div, [data-testid="stNumberInput"] input { background:#111c2e !important; color:#f3f4f6 !important; border-color:#3b4d6a !important; }
+[data-baseweb="select"] span, [data-baseweb="select"] input, [data-baseweb="select"] svg { color:#f3f4f6 !important; fill:#a8b3c7 !important; }
+[data-baseweb="popover"], [data-baseweb="popover"] > div, [data-baseweb="menu"], [role="listbox"], [role="option"] { background:#111c2e !important; color:#f3f4f6 !important; }
+[role="option"]:hover, [data-baseweb="menu"] li:hover { background:#2457d6 !important; color:#ffffff !important; }
+[data-testid="stAlert"] { background:#1b2738 !important; border-color:#3b4d6a !important; }
+[data-testid="stAlert"] p, [data-testid="stCaptionContainer"] p { color:#cbd5e1 !important; }
+.bar { background:#263752 !important; }
 </style>
 """, unsafe_allow_html=True)
 
@@ -421,10 +434,17 @@ else:
             st.caption("{} exported rows. AI and human-reviewed scores are separate; blank values mean that score has not been recorded.".format(len(export_rows)))
         except CompanyLookupError as exc:
             st.error(str(exc))
-    benchmark = find_benchmark(industry, year)
-    if benchmark and normalize_industry(industry) == "Healthcare":
+    custom_questions = []
+    if normalize_industry(industry) == "Healthcare":
         try:
             custom_questions = healthcare_custom_questions_from_database()
+        except Exception as exc:
+            st.warning("Healthcare TOE questions could not be loaded: {}".format(exc))
+    benchmark = find_benchmark(industry, year)
+    if custom_questions and not benchmark:
+        benchmark = {"industry": "Healthcare", "fiscal_year": normalize_fiscal_year(year), "themes": [], "companies": []}
+    if benchmark and normalize_industry(industry) == "Healthcare":
+        try:
             if custom_questions:
                 benchmark["themes"] = [
                     {
