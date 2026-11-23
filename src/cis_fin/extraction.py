@@ -1,5 +1,6 @@
 """Page-aware PDF extraction and deterministic streaming chunking."""
 
+import functools
 import hashlib
 import importlib.metadata
 import json
@@ -101,6 +102,46 @@ class PyMuPDFExtractor:
             return "unknown"
 
 
+@functools.lru_cache(maxsize=4)
+def _docling_converter(ocr: bool, cpu: bool):
+    """Build each Docling converter once per process; constructing one reloads every model."""
+    from docling.datamodel.accelerator_options import AcceleratorDevice, AcceleratorOptions
+    from docling.datamodel.base_models import InputFormat
+    from docling.datamodel.pipeline_options import PdfPipelineOptions
+    from docling.document_converter import DocumentConverter, PdfFormatOption
+
+    force_cpu = cpu or os.environ.get("CIS_FIN_DOCLING_DEVICE", "auto").strip().lower() == "cpu"
+    accelerator = AcceleratorOptions(
+        device=AcceleratorDevice.CPU if force_cpu else AcceleratorDevice.AUTO,
+        num_threads=max(4, min(12, (os.cpu_count() or 8) // 2)),
+    )
+    options = PdfPipelineOptions(
+        do_ocr=ocr,
+        accelerator_options=accelerator,
+        table_batch_size=int(os.environ.get("CIS_FIN_DOCLING_TABLE_BATCH_SIZE", "1")),
+        layout_batch_size=int(os.environ.get("CIS_FIN_DOCLING_LAYOUT_BATCH_SIZE", "1")),
+        ocr_batch_size=int(os.environ.get("CIS_FIN_DOCLING_OCR_BATCH_SIZE", "1")),
+    )
+    return DocumentConverter(format_options={InputFormat.PDF: PdfFormatOption(pipeline_options=options)})
+
+
+def _needs_ocr(path: Path, first_page: int, last_page: int) -> bool:
+    """OCR is very slow on CPU; skip it when the selected pages already carry a text layer."""
+    try:
+        import fitz
+
+        with fitz.open(str(path)) as document:
+            pages = list(range(first_page - 1, min(last_page, document.page_count)))
+            step = max(1, len(pages) // 10)
+            sample = pages[::step][:10]
+            if not sample:
+                return True
+            chars = sum(len(document[index].get_text().strip()) for index in sample)
+            return chars / len(sample) < 200
+    except Exception:
+        return True
+
+
 class DoclingExtractor:
     name = "docling"
 
@@ -111,10 +152,7 @@ class DoclingExtractor:
         page_end: Optional[int] = None,
     ) -> Iterator[PageText]:
         try:
-            from docling.datamodel.accelerator_options import AcceleratorDevice, AcceleratorOptions
-            from docling.datamodel.base_models import InputFormat
-            from docling.datamodel.pipeline_options import PdfPipelineOptions
-            from docling.document_converter import DocumentConverter, PdfFormatOption
+            import docling.document_converter  # noqa: F401
         except ImportError as exc:
             raise ExtractionError(
                 "Docling is not installed. Install the project requirements before using the default extractor."
@@ -125,18 +163,14 @@ class DoclingExtractor:
             # entire report even when the UI only needs opening/TOC pages.
             first_page = page_start or 1
             last_page = page_end or pdf_page_count(path)
-            device_name = os.environ.get("CIS_FIN_DOCLING_DEVICE", "auto").strip().lower()
-            device = AcceleratorDevice.CPU if device_name == "cpu" else AcceleratorDevice.AUTO
-            pipeline_options = PdfPipelineOptions(
-                accelerator_options=AcceleratorOptions(device=device),
-                table_batch_size=int(os.environ.get("CIS_FIN_DOCLING_TABLE_BATCH_SIZE", "1")),
-                layout_batch_size=int(os.environ.get("CIS_FIN_DOCLING_LAYOUT_BATCH_SIZE", "1")),
-                ocr_batch_size=int(os.environ.get("CIS_FIN_DOCLING_OCR_BATCH_SIZE", "1")),
-            )
-            converter = DocumentConverter(
-                format_options={InputFormat.PDF: PdfFormatOption(pipeline_options=pipeline_options)}
-            )
-            result = converter.convert(str(path), page_range=(first_page, last_page))
+            ocr = _needs_ocr(path, first_page, last_page)
+            try:
+                result = _docling_converter(ocr, False).convert(str(path), page_range=(first_page, last_page))
+            except RuntimeError as exc:
+                if "out of memory" not in str(exc).lower():
+                    raise
+                # The GPU is shared with other processes (e.g. Ollama, Streamlit); retry on CPU.
+                result = _docling_converter(ocr, True).convert(str(path), page_range=(first_page, last_page))
             pages = {}
             for item, _level in result.document.iterate_items():
                 text = getattr(item, "text", None)
@@ -155,8 +189,8 @@ class DoclingExtractor:
                 yield PageText(page_number, "\n".join(pages[page_number]).strip())
         except (RuntimeError, ValueError, OSError) as exc:
             raise ExtractionError(
-                "Docling extraction failed ({}). Check the local model/runtime configuration and PDF.".format(
-                    type(exc).__name__
+                "Docling extraction failed ({}: {}). Check the local model/runtime configuration and PDF.".format(
+                    type(exc).__name__, str(exc).splitlines()[0][:120] if str(exc) else "no detail"
                 )
             ) from exc
 

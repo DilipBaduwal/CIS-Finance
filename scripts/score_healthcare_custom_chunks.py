@@ -253,7 +253,7 @@ def main():
     if args.systems != 5 or not 1 <= args.system <= args.systems:
         raise ValueError("Use exactly five systems and --system from 1 to 5")
     settings = Settings.from_env()
-    with psycopg.connect(secure_postgres_dsn(settings.database_url), connect_timeout=15) as connection:
+    with psycopg.connect(secure_postgres_dsn(settings.database_url), connect_timeout=15, autocommit=True) as connection:
         with connection.cursor() as cursor:
             cursor.execute("""SELECT e.question_id, e.chunk_id, q.question_text, c.chunk_text
                                FROM healthcare_custom_question_evidence e

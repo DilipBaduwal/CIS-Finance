@@ -59,7 +59,9 @@ class OllamaEmbedder:
     def embed(self, texts: Sequence[str]) -> List[List[float]]:
         if not texts or len(texts) > MAX_VECTOR_BATCH:
             raise VectorIndexError("Embedding batch must contain between 1 and {} chunks.".format(MAX_VECTOR_BATCH))
-        body = json.dumps({"model": self.model, "input": list(texts)}).encode("utf-8")
+        # num_gpu=0 keeps the small embedding model on CPU: the shared 4 GiB GPU is usually
+        # occupied by the scoring LLM and Streamlit, and the GPU embedding runner then crashes (EOF/500).
+        body = json.dumps({"model": self.model, "input": list(texts), "options": {"num_gpu": 0}}).encode("utf-8")
         request = Request(self.endpoint, data=body, headers={"Content-Type": "application/json"}, method="POST")
         try:
             with urlopen(request, timeout=self.timeout_seconds) as response:

@@ -33,19 +33,23 @@ def main():
     args = parser.parse_args()
     settings = Settings.from_env()
     while True:
-        with psycopg.connect(secure_postgres_dsn(settings.database_url), connect_timeout=10) as conn:
+        with psycopg.connect(secure_postgres_dsn(settings.database_url), connect_timeout=10, autocommit=True) as conn:
             with conn.cursor() as cur:
-                query = """SELECT s.chunk_id,ch.chunk_text FROM chunk_ai_scores s JOIN chunks ch ON ch.chunk_id=s.chunk_id WHERE s.status='pending'"""
+                # Claim rows in one short statement; never hold a transaction open during slow LLM calls.
                 params = []
+                doc_filter = ""
                 if args.document_id:
-                    query += " AND s.document_id=%s"
+                    doc_filter = " AND document_id=%s"
                     params.append(args.document_id)
-                query += " ORDER BY s.created_at LIMIT %s FOR UPDATE SKIP LOCKED"
                 params.append(args.limit)
-                cur.execute(query, params)
+                cur.execute("""UPDATE chunk_ai_scores SET status='processing', attempts=attempts+1, updated_at=now()
+                               WHERE chunk_id IN (SELECT chunk_id FROM chunk_ai_scores WHERE status='pending'""" + doc_filter + """
+                                                  ORDER BY created_at LIMIT %s FOR UPDATE SKIP LOCKED)
+                               RETURNING chunk_id""", params)
+                claimed = [r[0] for r in cur.fetchall()]
+                cur.execute("SELECT chunk_id, chunk_text FROM chunks WHERE chunk_id = ANY(%s)", (claimed,))
                 rows = cur.fetchall()
                 for chunk_id, text in rows:
-                    cur.execute("UPDATE chunk_ai_scores SET status='processing', attempts=attempts+1, updated_at=now() WHERE chunk_id=%s", (chunk_id,))
                     try:
                         result = score(settings, text)
                         cur.execute("""UPDATE chunk_ai_scores SET status='completed',generated_question=%s,toe_dimension=%s,score=%s,confidence=%s,rationale=%s,evidence_quote=%s,model=%s,updated_at=now() WHERE chunk_id=%s""", (result['question'],result['toe_dimension'],int(result['score']),float(result['confidence']),result['rationale'],result['evidence_quote'],settings.ollama_model,chunk_id))
