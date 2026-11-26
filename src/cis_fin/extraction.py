@@ -417,8 +417,13 @@ def extract_pdf(
     )
 
 
+def _clean_text(text: str) -> str:
+    """Drop characters PostgreSQL text columns reject: NUL bytes and unencodable surrogates."""
+    return text.replace("\x00", "").encode("utf-8", "ignore").decode("utf-8")
+
+
 def _paragraphs(page: PageText) -> Iterator[str]:
-    for paragraph in page.text.splitlines():
+    for paragraph in _clean_text(page.text).splitlines():
         value = " ".join(paragraph.split())
         if value:
             yield value
