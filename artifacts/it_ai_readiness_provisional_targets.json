@@ -1,0 +1,30 @@
+{
+  "targets": [
+    {
+      "company": "INFY",
+      "target_score": 48.9,
+      "provisional": true
+    },
+    {
+      "company": "TCS",
+      "target_score": 53.3,
+      "provisional": true
+    },
+    {
+      "company": "WIPRO",
+      "target_score": 72.0,
+      "provisional": true
+    },
+    {
+      "company": "HCLTECH",
+      "target_score": 88.0,
+      "provisional": true
+    },
+    {
+      "company": "LTM",
+      "target_score": 44.0,
+      "provisional": true
+    }
+  ],
+  "provisional": true
+}

@@ -1,0 +1,48 @@
+{
+  "themes": {
+    "0": {
+      "question": "Can evidence from a company's annual report be used to compare and evaluate its AI-readiness in the technology domain?",
+      "question_status": "validated"
+    },
+    "1": {
+      "question": "How can an organization measure its AI-readiness and readiness for technological evolution based on annual reports? What aspects of an organization's annual report can be used to assess its AI-readiness and how comparable are these aspects across different organizations?",
+      "question_status": "validated"
+    },
+    "2": {
+      "question": "How can an organization measure its AI-readiness and readiness for technological evolution based on annual reports? What aspects of an organization's annual report can be used to assess its AI-readiness and how comparable are these aspects across different organizations?",
+      "question_status": "validated"
+    },
+    "3": {
+      "question": "How can an organization measure its AI-readiness and readiness for technological evolution based on annual reports? What aspects of an organization's annual report can be used to assess its AI-readiness and how comparable are these aspects across different organizations?",
+      "question_status": "validated"
+    },
+    "4": {
+      "question": "How can an organization measure its AI-readiness and readiness for technological evolution based on annual reports? What aspects of an organization's annual report can be used to assess its AI-readiness and how comparable are these aspects across different organizations?",
+      "question_status": "validated"
+    },
+    "5": {
+      "question": "How can an organization measure its AI-readiness and readiness for technological evolution based on annual reports? What aspects of an organization's annual report can be used to assess its AI-readiness and how comparable are these aspects across different organizations?",
+      "question_status": "validated"
+    },
+    "6": {
+      "question": "How can an organization measure its AI-readiness and readiness for technological evolution based on annual reports? What aspects of an organization's annual report can be used to assess its AI-readiness and how comparable are these aspects across different organizations?",
+      "question_status": "validated"
+    },
+    "7": {
+      "question": "How can an organization measure its AI-readiness and readiness for technological evolution based on annual reports? What aspects of an organization's annual report can be used to assess its AI-readiness and how comparable are these aspects across different organizations?",
+      "question_status": "validated"
+    },
+    "8": {
+      "question": "How can a company measure its AI-readiness in terms of environmental impact based on annual reports?",
+      "question_status": "validated"
+    },
+    "9": {
+      "question": "How can a company measure its AI-readiness in terms of environmental impact based on annual reports?",
+      "question_status": "validated"
+    },
+    "10": {
+      "question": "How can a company measure its AI-readiness in terms of environmental impact based on annual reports?",
+      "question_status": "validated"
+    }
+  }
+}

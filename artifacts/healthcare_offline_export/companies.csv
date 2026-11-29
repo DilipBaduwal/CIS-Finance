@@ -1,0 +1,118 @@
+company_id,symbol,company_name,sector,industry
+185de6f4-8e57-4347-ba5e-faf975c7e013,ACUTAAS,Acutaas Chemicals Ltd.,Healthcare,Healthcare
+605f5ebd-fb61-42c9-b198-b21dea875897,DRREDDY,Dr. Reddy's Laboratories Limited,Healthcare,Healthcare
+1b263457-0c44-43be-be3e-e4186d016499,AARTIPHARM,Aarti Pharmalabs Limited,Healthcare,Healthcare
+7267c614-a2a4-4702-a4fa-49b5d166d259,CIPLA,Cipla Limited,Healthcare,Healthcare
+60229e81-c12f-4a63-9115-a91467f0582d,AARTIDRUGS,Aarti Drugs Limited,Healthcare,Healthcare
+517e43bd-57c5-466d-96a2-c193f61fe18e,ADVENZYMES,Advanced Enzyme Technologies Limited,Healthcare,Healthcare
+742d08bf-77dd-4393-94f3-31e350177bff,532067,3B BlackBio Dx Limited,Healthcare,Healthcare
+aba7f3ca-6cc9-4ec3-819a-0e7d9c66b90f,ABBOTINDIA,Abbott India Limited,Healthcare,Healthcare
+948f3ece-5eea-418f-9b94-2d3e2911c092,539524,Dr. Lal Pathlabs Limited,Healthcare,Healthcare
+1d580c29-6223-41ae-97fe-b0d8c3a40c53,AJANTPHARM,Ajanta Pharma Limited,Healthcare,Healthcare
+f3e0536e-dcd8-44ef-95cd-27e8607fff07,RUBICON,Rubicon Research Ltd,Healthcare,Pharmaceuticals
+416d25b9-e8d9-4487-8715-0bff6e2ff9e5,ALKEM,Alkem Laboratories Limited,Healthcare,Healthcare
+f38ea61a-1cac-4a2a-ae4f-a5d75a1336d3,ALIVUS,ALIVUS LIFE SCIENCES LIMITED,Healthcare,Healthcare
+9ddba6ec-b428-4a74-b0d8-bba015a4dbc0,KOPRAN,Kopran Limited,Healthcare,Healthcare
+74bffd92-66f7-484d-853e-17044879310c,500672,Novartis India Limited.,Healthcare,Healthcare
+42d40045-b575-4b72-bea7-fbd004e62c10,ERIS,Eris Lifesciences Limited,Healthcare,Healthcare
+097938ed-3f15-4dab-bbef-3c10be51273c,SMSPHARMA,SMS Pharmaceuticals Ltd.,Healthcare,Pharmaceuticals
+a3e7e7d2-6df2-4302-9472-0599246a5290,AKUMS,Akums Drugs and Pharmaceuticals Limited,Healthcare,Healthcare
+c878b985-c030-4da5-9ee3-104248d2bb6e,SAILIFE,Sai Life Sciences Ltd,Healthcare,Healthcare
+71282e9c-b03f-4eea-aeb6-dc334610b095,JLHL,Jupiter Life Line Hospitals Limited,Healthcare,Healthcare
+5bf00567-3786-4fb2-afa5-141611b645bb,524520,KMC Speciality Hospitals India Limited,Healthcare,Healthcare
+8bd0ba08-60af-4734-8211-84d6900af17f,FDC,FDC Limited,Healthcare,Healthcare
+ae9c2719-e652-43d6-b1b3-bebafde87a71,ALEMBICLTD,Alembic Limited,Consumer Discretionary,Healthcare
+f1db1638-e347-4e88-8e80-bbe20f1b0d8f,SAIPARENT,SAI PARENTALS,Healthcare,Healthcare
+a38b3774-643b-49ff-8059-cbdb28b20aa4,506414,FERMENTA BIOTECH LIMITED,Healthcare,Healthcare
+10a9ee7e-1bbe-4140-a79c-112b9c0ab321,AMRUTANJAN,Amrutanjan Health Care Limited,Healthcare,Healthcare
+13124e91-0e11-4021-a2e7-b55328f78806,SANOFICONR,Sanofi Consumer Healthcare India Limited,Healthcare,Healthcare
+2d8fdad8-ffe7-4948-b6f2-a4672fb0a39f,AUROPHARMA,Aurobindo Pharma Limited,Healthcare,Healthcare
+f265cf5b-2571-48b6-a275-a57a87244c62,KIMS,Krishna Institute of Medical Sciences Limited,Healthcare,Healthcare
+255d2252-3221-4b6a-8ea1-6c74281551ec,ANUHPHR,Anuh Pharma Limited,Healthcare,Healthcare
+1c3e65bd-fd77-4305-a1d8-2f8b5dcd176c,ANTHEM,Anthem Biosciences Limited,Unclassified (requires review),Healthcare
+502b474d-2794-451f-8783-861b39be0a7c,ARTEMISMED,Artemis Medicare Services Limited,Healthcare,Healthcare
+ae4de4c4-ba84-4ed9-bb7b-4d3c7b9a2c4e,ASTERDM,Aster DM Healthcare Limited,Healthcare,Healthcare
+5f3b2a64-5cac-42f1-b4a8-914a5b33ca3f,BAJAJHCARE,Bajaj Healthcare Limited,Healthcare,Healthcare
+b8b2053b-d15b-4d11-8b4a-8fdb972b769f,SANOFI,Sanofi India Limited,Healthcare,Healthcare
+01e68413-86b0-4067-9d56-097c42c5634a,539997,Kwality Pharmaceuticals Limited,Healthcare,Healthcare
+5821f26b-4740-4b7b-975b-1d8cea9afe9e,ASTRAZEN,AstraZeneca Pharma India Limited,Healthcare,Healthcare
+f0f5927e-82f8-4d8e-8020-904d47248819,KRSNAA,Krsnaa Diagnostics Limited,Healthcare,Healthcare
+14ca4eca-3247-4927-af20-ca12e6a599ae,BIOCON,Biocon Limited,Healthcare,Healthcare
+dc41a6b0-e019-48b6-9ab8-19f9c974d1cd,FORTIS,Fortis Healthcare Limited,Healthcare,Healthcare
+d11be5d9-9609-4a4b-b1c9-d01ce915d2d9,HIKAL,Hikal,Pharmaceuticals,Pharmaceuticals
+dc4fca44-98b4-47d9-930c-2dc46f76fa6d,BLUEJET,Blue Jet Healthcare Limited,Healthcare,Healthcare
+7b740614-a53a-4386-99da-45e2535f1c33,BLISSGVS,Bliss GVS Pharma Limited,Healthcare,Healthcare
+68d8a567-8a60-4b42-8e24-58c1d3786a8e,CAPLIPOINT,Caplin Point Laboratories Limited,Healthcare,Healthcare
+c3140810-f7de-4409-a8f3-a1b6c939f74d,COHANCE,Cohance,Unclassified (requires review),Healthcare
+5c957ad3-b089-4da7-bef3-233427077ae7,SHILPAMED,Shilpa Medicare Limited,Healthcare,Healthcare
+6a82e34d-07d5-4261-990b-caec99fb7e59,CORONA,Corona Remedies Ltd.,Unclassified (requires review),healthcare
+ea07b7b7-a8f2-41c0-b459-9d64e413ab1c,SHUKRAPHAR,Shukra Pharmaceuticals Limited,Healthcare,Healthcare
+f0fe0ab7-430d-4d91-9bc6-7b578f761fce,LINCOLN,Lincoln Pharmaceuticals Limited,Healthcare,Healthcare
+584b74b1-4d5e-4874-90ec-21d96d81e3e9,LAXMIDENTL,Laxmi Dental Limited,Healthcare,Healthcare
+b6b28e15-eec7-4a12-8331-5fda79a2404a,SENORES,SENORES PHARMACEUTICALS LIMITED,Healthcare,Healthcare
+b5bb2792-e8f9-4b10-8d39-1ef7a11020d6,SHALBY,Shalby Limited,Healthcare,Healthcare
+1dac386a-88e0-4d07-b28d-a575568652ff,CONCORDBIO,Concord Biotech Limited,Healthcare,Healthcare
+9f058cfa-ce35-4aad-a816-a8dafad385b5,LUPIN,Lupin Limited,Healthcare,Healthcare
+8d77acd5-5b33-4159-b939-a36d5e30f4b8,MAXHEALTH,Max Healthcare Institute Limited,Healthcare,Healthcare
+010a3a58-b7c8-46b1-9595-9c8acdc48e6b,SOLARA,SOLARA ACTIVE PHARMA SCIENCES LIMITED,Healthcare,Healthcare
+0ba71ce4-b513-471e-954e-9ef65d14ee79,MARKSANS,Marksans Pharma Limited,Healthcare,Healthcare
+e3914907-d689-4344-add2-5cd20c3a48ee,MANKIND,Mankind Pharma Limited,Healthcare,Healthcare
+a3e0e21f-28b9-4a33-a73d-350a7a3d4beb,GPTHEALTH,GPT Healthcare Limited,Healthcare,Healthcare
+3936d877-1391-41cd-b847-55a8c5b35c34,DCAL,Dishman Carbogen Amcis Limited,Healthcare,Healthcare
+57b35e2e-7010-4c81-8a86-f90efd2dfc8f,SUNPHARMA,Sun Pharmaceutical Industries Limited,Healthcare,Healthcare
+4dfbae25-a2db-4a77-bb0f-ee819405c0b2,MEDICAMEQ,Medicamen Biotech Limited,Healthcare,Healthcare
+c0860080-80d3-4dea-81a6-8848ac782685,MEDICO,MEDICO REMEDIES LIMITED,Healthcare,Healthcare
+12ee0e88-be86-4352-8fd7-43afd14a4a17,YATHARTH,YATHARTH HOSPITAL & TRAUMA CARE SERVICES LIMITED,Healthcare,Healthcare
+507a4929-188b-4bc4-8217-e467549ddb54,ZYDUSLIFE,Zydus Lifesciences Limited,Healthcare,Healthcare
+5f43cd2a-4cdd-4f54-ad8f-b529d2f18178,EMCURE,Emcure Pharmaceuticals Limited,Healthcare,Healthcare
+de516df4-7569-4640-a381-3eaefd3d9994,526783,Dr.Agarwals Eye Hospital Ltd.,Healthcare,Healthcare
+a43df6e7-8b1c-4604-bc70-80163f55fae0,METROPOLIS,Metropolis Healthcare Limited,Healthcare,Healthcare
+9c8d922b-85df-4169-a4a0-68644f426ad1,DIVISLAB,Divi's Laboratories Limited,Healthcare,Healthcare
+a06c9882-f1b2-41ee-ad7a-05e8677c0bbb,539730,Fredun Pharmaceuticals Limited,Healthcare,Healthcare
+593cd5c9-a636-41af-a81b-172473034bc0,WINDLAS,Windlas Biotech Limited,Healthcare,Healthcare
+723166fe-ba5a-4800-9d35-7a82e1675bf8,STAR,STRIDES PHARMA SCIENCE LIMITED,Healthcare,Healthcare
+0e14816e-446a-4313-9434-608d1af7bbdc,SURAKSHA,SURAKSHA DIAGNOSTIC LIMITED,Healthcare,Healthcare
+674fee7f-8cf0-4f59-812b-bd9a12dabced,WANBURY,Wanbury Limited,Healthcare,Healthcare
+4ad1cbc7-23a4-4662-8252-15d19a723ba9,SUPRIYA,Supriya Lifescience,HEALTHCARE,HEALTHCARE
+48eab892-99db-4347-9d16-b2ee78d209c8,SEQUENT,Sequent Scientific Limited,Healthcare,Healthcare
+007dacea-45dd-4362-adac-2d62bdee97af,VIMTALABS,Vimta Labs Limited,Healthcare,Healthcare
+436f4bfc-cb18-4e68-8e80-c4be889fd535,511525,Gaudium I V F & Women Health Ltd,Healthcare,Healthcare
+93f41c80-e773-4673-8c74-f275fce22147,VENUSREM,Venus Remedies Limited,Healthcare,Healthcare
+015637d4-1706-4220-8c1a-84d23e025565,THEMISMED,Themis Medicare Limited,Healthcare,Healthcare
+6503db8b-e4f6-4387-a95a-8b051129c90d,MOREPENLAB,Morepen Laboratories Limited,Healthcare,Healthcare
+4885dfbe-9b15-4fd3-a392-47324eee9d42,NGLFINE,NGL Fine-Chem Limited,Healthcare,Healthcare
+9e68d716-e5b6-4d6f-9516-22f3b31754f1,GAUDIUMIVF,Gaudium IVF and Women Health Limited,Healthcare,Healthcare
+a883f204-c929-4eda-91a1-65a9446502e6,UNICHEMLAB,Unichem Laboratories Limited,Healthcare,Healthcare
+76fcdc57-fa7e-4049-9008-4fe188678223,NEULANDLAB,Neuland Laboratories Limited,Healthcare,Healthcare
+e0ea485d-b455-411a-9e62-7b3c0d5a67aa,THYROCARE,Thyrocare Technologies Limited,Healthcare,Healthcare
+69dc2bab-11a3-433e-92f4-6a5e8cb955a2,TORNTPHARM,Torrent Pharmaceuticals Limited,Healthcare,Healthcare
+e61eb7ad-edc8-410b-8536-5cc67fa668a8,NATCOPHARM,Natco Pharma Limited,Healthcare,Healthcare
+be43b2d9-160b-4b5e-9f0f-ca52c40d810e,PANACEABIO,Panacea Biotec Limited,Healthcare,Healthcare
+afd045b9-ba65-40a2-98ab-531d44e6f2ac,SUVEN,Suven Life Sciences Limited,Healthcare,Healthcare
+7f28ccb4-ed9c-426c-a9bf-e1eae8d9086b,NH,Narayana Hrudayalaya Ltd.,Healthcare,Healthcare
+2d9eac03-3954-4ee5-98e8-2d31a2ef0465,531739,Gennex Laboratories Ltd,Healthcare,Healthcare
+65997b70-e66f-4a15-a47c-6bd10445ad28,IOLCP,IOL Chemicals and Pharmaceuticals Limited,healthcare,healthcare
+d8ccf2e4-495e-4350-82e1-44379bbc314d,GLAND,Gland Pharma Limited,Healthcare,Healthcare
+5935d237-ee90-48a9-b20b-afd44f6fa5e1,GLAXO,GlaxoSmithKline Pharmaceuticals Limited,Healthcare,Healthcare
+938ab3f2-aa94-4183-a70e-14505692e4ce,JAGSNPHARM,Jagsonpal Pharmaceuticals Limited,Healthcare,Healthcare
+58a9bb10-cc1e-44a2-adf0-ecb343693c16,GLENMARK,Glenmark Pharmaceuticals Limited,Healthcare,Healthcare
+26367f02-3206-4d0b-a099-0cac14366c88,GRANULES,Granules India Limited,Healthcare,Healthcare
+00560398-d8ea-4ff8-9fe2-513e314e7559,GKSL,Gujarat Kidney & Super Speciality Ltd,Healthcare,Healthcare
+250321fa-1f70-4286-bbd3-da33ddd3b450,GUJTHEM,Gujarat Themis Biosyn Limited,Healthcare,Healthcare
+2925d629-df52-46c4-bde6-c71630dafc29,IPCALAB,IPCA Laboratories Limited,Healthcare,Healthcare
+b4e9941d-e0e7-471c-87bf-65553ac2c31d,JUBLPHARMA,JUBILANT PHARMOVA LIMITED,Healthcare,Healthcare
+e3d63dbf-9161-49bb-bdd9-9034b21c4561,HESTERBIO,Hester Biosciences Limited,Healthcare,Healthcare
+b592655b-4838-40fc-8450-651af7f417a2,SYNCOMF,Syncom Formulations (India) Limited,Healthcare,Healthcare
+b73a08df-0c41-4fe6-96b2-e1722e278ffc,GUFICBIO,Gufic Biosciences Limited,Healthcare,Healthcare
+819eda5c-d1d1-4d17-b820-c24cb9f62ee1,PFIZER,Pfizer Limited,Healthcare,Healthcare
+68638790-3dd0-49e4-b213-ebaa496ad99a,RAINBOW,Rainbow Childrens Medicare Limited,Healthcare,Healthcare
+8ff22379-6306-464a-bece-8ac2fd546035,HCG,HealthCare Global Enterprises Limited,Healthcare,Healthcare
+9035640b-841c-405c-b63f-3d2021e2be2e,SYNGENE,Syngene International Limited,Healthcare,Healthcare
+9738dbc9-03f0-4705-8504-8d9ce27d3ae2,INNOVACAP,INNOVA CAPTAB LIMITED,Healthcare,Healthcare
+c86707bc-c5ae-4cc1-9af9-d444d677c0e2,TARSONS,Tarsons Products Limited,Healthcare,Healthcare
+33f997ea-95d4-4a6c-9db0-43bdb8b6c3c6,INDGN,Indegene Limited,Healthcare,Healthcare
+f9c2708e-34f3-4e1b-bf65-716ac15acf9d,VIYASH,Viyash Scientific Limited,Healthcare,Healthcare
+ce42cfec-afef-4b07-a501-53f3b4e8d463,INDOCO,Indoco Remedies Limited,Healthcare,Healthcare
+aa622883-cc9c-411a-8b76-a6bd1f136ac7,INDSWFTLTD,Ind-Swift Limited,Healthcare,Healthcare
+49768c25-f866-4ba7-9699-142767dc8784,PPLPHARMA,PIRAMAL PHARMA LIMITED,Healthcare,Healthcare
+9b0d100c-f2a5-4d17-845d-bd609ca80434,POLYMED,Poly Medicure Limited,Healthcare,Healthcare

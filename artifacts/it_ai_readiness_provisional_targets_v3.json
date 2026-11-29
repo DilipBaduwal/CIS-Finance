@@ -1,0 +1,36 @@
+{
+  "industry": "Information Technology",
+  "fiscal_year": "2025-2026",
+  "targets": [
+    {
+      "company": "INFY",
+      "target_score": 48.9,
+      "source": "provisional_feature_average",
+      "feature_count": 9
+    },
+    {
+      "company": "TCS",
+      "target_score": 53.3,
+      "source": "provisional_feature_average",
+      "feature_count": 6
+    },
+    {
+      "company": "WIPRO",
+      "target_score": 48.9,
+      "source": "provisional_feature_average",
+      "feature_count": 9
+    },
+    {
+      "company": "HCLTECH",
+      "target_score": 88.0,
+      "provisional": true
+    },
+    {
+      "company": "LTM",
+      "target_score": 100.0,
+      "provisional": true
+    }
+  ],
+  "provisional": true,
+  "warning": "Replace these targets with human-reviewed scores before production use."
+}

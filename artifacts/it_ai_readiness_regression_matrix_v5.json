@@ -1,0 +1,256 @@
+{
+  "industry": "Information Technology",
+  "fiscal_year": "2025-2026",
+  "feature_names": [
+    "theme_0",
+    "theme_1",
+    "theme_2",
+    "theme_3",
+    "theme_4",
+    "theme_5",
+    "theme_6",
+    "theme_7",
+    "theme_8",
+    "theme_9"
+  ],
+  "rows": [
+    {
+      "company": "INFY",
+      "features": {
+        "theme_0": 4,
+        "theme_1": 5,
+        "theme_2": 1,
+        "theme_3": 3,
+        "theme_4": 1,
+        "theme_5": 3,
+        "theme_7": 2,
+        "theme_8": 2,
+        "theme_9": 1
+      },
+      "provenance": {
+        "theme_0": "valid",
+        "theme_1": "deterministic_fallback",
+        "theme_2": "deterministic_fallback",
+        "theme_3": "valid",
+        "theme_4": "valid",
+        "theme_5": "valid",
+        "theme_7": "deterministic_fallback",
+        "theme_8": "valid",
+        "theme_9": "deterministic_fallback"
+      },
+      "feature_vector": [
+        4,
+        5,
+        1,
+        3,
+        1,
+        3,
+        null,
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "company": "TCS",
+      "features": {
+        "theme_0": 4,
+        "theme_1": 5,
+        "theme_2": 1,
+        "theme_3": 3,
+        "theme_6": 2,
+        "theme_8": 1
+      },
+      "provenance": {
+        "theme_0": "valid",
+        "theme_1": "deterministic_fallback",
+        "theme_2": "deterministic_fallback",
+        "theme_3": "valid",
+        "theme_6": "valid",
+        "theme_8": "deterministic_fallback"
+      },
+      "feature_vector": [
+        4,
+        5,
+        1,
+        3,
+        null,
+        null,
+        2,
+        null,
+        1,
+        null
+      ]
+    },
+    {
+      "company": "WIPRO",
+      "features": {
+        "theme_0": 4,
+        "theme_1": 5,
+        "theme_2": 1,
+        "theme_3": 3,
+        "theme_4": 1,
+        "theme_5": 3,
+        "theme_6": 2,
+        "theme_7": 2,
+        "theme_8": 1
+      },
+      "provenance": {
+        "theme_0": "valid",
+        "theme_1": "deterministic_fallback",
+        "theme_2": "deterministic_fallback",
+        "theme_3": "valid",
+        "theme_4": "valid",
+        "theme_5": "valid",
+        "theme_6": "valid",
+        "theme_7": "deterministic_fallback",
+        "theme_8": "deterministic_fallback"
+      },
+      "feature_vector": [
+        4,
+        5,
+        1,
+        3,
+        1,
+        3,
+        2,
+        2,
+        1,
+        null
+      ]
+    },
+    {
+      "company": "HCLTECH",
+      "features": {
+        "theme_0": 5.0,
+        "theme_1": 5.0,
+        "theme_2": 5.0,
+        "theme_3": 5.0,
+        "theme_4": 5.0,
+        "theme_5": 5.0,
+        "theme_6": 5.0,
+        "theme_7": 5.0,
+        "theme_8": 2.0,
+        "theme_9": 2.0
+      },
+      "provenance": {
+        "theme_0": "automatic_pilot",
+        "theme_1": "automatic_pilot",
+        "theme_2": "automatic_pilot",
+        "theme_3": "automatic_pilot",
+        "theme_4": "automatic_pilot",
+        "theme_5": "automatic_pilot",
+        "theme_6": "automatic_pilot",
+        "theme_7": "automatic_pilot",
+        "theme_8": "automatic_pilot",
+        "theme_9": "automatic_pilot"
+      },
+      "feature_vector": [
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        2.0,
+        2.0
+      ]
+    },
+    {
+      "company": "TATASTEEL",
+      "features": {
+        "theme_0": 5.0,
+        "theme_1": 5.0,
+        "theme_2": 5.0,
+        "theme_3": 5.0,
+        "theme_4": 5.0,
+        "theme_5": 5.0,
+        "theme_6": 5.0,
+        "theme_7": 5.0,
+        "theme_8": 2.0,
+        "theme_9": 2.0
+      },
+      "provenance": {
+        "theme_0": "new_company_input",
+        "theme_1": "new_company_input",
+        "theme_2": "new_company_input",
+        "theme_3": "new_company_input",
+        "theme_4": "new_company_input",
+        "theme_5": "new_company_input",
+        "theme_6": "new_company_input",
+        "theme_7": "new_company_input",
+        "theme_8": "new_company_input",
+        "theme_9": "new_company_input"
+      },
+      "feature_vector": [
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        2.0,
+        2.0
+      ]
+    },
+    {
+      "company": "TRENT",
+      "features": {
+        "theme_0": 5.0,
+        "theme_1": 5.0,
+        "theme_2": 5.0,
+        "theme_3": 5.0,
+        "theme_4": 5.0,
+        "theme_5": 5.0,
+        "theme_6": 5.0,
+        "theme_7": 5.0,
+        "theme_8": 5.0,
+        "theme_9": 5.0
+      },
+      "provenance": {
+        "theme_0": "new_company_input",
+        "theme_1": "new_company_input",
+        "theme_2": "new_company_input",
+        "theme_3": "new_company_input",
+        "theme_4": "new_company_input",
+        "theme_5": "new_company_input",
+        "theme_6": "new_company_input",
+        "theme_7": "new_company_input",
+        "theme_8": "new_company_input",
+        "theme_9": "new_company_input"
+      },
+      "feature_vector": [
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "key": "9:WIPRO",
+      "reason": "missing_valid_feature"
+    },
+    {
+      "key": "10:INFY",
+      "reason": "missing_valid_feature"
+    },
+    {
+      "key": "10:WIPRO",
+      "reason": "missing_valid_feature"
+    }
+  ],
+  "training_ready": false,
+  "training_note": "Reviewed target scores are required before regression training."
+}

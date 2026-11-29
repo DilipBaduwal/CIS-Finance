@@ -1,0 +1,48 @@
+{
+  "questions": {
+    "0": {
+      "question": "How does Tata Consultancy Services (TCS) demonstrate its capability in the 'technology' dimension of AI readiness through its AI Stack, and what specific AI technologies or tools does it integrate into its core enterprise processes to achieve this?",
+      "question_status": "validated"
+    },
+    "1": {
+      "question": "How does TCS demonstrate its capability in the 'organization' dimension of AI readiness through its initiatives in embedding AI across its services portfolio and the Human+ AI service autonomy model, and what specific metrics or outcomes can be derived from its annual reports to support this?",
+      "question_status": "validated"
+    },
+    "2": {
+      "question": "How does TCS demonstrate its capability in the 'organization' dimension of AI readiness through its initiatives in embedding AI across its services portfolio and the Human+ AI service autonomy model, and what specific metrics or outcomes can be derived from its annual reports to support this?",
+      "question_status": "needs_review"
+    },
+    "3": {
+      "question": "How does TCS demonstrate its capability in the 'organization' dimension of AI readiness through its initiatives in embedding AI across its services portfolio and the Human+ AI service autonomy model, and what specific metrics or outcomes can be derived from its annual reports to support this?",
+      "question_status": "needs_review"
+    },
+    "4": {
+      "question": "How does TCS demonstrate its capability in the 'organization' dimension of AI readiness through its initiatives in embedding AI across its services portfolio and the Human+ AI service autonomy model, and what specific metrics or outcomes can be derived from its annual reports to support this?",
+      "question_status": "needs_review"
+    },
+    "5": {
+      "question": "How does TCS demonstrate its capability in the 'organization' dimension of AI readiness through its initiatives in embedding AI across its services portfolio and the Human+ AI service autonomy model, and what specific metrics or outcomes can be derived from its annual reports to support this?",
+      "question_status": "needs_review"
+    },
+    "6": {
+      "question": "How does Wipro demonstrate its capability in the 'organization' dimension of AI readiness through its initiatives in embedding AI across its services portfolio and the AI-powered consulting approach, and what specific metrics or outcomes can be derived from its annual reports to support this?",
+      "question_status": "validated"
+    },
+    "7": {
+      "question": "How does TCS demonstrate its capability in the 'organization' dimension of AI readiness through its initiatives in embedding AI across its services portfolio and the Human+ AI service autonomy model, and what specific metrics or outcomes can be derived from its annual reports to support this?",
+      "question_status": "needs_review"
+    },
+    "8": {
+      "question": "How does TCS demonstrate its capability in the 'environment' dimension of AI readiness through its ecosystem partnerships and collaborations with industry leaders, and what specific metrics or outcomes can be derived from its annual reports to support this?",
+      "question_status": "validated"
+    },
+    "9": {
+      "question": "How does Infosys demonstrate its capability in the 'environment' dimension of AI readiness through its carbon neutrality efforts and its commitment to integrating AI across its workforce, and what specific metrics or outcomes can be derived from its annual reports to support this?",
+      "question_status": "validated"
+    },
+    "10": {
+      "question": "How does TCS demonstrate its capability in the 'environment' dimension of AI readiness through its capital expenditures on software development facilities and its plans to expand these facilities, and what specific metrics or outcomes can be derived from its annual reports to support this?",
+      "question_status": "validated"
+    }
+  }
+}

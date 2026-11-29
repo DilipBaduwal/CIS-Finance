@@ -1,0 +1,25 @@
+{
+  "format": "cis-fin-healthcare-offline-v1",
+  "source": "Neon PostgreSQL",
+  "files": {
+    "companies.csv": 117,
+    "documents.csv": 119,
+    "chunks.csv": 666409,
+    "healthcare_questions.csv": 46,
+    "healthcare_evidence.csv": 1266
+  },
+  "preserve_ids": [
+    "company_id",
+    "document_id",
+    "chunk_id",
+    "question_id"
+  ],
+  "import_order": [
+    "companies.csv",
+    "documents.csv",
+    "chunks.csv",
+    "healthcare_questions.csv",
+    "healthcare_evidence.csv"
+  ],
+  "notes": "Run local scoring against chunks.csv. Import healthcare_evidence.csv after scoring; do not regenerate IDs."
+}

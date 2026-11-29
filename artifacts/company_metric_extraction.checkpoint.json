@@ -1,0 +1,55 @@
+{
+  "metrics": {
+    "0:INFY": null,
+    "0:TCS": null,
+    "0:WIPRO": null,
+    "1:INFY": {
+      "company": "INFY",
+      "status": "needs_review",
+      "error": "ValueError"
+    },
+    "1:TCS": {
+      "company": "TCS",
+      "status": "needs_review",
+      "error": "ValueError"
+    },
+    "1:WIPRO": null,
+    "2:INFY": {
+      "company": "INFY",
+      "status": "needs_review",
+      "error": "JSONDecodeError"
+    },
+    "2:TCS": null,
+    "2:WIPRO": {
+      "company": "WIPRO",
+      "status": "needs_review",
+      "error": "JSONDecodeError"
+    },
+    "3:INFY": null,
+    "3:TCS": {
+      "company": "TCS",
+      "status": "needs_review",
+      "error": "ValueError"
+    },
+    "3:WIPRO": null,
+    "4:INFY": null,
+    "4:WIPRO": null,
+    "5:INFY": null,
+    "5:WIPRO": null,
+    "6:TCS": null,
+    "6:WIPRO": null,
+    "7:INFY": null,
+    "7:WIPRO": null,
+    "8:INFY": null,
+    "8:TCS": null,
+    "8:WIPRO": null,
+    "9:INFY": {
+      "company": "INFY",
+      "status": "needs_review",
+      "error": "JSONDecodeError"
+    },
+    "9:WIPRO": null,
+    "10:INFY": null,
+    "10:WIPRO": null
+  }
+}

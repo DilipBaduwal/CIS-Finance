@@ -1,0 +1,47 @@
+question_id,question_key,construct,toe_dimension,question_text,source
+8703c351-a052-4cfa-bc00-801d03c2ac18,BR1,Basic Resources,organization,The AI initiatives are adequately funded,SEC EDGAR (10-K) / Earnings Call Transcripts
+fa4c07a4-8402-4bd9-bc31-9190299e9b1f,BR2,Basic Resources,organization,The AI project has enough team members to get the work done,LinkedIn (Company Headcount)
+e7b972fe-83ea-4bd8-b4cf-6ab183e62b22,BR3,Basic Resources,organization,The AI project is given enough time for completion,Not Available
+aeae2d10-f0e7-4622-beef-d0fe9f27aed6,BS1,Business Skills,organization,Our managers are able to understand business problems and to direct AI initiatives to solve them,Earnings Call Transcripts (Q&A section)
+4ed5daf4-308e-4d6a-b152-4bb9ab5c3a65,BS2,Business Skills,organization,"Our managers are able to work with data scientists, other employees and customers to determine opportunities that AI might bring to our organization",Not Available
+8ab14260-9c7c-4e1d-8c6f-a673fcd143e3,BS3,Business Skills,organization,Our managers have a good sense of where to apply AI,Press Releases
+b8c231af-60be-41f5-a21a-b7ff6d32f632,BS4,Business Skills,organization,The executive manager of our AI function has strong leadership skills,LinkedIn (Executive Profile)
+f43e9016-c679-42f9-b79a-9a85159f32f5,BS5,Business Skills,organization,"Our managers are able to anticipate future business needs of functional managers, suppliers and customers and proactively design AI solutions to support these needs",Not Available
+72795b6c-116e-48ba-a9d3-44acfc9e0455,BS6,Business Skills,organization,"Our managers are capable of coordinating AI-related activities in ways that support the organization, suppliers and customers",Not Available
+205c5419-afe9-468e-8ead-2cbdf5037615,BS7,Business Skills,organization,We have strong leadership to support AI initiatives and managers demonstrate ownership of and commitment to AI projects,Company Leadership Page / Press Releases
+0c1533d0-14c6-4061-9974-ec0cdec5d301,D1,Data,technology,"We have access to very large, unstructured, or fast-moving data for analysis",Press Releases
+fa2ebccf-c3df-4ef2-9b18-e48ddaf237fb,D2,Data,technology,We integrate data from multiple internal sources into a data warehouse or mart for easy access,Vendor Case Studies (Snowflake/Databricks)
+ae20bdcc-4a82-4bc3-a23e-bb2bf45e4147,D3,Data,technology,We integrate external data with internal to facilitate high-value analysis of our business environment,News Search
+494086e5-5ab3-4e35-8cfc-ec0c4f498fa3,D4,Data,technology,We have the capacity to share our data across business units and organizational boundaries,Not Available
+9f5070c6-053c-4679-88dc-57277ec2e37b,D5,Data,technology,We are able to prepare and cleanse AI data efficiently and assess data for errors,Not Available
+2fda54c6-1b31-4d2d-9f29-1fd3793dd752,D6,Data,technology,We are able to obtain data at the right level of granularity to produce meaningful insights,Not Available
+76cb28bb-e44a-4dc9-bb70-dc835fbefb40,IC1,Inter-Departmental Coordination,organization,"Please indicate to what extent do departments (e.g., marketing, R&D, manufacturing, information technology, and sales) within your organization engage in the following activities: Collaboration",Not Available
+26bbcf43-fbcc-45f2-85b9-c45f05373a17,IC2,Inter-Departmental Coordination,organization,"Please indicate to what extent do departments (e.g., marketing, R&D, manufacturing, information technology, and sales) within your organization engage in the following activities: Collective goals",Not Available
+bb81e1df-c785-4988-bf6e-390724811a93,IC3,Inter-Departmental Coordination,organization,"Please indicate to what extent do departments (e.g., marketing, R&D, manufacturing, information technology, and sales) within your organization engage in the following activities: Teamwork",Not Available
+948186b8-166d-42be-b9bf-71b8d30dc11f,IC4,Inter-Departmental Coordination,organization,"Please indicate to what extent do departments (e.g., marketing, R&D, manufacturing, information technology, and sales) within your organization engage in the following activities: Same vision",Not Available
+0682dd0a-1e1d-47ce-a4c4-87814f5c52d3,IC5,Inter-Departmental Coordination,organization,"Please indicate to what extent do departments (e.g., marketing, R&D, manufacturing, information technology, and sales) within your organization engage in the following activities: Mutual understanding",Not Available
+840be89e-52a8-42a7-9cf2-6bd0486afeba,IC6,Inter-Departmental Coordination,organization,"Please indicate to what extent do departments (e.g., marketing, R&D, manufacturing, information technology, and sales) within your organization engage in the following activities: Shared information",Not Available
+667c0624-37ad-4e8d-b1ee-fe4c867900b8,IC7,Inter-Departmental Coordination,organization,"Please indicate to what extent do departments (e.g., marketing, R&D, manufacturing, information technology, and sales) within your organization engage in the following activities: Shared resources",Not Available
+4c660969-e166-4a16-95fd-4422cbaa6296,OCC1,Organizational Change Capacity,organization,We are able to anticipate and plan for the organizational resistance to change,Not Available
+bbfb957e-299d-4d24-a81d-4eb540322b39,OCC2,Organizational Change Capacity,organization,We consider politics of the business reengineering efforts,Not Available
+9dbfcfe1-27c6-427f-bcf5-b08041afe90d,OCC3,Organizational Change Capacity,organization,We recognize the need for managing change,Shareholder Letters
+35b2efa4-6c06-444c-bb0b-faa106b859df,OCC4,Organizational Change Capacity,organization,We are capable of communicating the reasons for change to the members of our organization,Not Available
+54f4d107-d5c0-4315-aae6-c009cff513fb,OCC5,Organizational Change Capacity,organization,We are able to make the necessary changes in human resource policies for process re-engineering,ESG / Sustainability Reports
+7974dd9d-1fd8-4eb4-b583-a26b30b625b0,OCC6,Organizational Change Capacity,organization,Senior management commits to new values,Shareholder Letters
+d8953962-7cbb-4947-affb-d810093c8c5d,RP1,Risk Proclivity,environment,In our organization we have a strong proclivity for high risk projects (with chances of very high returns),Earnings Call Transcripts / Press Releases
+e12d3e8b-d826-4a34-a9e1-18cdca442729,RP2,Risk Proclivity,environment,In our organization we take bold and wide-ranging acts to achieve firm objectives,Crunchbase / PitchBook (M&A data)
+0261f2eb-25e9-4fe5-90a0-671a4064d85a,RP3,Risk Proclivity,environment,We typically adopt a bold aggressive posture in order to maximize the probability of exploiting potential opportunities,Earnings Call Transcripts
+c9cb95f9-84b7-4ce1-92e2-d341d271d624,T1,Technology,technology,We have explored or adopted cloud-based services for processing data and performing AI and machine learning,Cloud Vendor Case Studies (AWS/Azure/GCP)
+4ff27971-fcea-477e-bd45-bb18ddf59e25,T2,Technology,technology,"We have the necessary processing power to support AI applications (e.g. CPUs, GPUs)",SEC EDGAR (10-K Capex)
+dccd04e0-eb18-445c-b96a-79877487dc21,T3,Technology,technology,"We have invested in networking infrastructure (e.g. enterprise networks) that supports efficiency and scale of applications (scalability, high bandwidth, and low-latency)",SEC EDGAR (10-K)
+bca1809a-446f-49dc-9310-6b60d4b322fc,T4,Technology,technology,We have explored or adopted parallel computing approaches for AI data processing,Not Available
+f52f1673-c60b-42e0-a9a7-05308dc5e43a,T5,Technology,technology,"We have invested in advanced cloud services to allow complex AI abilities on simple API calls (e.g. Microsoft Cognitive Services, Google Cloud Vision)",Cloud Vendor Case Studies
+04f949bf-76e5-4104-9421-ea42af0566d4,T6,Technology,technology,We have invested in scalable data storage infrastructures,Press Releases
+6cc1fede-f8d5-4713-bbdc-8713e0a66c0d,T7,Technology,technology,We have explored AI infrastructure to ensure that data is secured from to end to end with state-of-the-art technology,Compliance Certification Registries (SOC 2 / ISO 27001)
+210c8f4a-2a43-434c-aa25-e66a5ff7bfbc,TS1,Technical Skills,technology,The organization has access to internal and external talent with the right technical skills to support AI work,LinkedIn Jobs
+328e4ff6-31b6-4149-93c8-e6469c2e1a36,TS2,Technical Skills,technology,"Our data scientists are very capable of using AI technologies (e.g. machine learning, natural language processing, deep learning)",Job Postings (Indeed / Company Careers Page)
+3102e36a-3078-40e6-a44e-56ab82856f64,TS3,Technical Skills,technology,Our data scientists have the right skills to accomplish their jobs successfully,Not Available
+5e8228c1-3d44-4889-9185-7a99e81ff89f,TS4,Technical Skills,technology,"Our data scientists are effective in data analysis, processing, and security",Not Available
+6a7c20c2-cf51-44d1-bae8-8c1816f08720,TS5,Technical Skills,technology,Our data scientists are provided with the required training to deal with AI applications,Company Careers Page
+1c0afde3-37a9-4230-8496-5ade1b4d3c9b,TS6,Technical Skills,technology,We hire data scientists that have the AI skills we are looking for,Not Available
+e0f7b080-9a84-480c-9783-c78628ba55e8,TS7,Technical Skills,technology,Our data scientists have suitable work experience to fulfill their jobs,Not Available

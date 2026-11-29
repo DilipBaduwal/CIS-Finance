@@ -1,0 +1,175 @@
+{
+  "industry": "Chemicals",
+  "fiscal_year": "2025-2026",
+  "companies": [
+    "524743",
+    "542012"
+  ],
+  "source_chunk_count": 200,
+  "cluster_count": 23,
+  "recurring_theme_count": 7,
+  "themes": [
+    {
+      "cluster_id": "theme-4",
+      "toe_dimension": "technology",
+      "support_count": 2,
+      "supporting_companies": [
+        "524743",
+        "542012"
+      ],
+      "chunk_ids": [
+        "02f59145-f0ef-54d9-a253-8853ce9c1fa1",
+        "0b980cf7-e8ca-5673-a544-3f3955a7a180",
+        "22c92798-cd3b-5183-bba5-08c2e2288d8c",
+        "2af7043e-0a51-5730-bf07-9a0108782bb8",
+        "2f8107e9-c075-5cf4-9ef6-699491be50d5",
+        "3591db5f-f0d9-52fe-982c-7322eb1d6499",
+        "36656eb5-1788-50b5-b27a-63e5181bd230",
+        "45e19869-dbb6-50b7-a008-f8b4997f469d",
+        "484c0283-a139-5264-b1eb-37cf85c92ec7",
+        "5f92b92e-8992-5eb0-beb7-65617694247e",
+        "6201690d-aed7-589d-ad16-ce4211945688",
+        "6422464f-e9ab-5622-88d9-de4598348909",
+        "694428e6-74e8-5886-ab88-4d04b90b6f66",
+        "7554def7-5d7e-5c8d-bed1-cedd5d9a545d",
+        "83006f1c-8653-52f0-9af8-9da937515103",
+        "84e89402-3e31-50d2-852a-984a16f54c9b",
+        "8a86fb81-c954-5eaa-9d4d-dcccb8291136",
+        "9d5fdb41-7a1f-5341-bdd8-db3a66040b16",
+        "a06cb5b4-0b49-5f62-be80-ba4bb8b84407",
+        "b0f0b244-754e-5c50-97a8-c81a9fa06f9a",
+        "b41f568e-1f9b-53a3-961e-828624ad0f63",
+        "bbd14dd5-60fa-5d83-9a7d-d022fe067251",
+        "c239e8a3-00e8-5140-99c3-c9386406bd77",
+        "cc2c358a-8596-505c-9d65-2626e421b2ee",
+        "d0695194-94fe-596e-bb6b-09cfacd3b58d",
+        "de9b15a6-c2cd-5bc9-aad9-e7cd3e721797",
+        "df6cf83f-9bd5-56f0-96e1-e7cb58733e37",
+        "f0a03d07-06f7-5f29-818b-9e1dcaadcbda",
+        "f114cd51-81d4-55d9-a32c-da20e66c54db",
+        "f6e32b60-e6d2-5b75-a074-9632c4775e5e",
+        "f796cb3f-ae93-5832-965b-a4e7e18897c4"
+      ],
+      "representative_chunk_id": "694428e6-74e8-5886-ab88-4d04b90b6f66"
+    },
+    {
+      "cluster_id": "theme-11",
+      "toe_dimension": "technology",
+      "support_count": 2,
+      "supporting_companies": [
+        "524743",
+        "542012"
+      ],
+      "chunk_ids": [
+        "0f3de14c-650a-53a6-a084-b1ed48cd52db",
+        "0f771eed-3a20-5d1b-b3d3-d732c3ed92d5",
+        "0fec45df-4d0c-5348-a932-50c692d2db65",
+        "10814d4d-ddb1-5565-8900-278987df6b34",
+        "1e9e83bd-cffd-555a-8008-d84e1dced0e3",
+        "269f7a98-21c8-5f74-89ab-637d41f8c528",
+        "2d0a57f8-b9b9-5d68-8928-028ec4e2efe3",
+        "55b47578-4f71-5665-96da-2669ac936946",
+        "664b0fc7-1441-57a3-9331-8a141f337774",
+        "93f09499-1323-53a6-91bb-6b866460648f",
+        "a7f8e6e1-60f0-5e75-8787-37cf9864799c",
+        "ab353881-cecf-58a9-81a6-e1caf0ad8a2d",
+        "ba0e3f81-5415-5b63-9b6f-c50c9a8be760",
+        "e8298e70-a7d6-59ad-be9b-b2aa7696044f",
+        "fd117907-d52f-512a-850b-4c9336a37b18"
+      ],
+      "representative_chunk_id": "0fec45df-4d0c-5348-a932-50c692d2db65"
+    },
+    {
+      "cluster_id": "theme-19",
+      "toe_dimension": "technology",
+      "support_count": 2,
+      "supporting_companies": [
+        "524743",
+        "542012"
+      ],
+      "chunk_ids": [
+        "39abc83f-7499-5ae4-b45e-991e5315bc88",
+        "6a24c537-b700-56a0-afc0-1c631628ada0",
+        "88e82450-f1fd-5293-a6fd-4794b802895a",
+        "a72326f4-a4f7-56fe-ba13-371047a607c1",
+        "ba7207ba-a134-55ed-b42b-9653e0b6ff23",
+        "c1fe0b5d-e4d9-5138-bb03-bc8d2bba8673",
+        "c3af577d-bcd2-566d-9eb9-a6bb667863f5",
+        "ca6dc13b-2c9e-5308-af71-e45051828b08",
+        "e0510f98-115b-5620-8ed7-361212d13ae0",
+        "e3e765e3-10d9-5bbd-b1b8-d2f2713b2810",
+        "fcf57278-d789-59f5-811b-3e60521bc6ff"
+      ],
+      "representative_chunk_id": "39abc83f-7499-5ae4-b45e-991e5315bc88"
+    },
+    {
+      "cluster_id": "theme-13",
+      "toe_dimension": "technology",
+      "support_count": 2,
+      "supporting_companies": [
+        "524743",
+        "542012"
+      ],
+      "chunk_ids": [
+        "128d5dd7-704b-5297-8e64-702aab0b80b6",
+        "31065ab9-f4d8-50c4-a066-e36eefdb1b91",
+        "3340dd1e-66e4-5b98-b6a7-5162fb658c54",
+        "43e88b31-5f3e-5c42-8956-0faa2388edff",
+        "4f77d9eb-5890-50fb-af4f-5e62f3efac63",
+        "5603b286-f878-5f01-9324-e8c80f52f54c",
+        "623c3a09-c09b-5b11-a2db-5c45840035c0",
+        "b2272ca4-9078-52d7-ba09-70a355f11071",
+        "b6d6ec83-0a73-5acd-96bc-6f851f0b26d6"
+      ],
+      "representative_chunk_id": "3340dd1e-66e4-5b98-b6a7-5162fb658c54"
+    },
+    {
+      "cluster_id": "theme-2",
+      "toe_dimension": "technology",
+      "support_count": 2,
+      "supporting_companies": [
+        "524743",
+        "542012"
+      ],
+      "chunk_ids": [
+        "02bcbed0-2e7a-5a56-b089-dcf6a8c96caf",
+        "22650c80-5815-5137-9b28-fc6c6204de5e",
+        "345092ed-73c6-5a14-b7a6-859198a71ffe",
+        "49657b2a-66f3-52a0-8ad3-d1bbb0f338a4",
+        "4c92fbbc-7e0d-5d5e-ab04-17a9b5d9930a",
+        "c8986d60-e117-5b32-960c-c4d9e3ecce11"
+      ],
+      "representative_chunk_id": "4c92fbbc-7e0d-5d5e-ab04-17a9b5d9930a"
+    },
+    {
+      "cluster_id": "theme-14",
+      "toe_dimension": "technology",
+      "support_count": 2,
+      "supporting_companies": [
+        "524743",
+        "542012"
+      ],
+      "chunk_ids": [
+        "130fdf34-e9b6-5f4d-97ea-8a048707117c",
+        "ba967c9d-981b-50d4-af67-8f76bcf68a1d",
+        "ee1aac6b-975a-57a2-a761-299cacfbbaf3",
+        "ffd71fb7-b90b-57b3-82c0-d4c17afdb8e7"
+      ],
+      "representative_chunk_id": "130fdf34-e9b6-5f4d-97ea-8a048707117c"
+    },
+    {
+      "cluster_id": "theme-15",
+      "toe_dimension": "technology",
+      "support_count": 2,
+      "supporting_companies": [
+        "524743",
+        "542012"
+      ],
+      "chunk_ids": [
+        "14570f5d-cc09-57b9-a44e-b564da1c36e4",
+        "4953243d-2b04-527f-98a6-750e128ab7c4"
+      ],
+      "representative_chunk_id": "14570f5d-cc09-57b9-a44e-b564da1c36e4"
+    }
+  ]
+}

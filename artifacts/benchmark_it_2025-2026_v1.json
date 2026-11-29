@@ -1,0 +1,71 @@
+{
+  "version": "information-technology-1",
+  "version_number": 1,
+  "benchmark_id": "b76ecaaabc95",
+  "industry": "Information Technology",
+  "fiscal_year": "2025-2026",
+  "companies": [
+    "INFY",
+    "TCS",
+    "WIPRO"
+  ],
+  "themes": [
+    {
+      "theme": "",
+      "question": "What evidence shows how an organization is building AI-ready technology capabilities related to infrastructure tools data models and applications providing the?",
+      "toe_dimension": "technology"
+    },
+    {
+      "theme": "",
+      "question": "What evidence shows how an organization is preparing its people, leadership, and governance for AI-related change?",
+      "toe_dimension": "organization"
+    },
+    {
+      "theme": "",
+      "question": "What evidence shows how an organization is preparing its people, leadership, and governance for AI-related change in this evidence?",
+      "toe_dimension": "organization"
+    },
+    {
+      "theme": "",
+      "question": "What evidence shows how an organization is preparing its people, leadership, and governance for AI-related change in this evidence?",
+      "toe_dimension": "organization"
+    },
+    {
+      "theme": "",
+      "question": "What evidence shows how an organization is preparing its people, leadership, and governance for AI-related change in this evidence?",
+      "toe_dimension": "organization"
+    },
+    {
+      "theme": "",
+      "question": "What evidence shows how an organization is preparing its people, leadership, and governance for AI-related change in this evidence?",
+      "toe_dimension": "organization"
+    },
+    {
+      "theme": "",
+      "question": "What evidence shows how an organization is preparing its people, leadership, and governance for AI-related change in this evidence?",
+      "toe_dimension": "organization"
+    },
+    {
+      "theme": "",
+      "question": "What evidence shows how an organization is preparing its people, leadership, and governance for AI-related change in this evidence?",
+      "toe_dimension": "organization"
+    },
+    {
+      "theme": "",
+      "question": "What evidence shows how external regulation, partners, customers, or market forces affect an organization’s AI readiness?",
+      "toe_dimension": "environment"
+    },
+    {
+      "theme": "",
+      "question": "What evidence shows how external regulation, partners, customers, or market forces affect an organization’s AI readiness in this evidence?",
+      "toe_dimension": "environment"
+    },
+    {
+      "theme": "",
+      "question": "What evidence shows how external regulation, partners, customers, or market forces affect an organization’s AI readiness in this evidence?",
+      "toe_dimension": "environment"
+    }
+  ],
+  "immutable": true,
+  "status": "active"
+}

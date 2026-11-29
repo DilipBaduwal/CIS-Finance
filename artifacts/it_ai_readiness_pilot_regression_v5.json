@@ -1,0 +1,63 @@
+{
+  "industry": "Information Technology",
+  "fiscal_year": "2025-2026",
+  "feature_names": [
+    "theme_0",
+    "theme_1",
+    "theme_2",
+    "theme_3",
+    "theme_4",
+    "theme_5",
+    "theme_6",
+    "theme_7",
+    "theme_8",
+    "theme_9"
+  ],
+  "coefficients": [
+    0.7037996415980727,
+    1.9793690496174391e-13,
+    2.815198566391202,
+    1.4075992831952215,
+    1.8592936007861545,
+    -1.4601156136192626,
+    2.78636857621831,
+    0.1995889935834829,
+    1.9421012775306832,
+    2.6459009191280947
+  ],
+  "intercept": 34.976061622057514,
+  "predictions": [
+    {
+      "company": "INFY",
+      "target_score": 48.9,
+      "predicted_score": 49.2
+    },
+    {
+      "company": "TCS",
+      "target_score": 53.3,
+      "predicted_score": 52.3
+    },
+    {
+      "company": "WIPRO",
+      "target_score": 48.9,
+      "predicted_score": 50.2
+    },
+    {
+      "company": "HCLTECH",
+      "target_score": 88.0,
+      "predicted_score": 85.7
+    },
+    {
+      "company": "TATASTEEL",
+      "target_score": 83.6,
+      "predicted_score": 85.7
+    },
+    {
+      "company": "TRENT",
+      "target_score": 100.0,
+      "predicted_score": 99.5
+    }
+  ],
+  "training_rows": 6,
+  "provisional": true
+}

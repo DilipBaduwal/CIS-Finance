@@ -1,0 +1,58 @@
+{
+  "industry": "Information Technology",
+  "fiscal_year": "2025-2026",
+  "feature_names": [
+    "theme_0",
+    "theme_1",
+    "theme_2",
+    "theme_3",
+    "theme_4",
+    "theme_5",
+    "theme_6",
+    "theme_7",
+    "theme_8",
+    "theme_9"
+  ],
+  "coefficients": [
+    0.7745984066869309,
+    1.4488754899245832e-13,
+    3.0983936267465078,
+    1.5491968133735379,
+    2.085059422750489,
+    -1.4908057986156482,
+    2.712537547342365,
+    0.29712681206738956,
+    1.6256432022986451,
+    2.4002416089851732
+  ],
+  "intercept": 34.3915698054047,
+  "predictions": [
+    {
+      "company": "INFY",
+      "target_score": 48.9,
+      "predicted_score": 49.1
+    },
+    {
+      "company": "TCS",
+      "target_score": 53.3,
+      "predicted_score": 52.3
+    },
+    {
+      "company": "WIPRO",
+      "target_score": 48.9,
+      "predicted_score": 50.5
+    },
+    {
+      "company": "HCLTECH",
+      "target_score": 88.0,
+      "predicted_score": 87.6
+    },
+    {
+      "company": "LTM",
+      "target_score": 100.0,
+      "predicted_score": 99.7
+    }
+  ],
+  "training_rows": 5,
+  "provisional": true
+}

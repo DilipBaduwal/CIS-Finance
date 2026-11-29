@@ -1,0 +1,412 @@
+{
+  "industry": "Information Technology",
+  "fiscal_year": "2025-2026",
+  "companies": [
+    "TCS",
+    "INFY",
+    "WIPRO"
+  ],
+  "source_chunk_count": 215,
+  "cluster_count": 30,
+  "recurring_theme_count": 11,
+  "themes": [
+    {
+      "cluster_id": "theme-1",
+      "toe_dimension": "technology",
+      "support_count": 3,
+      "supporting_companies": [
+        "INFY",
+        "TCS",
+        "WIPRO"
+      ],
+      "chunk_ids": [
+        "00076f05-463c-5670-a7e8-86a7e060938f",
+        "05c67ad9-f5ea-5b88-9b2c-698b76d7c8b2",
+        "07872fb2-0c3a-5f29-879f-d8a944358cd9",
+        "0d050b7c-5c0c-5b95-b8bc-a23c15d58b27",
+        "147ff232-edf8-560f-88ac-9253c96ab14e",
+        "24034e5b-820c-5e68-a0df-61f8dfe551d1",
+        "3496890f-999e-5236-bcbf-77ada018c37f",
+        "42b65589-341f-5e4a-9861-9b140b171ba5",
+        "43a77353-09f7-5b93-b0c0-945ce7026bd0",
+        "484dc679-dd98-5313-8062-9d1689bf3c96",
+        "4cded945-a34e-5042-b9dd-a474c411e6c8",
+        "8176b542-e1d2-5031-8993-c81df555eb3e",
+        "86b48060-68d4-5092-93b2-f8a7d7bf3010",
+        "8818ee56-8499-50bd-a582-9667b2fb3642",
+        "ae07338d-4802-5c01-b557-8b9aba3d9244",
+        "cb0c0802-2fbf-57e7-882f-4dbb07ce2089",
+        "d44064cc-fcf8-57f4-86b4-3c4229a9ba6a",
+        "ead2e79b-bbbb-52b3-98da-48383a1998ee",
+        "fd50a648-9a79-5340-8fd5-7f40d353699a"
+      ],
+      "representative_chunk_id": "00076f05-463c-5670-a7e8-86a7e060938f",
+      "question": "What evidence shows how an organization is building AI-ready technology capabilities related to infrastructure tools data models and applications providing the?",
+      "question_status": "needs_human_review",
+      "question_generation": "deterministic_local_fallback",
+      "representative_evidence_preview": "infrastructure, tools, data, models, and\napplications, providing the essential\nbuilding blocks required to design, deploy\nand operationalise AI securely and at\nscale. By bringing together resilient\ndigital infrastructure, standardised AI\nand engineering tools, trusted data\nfoundations, a mix of foundational\nand domain-specific models, and\nAI-embedded business applications,\nthe AI Stack allows intelligence to\nbe seamlessly integrated into core\nenterprise processes. This approach\nenables enterpris"
+    },
+    {
+      "cluster_id": "theme-4",
+      "toe_dimension": "organization",
+      "support_count": 3,
+      "supporting_companies": [
+        "INFY",
+        "TCS",
+        "WIPRO"
+      ],
+      "chunk_ids": [
+        "01d4774b-1fc5-5c8a-ae13-951a06c4fdf7",
+        "091e6dd8-f97a-5517-ad8a-66a99ecd4bb7",
+        "0a0b6de4-c529-5254-b002-c8739c1305f4",
+        "120e6c3a-b594-551f-a29c-40ebf70e6203",
+        "1c235bbe-31c3-5e4e-87be-e1b230c87eb1",
+        "1d11aaab-278b-55e1-9003-f1118abdeb41",
+        "2b1c6544-74a6-562e-8566-2dee0f46e2b3",
+        "38f6c3dc-9c2e-5d18-8a6d-8eb22bb6c861",
+        "39de01f9-65f8-5ea7-916e-2f62aee999f7",
+        "4764d534-a6d0-5d4b-8516-ee7304677eca",
+        "491b65fc-0184-5422-8f97-4fdf0287a53d",
+        "4a20d9f4-95b1-5721-94fc-3c5ebbdef603",
+        "504d1e9a-79d0-5718-8d25-e17b5d69041f",
+        "5753e7e5-4008-5072-b2a1-b78713458785",
+        "59cb0e94-8558-5f50-8c74-c6f31cafb490",
+        "625b26dc-f546-5aa9-a513-dc6c0a29a9db",
+        "6491ddb7-03a7-5ff3-b10e-be65a9fb8662",
+        "777a099f-d3bb-5391-94b2-44f8917058ae",
+        "8185e0a7-82af-5146-ba5e-791132d81085",
+        "84d93f2e-7b1a-5fbe-8212-ccae54d17511",
+        "8670d5fe-b3e1-5145-a0b9-dec50f7cd402",
+        "8d6832c8-cc9c-5d95-b5ca-4256ddb1b02a",
+        "99a2a765-235e-5d53-bf0a-43fdba42c527",
+        "a847d4d6-0391-5230-97ba-6fb6118076a8",
+        "a8f6ee32-e04d-5bd2-b7a3-4099e71727d2",
+        "d43d7899-22c3-5c6d-80fb-86a8528d654b",
+        "d4aa32c0-613d-5b02-b78b-52f24e63c8b3",
+        "d6331808-acc6-5f26-a6fa-84fc503917a9",
+        "dcc9faed-c253-5e2c-bc71-7d6d06f4c028",
+        "dcd1cbb1-2a20-5af2-b406-86e6954d917c",
+        "e582249c-fc5f-5140-8b56-23bd50354d58",
+        "f11a2587-791c-5ffe-ae11-92d09c135ca2",
+        "f9a16d98-c0d7-55e3-9ca0-59e8dd30db81",
+        "f9ebbcb0-5886-5808-9c6a-9359bac56823",
+        "fec3b28d-7d18-594e-8bcc-406eb44a1e98",
+        "ffc7ee49-13b2-546e-96d7-2162373b0fa6"
+      ],
+      "representative_chunk_id": "8185e0a7-82af-5146-ba5e-791132d81085",
+      "question": "What evidence shows how an organization is preparing its people, leadership, and governance for AI-related change?",
+      "question_status": "needs_human_review",
+      "question_generation": "deterministic_local_fallback",
+      "representative_evidence_preview": "outcomes at scale.\nInternally, for the Company’s own IT and\nBusiness, TCS is deploying AI-first solutions\nto drive productivity, efficiency and\nbetter experience.\nTCS employees generated new ideas\nand built solutions with AI. The\ninitiative was distinguished by the\ndiversity of participation, bringing\ntogether employees across all\nseniority levels and spanning both\nfunctional and technical domains.\nTCS conducted the world’s largest\nAI Hackathon involving 281, 000+\nemployees participating from\n55"
+    },
+    {
+      "cluster_id": "theme-5",
+      "toe_dimension": "organization",
+      "support_count": 3,
+      "supporting_companies": [
+        "INFY",
+        "TCS",
+        "WIPRO"
+      ],
+      "chunk_ids": [
+        "02896ed6-96c9-5f9e-9ef4-bb06c3f24b64",
+        "29997ea0-baef-5f37-b9e2-942cff4ca1e3",
+        "31f4c93c-ad5f-504c-8264-56c6ddb4c907",
+        "77f065b7-404c-5f8f-a9b3-5eb1442055ee",
+        "87f19a18-c267-577c-b5f5-71c414bd1aa0",
+        "8a11778e-3328-571f-afd6-a696c1021fe9",
+        "9310d592-023c-5c09-9765-b76be742d6c0",
+        "975f148d-c815-55a5-99fb-71b85a58a07f",
+        "c06c6431-3274-5c67-bb04-b9bcf1f57dfd",
+        "dbe761c1-c317-5e11-af22-284f4b97070e",
+        "e67dae7b-daa0-5351-870f-32051a5c8a11"
+      ],
+      "representative_chunk_id": "975f148d-c815-55a5-99fb-71b85a58a07f",
+      "question": "What evidence shows how an organization is preparing its people, leadership, and governance for AI-related change in this evidence?",
+      "question_status": "needs_human_review",
+      "question_generation": "deterministic_local_fallback",
+      "representative_evidence_preview": "the foregoing factors, our profit attributable to equity\nholders increased by ₹620 million or 0.47%, from\n₹131,354 million for the year ended March 31, 2025, to\n₹131,974 million for the year ended March 31, 2026.\nIT Services Results of Operations for the\nYears Ended March 31, 2026\nand 2025\nOur gross profit as a percentage of revenue from our IT\nServices segment decreased by 92 bps. This decline was\nprimarily driven by an increase in employee compensation\nby ₹23,552 million due to the impact of s"
+    },
+    {
+      "cluster_id": "theme-23",
+      "toe_dimension": "organization",
+      "support_count": 3,
+      "supporting_companies": [
+        "INFY",
+        "TCS",
+        "WIPRO"
+      ],
+      "chunk_ids": [
+        "75857920-0690-590d-86d4-7d44fcbb5de3",
+        "7e1b2561-b9f0-555b-bedc-a5513f8c19ea",
+        "88140b23-c375-5b8d-b88f-892e17f1980a",
+        "9fb9991a-1d03-55eb-b711-a3706ccb7fb7",
+        "9fba0ba8-55f0-5b30-9821-2d6073885136",
+        "b777d4b3-a3a4-5d9e-b911-36b976f77ebb",
+        "df448b90-a3a2-5a5e-8f20-9a56b5109ae8",
+        "e9b64285-cc85-501a-9ee8-ec449056d13f",
+        "ecd381b7-9b6b-5c14-a42b-72ede457e021",
+        "f5480959-fab0-5224-994e-b04bb90892a8"
+      ],
+      "representative_chunk_id": "75857920-0690-590d-86d4-7d44fcbb5de3",
+      "question": "What evidence shows how an organization is preparing its people, leadership, and governance for AI-related change in this evidence?",
+      "question_status": "needs_human_review",
+      "question_generation": "deterministic_local_fallback",
+      "representative_evidence_preview": "cl i ents’ transf orm ati on j ourney . C l i ents\ng enerati ng ov er U S $ 1 0 0 m i l l i on rev enue\nannual l y rose b y 2 to 66, and th e U S $ 50\nm i l l i on rev enue b and i ncreased b y 9 to\n1 39 cl i ents. Y our com pany si g ned sev eral\nl arg e d eal s i ncl ud i ng 5 m eg a d eal s i n th e\ny ear resul ti ng i n a strong d em and . T h e\ntotal contract v al ue ex ceed ed U S $ 40 b n.\nT h e B oard h as recom m end ed a f i nal\nd i v i d end of H 31 / - per sh are, sub j ect\nto y our "
+    },
+    {
+      "cluster_id": "theme-6",
+      "toe_dimension": "organization",
+      "support_count": 2,
+      "supporting_companies": [
+        "INFY",
+        "WIPRO"
+      ],
+      "chunk_ids": [
+        "03fb8ea2-2cba-5849-8c39-0683bd7154ea",
+        "35885aa6-3796-556a-b679-6c2b7587133c",
+        "6d812e63-4692-55a8-b7b4-3d6614f9fff2",
+        "77f0498a-02ec-5829-93fa-215f832e1707",
+        "950d2a34-54e0-52bd-a7ed-c2bfafc633c4",
+        "c3f655ca-4fb9-5d55-844b-8f534e6ff57d",
+        "cb3e1df3-c10f-5867-8b56-8e7429ee26f6",
+        "d5cce509-1037-5b65-980f-3d7733bd02b9",
+        "f1058acc-b505-5697-82ea-e88f3e3d8d80",
+        "fc28afa1-f25b-5194-8a23-9bb2c7172b18"
+      ],
+      "representative_chunk_id": "77f0498a-02ec-5829-93fa-215f832e1707",
+      "question": "What evidence shows how an organization is preparing its people, leadership, and governance for AI-related change in this evidence?",
+      "question_status": "needs_human_review",
+      "question_generation": "deterministic_local_fallback",
+      "representative_evidence_preview": "enterprise grows, its people grow with it.\nAnd it extends to how we manage our operations. 94% of\nour energy comes from renewable sources. We treat all our\nwastewater, and treated and reused wastewater forms 34%\nof our total water consumption across owned facilities. 98%\nof waste is recycled. Progress in business must be progress\nthe environment can sustain.\n66%\nof our economic interest is pledged towards\nphilanthropy through the Azim Premji Foundation.\nIn addition, Wipro Foundation, Wipro’s Cor"
+    },
+    {
+      "cluster_id": "theme-10",
+      "toe_dimension": "organization",
+      "support_count": 2,
+      "supporting_companies": [
+        "INFY",
+        "WIPRO"
+      ],
+      "chunk_ids": [
+        "10d720a6-26f3-5c93-b961-6db2b627538c",
+        "4e27993c-3e59-5277-afc3-2372982e4e4b",
+        "6886ede8-b21c-5396-bf9a-67958dfec248",
+        "805e5548-3ceb-508d-834c-8461e99a24df",
+        "823584a5-d03d-5bea-a7f5-7052046a7681",
+        "9bd72b40-2be6-50ed-87cf-259ae58093cd",
+        "ac1af86b-5e58-564a-8de3-69418ef01578",
+        "be84e937-550a-533c-bee5-2c6c8a774643",
+        "f401d740-5f31-5bc8-8cd7-b3e88bd156f1"
+      ],
+      "representative_chunk_id": "6886ede8-b21c-5396-bf9a-67958dfec248",
+      "question": "What evidence shows how an organization is preparing its people, leadership, and governance for AI-related change in this evidence?",
+      "question_status": "needs_human_review",
+      "question_generation": "deterministic_local_fallback",
+      "representative_evidence_preview": "• Infosys has been recognized as a\nGlobal Top Employer for the sixth\nconsecutive year.\n• Best-in-class employee experience\nand learning\n• Safe and inclusive workplaces\nNatural and Manufactured Capital\n7th year Carbon neutral\n71.22% Reduction in Scope 1 and 2 emissions\nASSURE Transforming India’s building sector\nSocial and Relationship Capital\n15 mn + People enabled in digital skills\n443 New client accounts\n3,00,000+ Rural families continue to benefit from our\ncarbon offset projects\n• Productive,"
+    },
+    {
+      "cluster_id": "theme-14",
+      "toe_dimension": "organization",
+      "support_count": 2,
+      "supporting_companies": [
+        "TCS",
+        "WIPRO"
+      ],
+      "chunk_ids": [
+        "1cf43247-0fca-558b-baf7-733fbf3bf5f8",
+        "343e7b12-5b1d-5da7-ba26-bcefa926027f",
+        "5142aeed-ff2f-5420-b5f6-96a87810f8f2",
+        "56f49302-52e7-5ec7-bc95-dc0f7f0d92fe",
+        "6bf12f74-d695-5d84-be0f-789bf86eb19b",
+        "b5807331-ac96-5a0b-9fca-a58fe1fff482",
+        "e4cc623b-4ecc-5196-a9d3-0ad48e2fdecb",
+        "f606c9ab-afa4-5db5-afc8-8a96b649cea2",
+        "f64457a2-9d40-5eb9-b84e-8f55d2a08386"
+      ],
+      "representative_chunk_id": "56f49302-52e7-5ec7-bc95-dc0f7f0d92fe",
+      "question": "What evidence shows how an organization is preparing its people, leadership, and governance for AI-related change in this evidence?",
+      "question_status": "needs_human_review",
+      "question_generation": "deterministic_local_fallback",
+      "representative_evidence_preview": "Process Services–and two business units: our AI-Native\nBusiness & Platforms Unit and Capco.\nStrategic Market Units bring market proximity and client\nrelevance, while the Global Business Lines and business\nunits provide depth, specialization, and execution scale.\nConsulting-led\nAmericas 1\nConsulting\nTechnology Services\nEngineering\nBusiness Process Services\nAI-Native Business & Platforms Unit\nCapco\nAmericas 2\nEurope\nAPMEA\nOperating Model\nIndustry Sectors Organized by Regions\nHorizontals Organized "
+    },
+    {
+      "cluster_id": "theme-22",
+      "toe_dimension": "organization",
+      "support_count": 2,
+      "supporting_companies": [
+        "INFY",
+        "WIPRO"
+      ],
+      "chunk_ids": [
+        "754ec1de-7ca3-50c0-94cf-50f47bba6486",
+        "95545e44-b0f9-5321-9c9d-177453e007bf",
+        "99299653-7eaf-569b-8570-f6802773214b",
+        "a624192b-c417-5a65-9879-464292530696",
+        "c0fa73f5-8cad-58c2-af8e-391e4f974907",
+        "e484e54a-6f89-5e0d-a052-5481bb76c099",
+        "f36ddf17-c7d5-5377-9a97-688543739187"
+      ],
+      "representative_chunk_id": "e484e54a-6f89-5e0d-a052-5481bb76c099",
+      "question": "What evidence shows how an organization is preparing its people, leadership, and governance for AI-related change in this evidence?",
+      "question_status": "needs_human_review",
+      "question_generation": "deterministic_local_fallback",
+      "representative_evidence_preview": "Vendor Assessment\n- India IT/Digital Transformation Services for Public Sector\n2025 Vendor Assessment\n- Worldwide IT and Engineering Services for Software-\nDefined Vehicles 2025 Vendor Assessment\n- Worldwide Industrial IoT End-to-End Engineering and\nLife-Cycle Services 2025 Vendor Assessment\n- Intelligent Supply Chain Services, 2025\n- Worldwide Supply Chain SAP Ecosystem Services 2025-\n2026 Vendor Assessment\nCLOUD\nDIGITAL\nRated as leader by\nGartner, IDC and Everest\nExcellence in\ncomposable banki"
+    },
+    {
+      "cluster_id": "theme-3",
+      "toe_dimension": "environment",
+      "support_count": 3,
+      "supporting_companies": [
+        "INFY",
+        "TCS",
+        "WIPRO"
+      ],
+      "chunk_ids": [
+        "014817ab-4a9c-5137-8f5b-ceba30c954e2",
+        "0447dbe4-e500-5129-8924-941e1ab4e49b",
+        "064fb522-df35-5ef6-84a1-fe00f1bda9da",
+        "0b886943-18fe-5033-96dd-de0589914485",
+        "0f003cf0-0422-5e2d-8f8c-adbf2122d094",
+        "1359f230-f725-5d1f-8031-5b78feb6ba7d",
+        "34c2f584-9e72-5818-b8e6-76f8164a1c2e",
+        "3cb59699-95eb-59f9-9aea-b4b2bece4609",
+        "3ce84f4e-2592-56ad-b249-f0b1f6b1e21c",
+        "4664b1d5-db27-5517-b1a2-1ed209f72050",
+        "56d0d1f1-1b51-58a1-b446-8aa4d675e058",
+        "59a21a08-19c8-5215-832a-02514a83ea00",
+        "5b6cc42e-363d-5a25-a189-2ed7030009bc",
+        "6a841f68-9020-50e9-9f26-3c15fac88b2d",
+        "6b3e5563-61ea-5632-a5dd-4d0b74d9e8e5",
+        "6b42962e-5eba-52d4-ac02-c13579f5f41b",
+        "6f6f9591-8b0e-55b8-81b5-a1264c1ad14a",
+        "706f643a-2d5d-5346-8153-da85357b991a",
+        "735de0c2-bcd2-5866-a01d-740398ac2821",
+        "7da87fd9-9bde-5626-92b8-23b89202eb56",
+        "844e77b1-dff1-5525-8dae-6d4233ecf8b9",
+        "8aeb4cc8-8dae-542d-9835-3c83c7a5d772",
+        "8de67b5e-b984-5e2b-936d-a447f5de933c",
+        "983c2ac0-8e82-55f9-a8a7-20c1db3f83a1",
+        "9c5949fd-1d71-55db-b3a4-b4d9ba66a6ca",
+        "a0df70f0-0da3-5380-a191-a9cac3a035eb",
+        "a4e3d83c-6a8a-5408-b981-cd8dbed26f49",
+        "a7c5c0d3-6277-59f8-a8e6-485da79345c1",
+        "ac478ff0-393b-5ead-b6cd-85c6337fb3f3",
+        "b11b4231-49ef-5851-be4e-2cf16938539d",
+        "b808049a-b6dd-5722-9178-6b28844ef0b3",
+        "be304499-78f3-54f6-8cf7-2ba2f1aa52f9",
+        "c340d533-054a-50e9-b504-aa0e32bb1113",
+        "cd44986c-91c2-5196-9038-86846a5b33c4",
+        "cd51d74b-7c75-5a99-b5ed-9d9cff8e12f2",
+        "ce1afa4a-c758-51e7-83a9-1b0c815a05a9",
+        "d1736234-6e79-5e3f-b66a-5741043e91ea",
+        "e0520812-8db5-50b5-a87e-e4f99edceeba",
+        "e4c92636-8176-5098-b99b-e4f5e1cee547"
+      ],
+      "representative_chunk_id": "0b886943-18fe-5033-96dd-de0589914485",
+      "question": "What evidence shows how external regulation, partners, customers, or market forces affect an organization’s AI readiness?",
+      "question_status": "needs_human_review",
+      "question_generation": "deterministic_local_fallback",
+      "representative_evidence_preview": "AI-led aspiration supported by five pillar transformation to lead in the AI era. The event\nfeatured leadership presentations, AI rapid build immersion sessions and showcased\ncustomer case studies across the Infrastructure to Intelligence stack, reinforcing TCS as a\nfull stack AI services partner for enterprises.\nM\neeti ng s1\n750 +\nH ours\n30 0 +\nEcosystem Partners and Alliances\nTCS strengthened its partner ecosystem\nacross hyperscalers, enterprise platforms,\ndeep tech companies, and industry\ncoll"
+    },
+    {
+      "cluster_id": "theme-11",
+      "toe_dimension": "environment",
+      "support_count": 2,
+      "supporting_companies": [
+        "INFY",
+        "WIPRO"
+      ],
+      "chunk_ids": [
+        "14f1592a-79be-515b-a70c-065ff9bad57e",
+        "d60833db-5fc5-597c-8259-10887e395611",
+        "d6cf70c9-0147-5c3c-ac7e-5b8f708af8a5",
+        "d754d31e-9803-59d1-83d2-99d609fea73c",
+        "e2b6e16f-1cb5-5dff-a404-85dde6e8af77"
+      ],
+      "representative_chunk_id": "e2b6e16f-1cb5-5dff-a404-85dde6e8af77",
+      "question": "What evidence shows how external regulation, partners, customers, or market forces affect an organization’s AI readiness in this evidence?",
+      "question_status": "needs_human_review",
+      "question_generation": "deterministic_local_fallback",
+      "representative_evidence_preview": "brand six years in a row\nGlobal Top\nEmployer 2026\nfor the sixth\nconsecutive year\nNote:\n(1) Comprise cash and cash equivalents, current and non-current investments excluding\ninvestments in equity and preference shares, and others.\n(2) Free cash flow is defined as net cash provided by operating activities less capital\nexpenditure as per the Consolidated Statement of Cash Flows prepared under IFRS.\n(3) Excludes the effect of, the provisions of The Labour Codes notified by The Government\nof India on"
+    },
+    {
+      "cluster_id": "theme-16",
+      "toe_dimension": "environment",
+      "support_count": 2,
+      "supporting_companies": [
+        "INFY",
+        "WIPRO"
+      ],
+      "chunk_ids": [
+        "3156c612-23b9-560c-b556-5032dc364f65",
+        "70e0dea8-6616-52ca-b4a0-71666bc23cc7",
+        "72cf1cf3-5c50-546e-9a9c-7bfadfccf70e",
+        "a8e2530b-484e-58fb-9971-f885fc73538a"
+      ],
+      "representative_chunk_id": "a8e2530b-484e-58fb-9971-f885fc73538a",
+      "question": "What evidence shows how external regulation, partners, customers, or market forces affect an organization’s AI readiness in this evidence?",
+      "question_status": "needs_human_review",
+      "question_generation": "deterministic_local_fallback",
+      "representative_evidence_preview": "₹9,416 million ($100 million) related to capital expenditures\non the construction or expansion of software development\nfacilities and ₹52,214 million ($556 million) related to other\npurchase obligations. Plans to construct or expand our\nsoftware development facilities are determined by our\nbusiness requirements.\nAs discussed above, cash generated from operations is our\nprimary source of liquidity. We believe that our cash and cash\nequivalents, along with cash generated from operations,\nwill be s"
+    }
+  ],
+  "theme_count": 11,
+  "regeneration_complete": true,
+  "scoring_ready": false,
+  "scoring_note": "Questions require human review before numerical scoring.",
+  "company_metrics": {
+    "0:INFY": null,
+    "0:TCS": null,
+    "0:WIPRO": null,
+    "1:INFY": {
+      "company": "INFY",
+      "status": "needs_review",
+      "error": "ValueError"
+    },
+    "1:TCS": {
+      "company": "TCS",
+      "status": "needs_review",
+      "error": "ValueError"
+    },
+    "1:WIPRO": null,
+    "2:INFY": {
+      "company": "INFY",
+      "status": "needs_review",
+      "error": "JSONDecodeError"
+    },
+    "2:TCS": null,
+    "2:WIPRO": {
+      "company": "WIPRO",
+      "status": "needs_review",
+      "error": "JSONDecodeError"
+    },
+    "3:INFY": null,
+    "3:TCS": {
+      "company": "TCS",
+      "status": "needs_review",
+      "error": "ValueError"
+    },
+    "3:WIPRO": null,
+    "4:INFY": null,
+    "4:WIPRO": null,
+    "5:INFY": null,
+    "5:WIPRO": null,
+    "6:TCS": null,
+    "6:WIPRO": null,
+    "7:INFY": null,
+    "7:WIPRO": null,
+    "8:INFY": null,
+    "8:TCS": null,
+    "8:WIPRO": null,
+    "9:INFY": {
+      "company": "INFY",
+      "status": "needs_review",
+      "error": "JSONDecodeError"
+    },
+    "9:WIPRO": null,
+    "10:INFY": null,
+    "10:WIPRO": null
+  },
+  "company_metric_extraction_complete": true
+}

@@ -1,0 +1,31 @@
+{
+  "metrics": {
+    "0": {
+      "status": "needs_review",
+      "error": "JSONDecodeError"
+    },
+    "1": {
+      "value": 281000.0,
+      "unit": "",
+      "direction": "higher_is_better",
+      "evidence_quote": "TCS conducted the world\u2019s largest AI Hackathon involving 281, 000+ employees participating from 55 countries",
+      "page": 0,
+      "confidence": 1.0
+    },
+    "2": null,
+    "3": {
+      "status": "needs_review",
+      "error": "JSONDecodeError"
+    },
+    "4": null,
+    "5": null,
+    "6": {
+      "status": "needs_review",
+      "error": "JSONDecodeError"
+    },
+    "7": null,
+    "8": null,
+    "9": null,
+    "10": null
+  }
+}

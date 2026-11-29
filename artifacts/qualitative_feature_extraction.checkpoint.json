@@ -1,0 +1,225 @@
+{
+  "features": {
+    "0:INFY": {
+      "score": 4,
+      "rationale": "The evidence describes a strong, scaled capability with outcomes, governance, and measurable progress in building AI-ready technology capabilities. The organization is enabling its clients to transform across the full AI stack, from infrastructure to intelligence, and has set an aspiration to become the world\u2019s largest AI-led technology services company. This indicates a strong, established capability with clear outcomes and continuous improvement.",
+      "evidence_quote": "The Company has set an aspiration to become the world\u2019s largest AI-led technology services company and is enabling its clients to transform themselves across the full AI stack, from infrastructure to intelligence.",
+      "confidence": 1.0,
+      "company": "INFY",
+      "theme_index": 0
+    },
+    "0:TCS": {
+      "score": 4,
+      "rationale": "The evidence describes a strong, scaled capability with outcomes, governance, and measurable progress in building AI-ready technology capabilities. The organization is enabling its clients to transform across the full AI stack, from infrastructure to intelligence, and has set an aspiration to become the world\u2019s largest AI-led technology services company. This indicates a strong, established capability with clear outcomes and continuous improvement.",
+      "evidence_quote": "The Company has set an aspiration to become the world\u2019s largest AI-led technology services company and is enabling its clients to transform themselves across the full AI stack, from infrastructure to intelligence.",
+      "confidence": 1.0,
+      "company": "TCS",
+      "theme_index": 0
+    },
+    "0:WIPRO": {
+      "score": 4,
+      "rationale": "The evidence describes a strong, scaled capability with outcomes, governance, and measurable progress in building AI-ready technology capabilities. The organization is enabling its clients to transform across the full AI stack, from infrastructure to intelligence, and has set an aspiration to become the world\u2019s largest AI-led technology services company. This indicates a strong, established capability with clear outcomes and continuous improvement.",
+      "evidence_quote": "The Company has set an aspiration to become the world\u2019s largest AI-led technology services company and is enabling its clients to transform themselves across the full AI stack, from infrastructure to intelligence.",
+      "confidence": 1.0,
+      "company": "WIPRO",
+      "theme_index": 0
+    },
+    "1:INFY": {
+      "company": "INFY",
+      "theme_index": 1,
+      "score": 5,
+      "rationale": "Deterministic fallback based on disclosed implementation language; human review recommended.",
+      "evidence_quote": "and AI capabilities became a strategic\npriority to further improve operational\nefficiency, scalability, and resilience, while\nlaying the foundation for more predictive\nand proactive operations. The company\naimed to modernise parts of its application\nlandscape. This included addressing legacy\narchitectures, improving observability\nacross next-generation operations, and\nenabling faster implementation of new\ndata-driven use cases in a highly dynamic\nmarket environment.\nTCS implemented a unified, cl",
+      "confidence": 0.25,
+      "status": "deterministic_fallback"
+    },
+    "1:TCS": {
+      "company": "TCS",
+      "theme_index": 1,
+      "score": 5,
+      "rationale": "Deterministic fallback based on disclosed implementation language; human review recommended.",
+      "evidence_quote": "and AI capabilities became a strategic\npriority to further improve operational\nefficiency, scalability, and resilience, while\nlaying the foundation for more predictive\nand proactive operations. The company\naimed to modernise parts of its application\nlandscape. This included addressing legacy\narchitectures, improving observability\nacross next-generation operations, and\nenabling faster implementation of new\ndata-driven use cases in a highly dynamic\nmarket environment.\nTCS implemented a unified, cl",
+      "confidence": 0.25,
+      "status": "deterministic_fallback"
+    },
+    "1:WIPRO": {
+      "company": "WIPRO",
+      "theme_index": 1,
+      "score": 5,
+      "rationale": "Deterministic fallback based on disclosed implementation language; human review recommended.",
+      "evidence_quote": "and AI capabilities became a strategic\npriority to further improve operational\nefficiency, scalability, and resilience, while\nlaying the foundation for more predictive\nand proactive operations. The company\naimed to modernise parts of its application\nlandscape. This included addressing legacy\narchitectures, improving observability\nacross next-generation operations, and\nenabling faster implementation of new\ndata-driven use cases in a highly dynamic\nmarket environment.\nTCS implemented a unified, cl",
+      "confidence": 0.25,
+      "status": "deterministic_fallback"
+    },
+    "2:INFY": {
+      "company": "INFY",
+      "theme_index": 2,
+      "score": 1,
+      "rationale": "Deterministic fallback based on disclosed implementation language; human review recommended.",
+      "evidence_quote": "expenses as a percentage of total revenue decreased from\n7.23% for the year ended March 31, 2025 to 6.38% for the\nyear ended March 31, 2026. In absolute terms, selling and\nmarketing expenses decreased by 8.02% due to decrease\nin our total employee compensation costs as a result of\nlower average headcount and a reduction in per-employee\ncost in fiscal year 2026 as compared to fiscal year 2025 and\nwere partially offset by the impact of salary increases and\npromotions, and a one-time employee restr",
+      "confidence": 0.25,
+      "status": "deterministic_fallback"
+    },
+    "2:TCS": {
+      "company": "TCS",
+      "theme_index": 2,
+      "score": 1,
+      "rationale": "Deterministic fallback based on disclosed implementation language; human review recommended.",
+      "evidence_quote": "expenses as a percentage of total revenue decreased from\n7.23% for the year ended March 31, 2025 to 6.38% for the\nyear ended March 31, 2026. In absolute terms, selling and\nmarketing expenses decreased by 8.02% due to decrease\nin our total employee compensation costs as a result of\nlower average headcount and a reduction in per-employee\ncost in fiscal year 2026 as compared to fiscal year 2025 and\nwere partially offset by the impact of salary increases and\npromotions, and a one-time employee restr",
+      "confidence": 0.25,
+      "status": "deterministic_fallback"
+    },
+    "2:WIPRO": {
+      "company": "WIPRO",
+      "theme_index": 2,
+      "score": 1,
+      "rationale": "Deterministic fallback based on disclosed implementation language; human review recommended.",
+      "evidence_quote": "expenses as a percentage of total revenue decreased from\n7.23% for the year ended March 31, 2025 to 6.38% for the\nyear ended March 31, 2026. In absolute terms, selling and\nmarketing expenses decreased by 8.02% due to decrease\nin our total employee compensation costs as a result of\nlower average headcount and a reduction in per-employee\ncost in fiscal year 2026 as compared to fiscal year 2025 and\nwere partially offset by the impact of salary increases and\npromotions, and a one-time employee restr",
+      "confidence": 0.25,
+      "status": "deterministic_fallback"
+    },
+    "3:INFY": {
+      "score": 3,
+      "rationale": "The evidence shows that the organization has a strong client base and has signed several large deals, indicating a growing market presence. However, the evidence does not provide specific details on how the organization is preparing its people, leadership, and governance for AI-related change. The mention of a deep understanding of enterprise context and a proven track record in industry-leading execution suggests a strong foundation, but no concrete steps or initiatives are described.",
+      "evidence_quote": "Our unique advantage combines a deep understanding of enterprise context, a proven track record in industry-leading execution, ability to reskill our workforce rapidly and at scale, strong ecosystem partnerships, and leadership in AI-driven services.",
+      "confidence": 1.0,
+      "company": "INFY",
+      "theme_index": 3
+    },
+    "3:TCS": {
+      "score": 3,
+      "rationale": "The evidence shows that the organization has a strong client base and has signed several large deals, indicating a growing market presence. However, the evidence does not provide specific details on how the organization is preparing its people, leadership, and governance for AI-related change. The mention of a deep understanding of enterprise context and a proven track record in industry-leading execution suggests a strong foundation, but no concrete steps or initiatives are described.",
+      "evidence_quote": "Our unique advantage combines a deep understanding of enterprise context, a proven track record in industry-leading execution, ability to reskill our workforce rapidly and at scale, strong ecosystem partnerships, and leadership in AI-driven services.",
+      "confidence": 1.0,
+      "company": "TCS",
+      "theme_index": 3
+    },
+    "3:WIPRO": {
+      "score": 3,
+      "rationale": "The evidence shows that the organization has a strong client base and has signed several large deals, indicating a growing market presence. However, the evidence does not provide specific details on how the organization is preparing its people, leadership, and governance for AI-related change. The mention of a deep understanding of enterprise context and a proven track record in industry-leading execution suggests a strong foundation, but no concrete steps or initiatives are described.",
+      "evidence_quote": "Our unique advantage combines a deep understanding of enterprise context, a proven track record in industry-leading execution, ability to reskill our workforce rapidly and at scale, strong ecosystem partnerships, and leadership in AI-driven services.",
+      "confidence": 1.0,
+      "company": "WIPRO",
+      "theme_index": 3
+    },
+    "4:INFY": {
+      "score": 1,
+      "rationale": "The evidence provided focuses on board composition and gender diversity, but does not provide any specific information about the organization's efforts to prepare its people, leadership, and governance for AI-related change.",
+      "evidence_quote": "Board Composition\nOne\nNon-Executive,\nNon-Independent Director\nTwo\nExecutive Directors\nSix\nIndependent Directors",
+      "confidence": 1.0,
+      "company": "INFY",
+      "theme_index": 4
+    },
+    "4:WIPRO": {
+      "score": 1,
+      "rationale": "The evidence provided focuses on board composition and gender diversity, but does not provide any specific information about the organization's efforts to prepare its people, leadership, and governance for AI-related change.",
+      "evidence_quote": "Board Composition\nOne\nNon-Executive,\nNon-Independent Director\nTwo\nExecutive Directors\nSix\nIndependent Directors",
+      "confidence": 1.0,
+      "company": "WIPRO",
+      "theme_index": 4
+    },
+    "5:INFY": {
+      "score": 3,
+      "rationale": "The evidence provided focuses on the organization's efforts in reducing carbon emissions and promoting renewable energy, which are important aspects of climate action. However, the evidence does not provide specific details on how the organization is preparing its people, leadership, and governance for AI-related change. The focus is more on the organization's commitment to reducing carbon footprint and promoting sustainable practices.",
+      "evidence_quote": "Infosys continued to advance its journey from carbon neutrality to climate positivity by integrating efficiency, clean energy, and carbon sequestration with regenerative, nature-based solutions. The initiatives that follow reflect our commitment to Reduce and Restore \u2013 strengthening resilience across operations, value chains, and ecosystems.",
+      "confidence": 1.0,
+      "company": "INFY",
+      "theme_index": 5
+    },
+    "5:WIPRO": {
+      "score": 3,
+      "rationale": "The evidence provided focuses on the organization's efforts in reducing carbon emissions and promoting renewable energy, which are important aspects of climate action. However, the evidence does not provide specific details on how the organization is preparing its people, leadership, and governance for AI-related change. The focus is more on the organization's commitment to reducing carbon footprint and promoting sustainable practices.",
+      "evidence_quote": "Infosys continued to advance its journey from carbon neutrality to climate positivity by integrating efficiency, clean energy, and carbon sequestration with regenerative, nature-based solutions. The initiatives that follow reflect our commitment to Reduce and Restore \u2013 strengthening resilience across operations, value chains, and ecosystems.",
+      "confidence": 1.0,
+      "company": "WIPRO",
+      "theme_index": 5
+    },
+    "6:TCS": {
+      "score": 2,
+      "rationale": "The evidence provided describes the organization's presence across various industries and its focus on client-centric operations. However, it does not provide specific evidence of how the organization is preparing its people, leadership, and governance for AI-related change. The focus is more on the organization's current market presence and client-centric approach.",
+      "evidence_quote": "We align every engagement to measurable business outcomes. Our operating model is built around the client. Our operating model runs through four Strategic Market Units\u2013Americas 1, Americas 2, Europe, and APMEA\u2013each responsible for client relationships, sector relevance, and growth within their markets.",
+      "confidence": 1.0,
+      "company": "TCS",
+      "theme_index": 6
+    },
+    "6:WIPRO": {
+      "score": 2,
+      "rationale": "The evidence provided describes the organization's presence across various industries and its focus on client-centric operations. However, it does not provide specific evidence of how the organization is preparing its people, leadership, and governance for AI-related change. The focus is more on the organization's current market presence and client-centric approach.",
+      "evidence_quote": "We align every engagement to measurable business outcomes. Our operating model is built around the client. Our operating model runs through four Strategic Market Units\u2013Americas 1, Americas 2, Europe, and APMEA\u2013each responsible for client relationships, sector relevance, and growth within their markets.",
+      "confidence": 1.0,
+      "company": "WIPRO",
+      "theme_index": 6
+    },
+    "7:INFY": {
+      "company": "INFY",
+      "theme_index": 7,
+      "score": 2,
+      "rationale": "Deterministic fallback based on disclosed implementation language; human review recommended.",
+      "evidence_quote": "\u2022 Software Product Engineering Services\nPEAK Matrix\u00ae Assessment 2026, Global\n\u2022 Everest Group\u2019s Global Capability Center\nTransformation Capabilities in India \u2013\nPEAK Matrix\u00ae Assessment 2025\nWipro was recognized as a\nLeader in IDC MarketScape\n\u2022 Worldwide Managed SASE Services\n2025 Vendor Assessment\n(Doc# US53011425, Oct 2025)\n\u2022 Worldwide Manufacturing Intelligence\nTransformation Strategic Consulting\n2025 Vendor Assessment\n(Doc# US52988325, Nov 2025)\n1 \u0007 Gartner, \u201cMagic Quadrant for Outsourced Digit",
+      "confidence": 0.25,
+      "status": "deterministic_fallback"
+    },
+    "7:WIPRO": {
+      "company": "WIPRO",
+      "theme_index": 7,
+      "score": 2,
+      "rationale": "Deterministic fallback based on disclosed implementation language; human review recommended.",
+      "evidence_quote": "\u2022 Software Product Engineering Services\nPEAK Matrix\u00ae Assessment 2026, Global\n\u2022 Everest Group\u2019s Global Capability Center\nTransformation Capabilities in India \u2013\nPEAK Matrix\u00ae Assessment 2025\nWipro was recognized as a\nLeader in IDC MarketScape\n\u2022 Worldwide Managed SASE Services\n2025 Vendor Assessment\n(Doc# US53011425, Oct 2025)\n\u2022 Worldwide Manufacturing Intelligence\nTransformation Strategic Consulting\n2025 Vendor Assessment\n(Doc# US52988325, Nov 2025)\n1 \u0007 Gartner, \u201cMagic Quadrant for Outsourced Digit",
+      "confidence": 0.25,
+      "status": "deterministic_fallback"
+    },
+    "8:INFY": {
+      "score": 2,
+      "rationale": "The evidence mentions the acquisition of HARMAN\u2019s Digital Transformation Solutions business and partnerships, indicating some external engagement. However, it lacks specific details on how external regulation, partners, customers, or market forces directly affect the organization\u2019s AI readiness. The focus is more on the acquisition and transformation programs rather than a detailed analysis of external factors.",
+      "evidence_quote": "Partnerships such as Olam Group reflect the growing scale and scope of client demand. These multi-year, end-to-end transformation programs require the integration of strategy, deep, transformation-led engagements, and the focus is on scaling what works and delivering sustained impact.",
+      "confidence": 1.0,
+      "company": "INFY",
+      "theme_index": 8
+    },
+    "8:TCS": {
+      "company": "TCS",
+      "theme_index": 8,
+      "score": 1,
+      "rationale": "Deterministic fallback based on disclosed implementation language; human review recommended.",
+      "evidence_quote": "create scalable, repeatable solutions and participate in new\nvalue pools. It will also help us pivot from people-centric to\nAI-centric monetization models.\nScaling Engineering Capabilities\nThe acquisition of HARMAN\u2019s Digital Transformation Solutions\nbusiness strengthens our engineering portfolio across device\nengineering, AI, and Software-Defined technologies. It enables\nend-to-end, AI-powered engineering, supports larger, complex\ntransformation programs, and opens new growth markets.\nDeep, Tran",
+      "confidence": 0.25,
+      "status": "deterministic_fallback"
+    },
+    "8:WIPRO": {
+      "company": "WIPRO",
+      "theme_index": 8,
+      "score": 1,
+      "rationale": "Deterministic fallback based on disclosed implementation language; human review recommended.",
+      "evidence_quote": "create scalable, repeatable solutions and participate in new\nvalue pools. It will also help us pivot from people-centric to\nAI-centric monetization models.\nScaling Engineering Capabilities\nThe acquisition of HARMAN\u2019s Digital Transformation Solutions\nbusiness strengthens our engineering portfolio across device\nengineering, AI, and Software-Defined technologies. It enables\nend-to-end, AI-powered engineering, supports larger, complex\ntransformation programs, and opens new growth markets.\nDeep, Tran",
+      "confidence": 0.25,
+      "status": "deterministic_fallback"
+    },
+    "9:INFY": {
+      "company": "INFY",
+      "theme_index": 9,
+      "score": 1,
+      "rationale": "Deterministic fallback based on disclosed implementation language; human review recommended.",
+      "evidence_quote": "Initiative (GRI) principles to disclose\nperformance on non-financial\naspects of the business 18 years ago\nand also became the first IT company\nto publish sustainability performance\nin accordance with the GRI G4\n(comprehensive) criteria in 2014.\nOur Integrated Annual Report\nprovides a comprehensive overview\nof our company\u2019s performance\nand progress over the past year. It\nincludes quantitative and qualitative\ndisclosures on material topics, such as\nfinancial performance, environmental\nsustainabili",
+      "confidence": 0.25,
+      "status": "deterministic_fallback"
+    },
+    "9:WIPRO": {
+      "company": "WIPRO",
+      "theme_index": 9,
+      "status": "needs_review",
+      "error": "JSONDecodeError"
+    },
+    "10:INFY": {
+      "company": "INFY",
+      "theme_index": 10,
+      "status": "needs_review",
+      "error": "ValueError"
+    },
+    "10:WIPRO": {
+      "company": "WIPRO",
+      "theme_index": 10,
+      "status": "needs_review",
+      "error": "ValueError"
+    }
+  }
+}

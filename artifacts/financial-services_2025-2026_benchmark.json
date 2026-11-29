@@ -1,0 +1,127 @@
+{
+  "industry": "Financial Services",
+  "fiscal_year": "2025-2026",
+  "companies": [
+    "BANKINDIA",
+    "IOB"
+  ],
+  "source_chunk_count": 200,
+  "cluster_count": 30,
+  "recurring_theme_count": 4,
+  "themes": [
+    {
+      "cluster_id": "theme-4",
+      "toe_dimension": "technology",
+      "support_count": 2,
+      "supporting_companies": [
+        "BANKINDIA",
+        "IOB"
+      ],
+      "chunk_ids": [
+        "01f69b6f-0c10-54cc-983a-c3fc597ca1fb",
+        "042a8dc8-20d5-51fc-a2b9-8046f2a7fc8b",
+        "047aacf9-f658-5532-bd3c-78bd62a9d3aa",
+        "110f2743-bd5a-5201-a977-2055c565c653",
+        "240c1824-c154-5714-8e18-9c31acdbabcf",
+        "2443c28c-3ddb-5249-8607-67b3f1addf72",
+        "2777adfa-d354-572b-97b6-1d889454ffd7",
+        "27b23e3b-0fa4-5767-89b3-05e0c4672a51",
+        "29b48e9d-dd7a-562b-ba4f-c74a4f6cba01",
+        "2b92bd67-0aa3-5677-ac20-4696af02ace7",
+        "2c2f7668-80d2-54b2-a299-6bc1a9a38c45",
+        "2ec6a428-4e2b-5e8c-98a1-dbdf7896ac40",
+        "34d83100-6fdd-5f76-9790-5fc8269dc519",
+        "36a5ddcd-2933-5e82-ba9e-903249f7efa1",
+        "3acf50a5-fb2e-5a6f-b978-815df98dc282",
+        "4979cd87-fd43-5a8d-8e16-f71b5926990f",
+        "55bbab7f-bb60-5647-9231-4ca0282e5123",
+        "5ae43ed8-b175-5799-9716-b5b1dc8a1fe4",
+        "63a7ac9f-7928-59f1-a7c8-a1beb23cf347",
+        "64bb7a4c-81fc-5a7f-a65c-e2a9d92de4c4",
+        "666a9ee2-1bc9-59d8-a9e9-7de996f5f533",
+        "66cf5d3a-07a3-541f-a72b-31581ec12104",
+        "69189de5-c5dd-5e14-8c78-7f87973ac256",
+        "79d59bce-cfa0-594f-a7c3-559f727c20b3",
+        "8082ef1c-549f-5292-a56c-d3e3f655fdef",
+        "88f485fc-5167-5f7e-9215-d4b9f67fc140",
+        "9002f069-0bd0-554d-a1b6-aa6ffd5a809f",
+        "94d24034-ee42-5fa8-8f54-eb4a758fba0b",
+        "98c7ebfe-58b2-59d4-aeeb-5a9bee629228",
+        "997fee47-2761-5d5b-9dfe-6cde0eca7c87",
+        "9d6e81d6-9c72-5079-b8e4-6a2d4de38cf7",
+        "a64a08b2-d6be-59e8-83be-c58ddcb96de4",
+        "b025125d-d0a5-5b42-842a-a4973b5eb6b3",
+        "b6ba75d4-9d9a-5452-bed0-3f9035fd4289",
+        "c49efc09-3e93-55be-a376-6c16ed8fe024",
+        "cfb82d95-2950-5119-9291-ce0b95642b5f",
+        "d2d98ff8-33b6-5803-a717-b1d82dbcf1e1",
+        "d8795b15-beb0-5a93-979b-d1759d7c3f84",
+        "e19550cd-d9b6-5a70-a91d-534a5b21590e",
+        "ebc789ef-7f3d-5fab-8237-dfdfb23c3601",
+        "ecb63f42-cbb9-5d94-b207-216aedd4551e"
+      ],
+      "representative_chunk_id": "66cf5d3a-07a3-541f-a72b-31581ec12104"
+    },
+    {
+      "cluster_id": "theme-2",
+      "toe_dimension": "technology",
+      "support_count": 2,
+      "supporting_companies": [
+        "BANKINDIA",
+        "IOB"
+      ],
+      "chunk_ids": [
+        "00f2d43d-caea-51bd-9289-cef7a1a8b78d",
+        "09b7050b-e471-52c2-a2de-9ade0f4a2060",
+        "2203ceea-8b02-53fe-9c82-637d296483d8",
+        "4f2e241a-8fcd-5f07-b225-9ce6eece10ab",
+        "55f2ab59-ddd0-509d-b205-45e235456b3c",
+        "6ecf1c06-5bc8-5a36-aa93-8f134736a7e0",
+        "75aae571-3987-527f-8d15-35e840c8137f",
+        "761a72bb-2fce-52f2-a5aa-3d93e971c8ea",
+        "7732d18c-6242-5d21-a241-00565fd12043",
+        "8e403d91-c605-5af5-834c-3f0634f08a0c",
+        "a3bac02c-d624-56b9-a70c-d9a3c0ea13cf",
+        "a72a56cf-396d-5a92-a536-b9f546ad6639",
+        "b8f374aa-5e17-57c8-86a1-2654cd8da80d",
+        "c19585a6-9a65-516c-8026-96a128592fd3",
+        "ccc66170-d070-5e7c-8044-9c21eb262707",
+        "d3e505c2-7a9d-5873-b65d-0ea911875e84",
+        "d70ce07e-3fe5-5fac-bebd-ba095a615b02",
+        "e3875651-a61b-54b8-bd03-4903b4e5db93",
+        "efa23b0c-6734-5d62-9776-be46dabc2fce",
+        "f285299d-beea-58e9-a855-27b05500713f"
+      ],
+      "representative_chunk_id": "75aae571-3987-527f-8d15-35e840c8137f"
+    },
+    {
+      "cluster_id": "theme-36",
+      "toe_dimension": "technology",
+      "support_count": 2,
+      "supporting_companies": [
+        "BANKINDIA",
+        "IOB"
+      ],
+      "chunk_ids": [
+        "e8afdddb-8ad8-5cec-9397-a9ecaab23408",
+        "f5214fd7-d233-5a6c-8027-bcc3e1b9d8b8",
+        "f8a3f9b4-8bfb-575c-a713-a1ffa949c559"
+      ],
+      "representative_chunk_id": "e8afdddb-8ad8-5cec-9397-a9ecaab23408"
+    },
+    {
+      "cluster_id": "theme-34",
+      "toe_dimension": "technology",
+      "support_count": 2,
+      "supporting_companies": [
+        "BANKINDIA",
+        "IOB"
+      ],
+      "chunk_ids": [
+        "d143a71e-2d45-5f0b-b3f9-6372f8e58292",
+        "db872701-0541-542b-85d6-ad7eccc5833a"
+      ],
+      "representative_chunk_id": "db872701-0541-542b-85d6-ad7eccc5833a"
+    }
+  ]
+}
