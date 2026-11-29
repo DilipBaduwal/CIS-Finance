@@ -271,7 +271,7 @@ def render_sample1_test_page(current_settings):
 
     export = Path(__file__).resolve().parent / "artifacts" / "healthcare_offline_export"
     companies_path = export / "companies.csv"
-    results_path = Path(__file__).resolve().parent / "artifacts" / "healthcare_offline_results" / "sample1_test_results.json"
+    results_dir = Path(__file__).resolve().parent / "artifacts" / "healthcare_offline_results"
     st.markdown('<div class="hero"><h1>Healthcare · sample1_test</h1><p>Local LLM quality testing against saved Healthcare chunks.</p></div>', unsafe_allow_html=True)
     st.info("Offline mode: Neon is not used. Existing local chunks are reused, and no documents are re-uploaded or re-chunked.")
     if not companies_path.exists():
@@ -287,8 +287,26 @@ def render_sample1_test_page(current_settings):
         for item in question_set.get("questions", [])
     }
     current_question_count = len(current_questions)
+    model_options = ["qwen3.5:9b", "gpt-oss:20b"]
+    selected_model = st.selectbox(
+        "Scoring model",
+        model_options,
+        index=model_options.index(current_settings.ollama_model) if current_settings.ollama_model in model_options else 0,
+        key="sample1_model",
+        help="Completion and results are tracked separately for each model.",
+    )
+    model_slug = selected_model.replace(":", "_")
+    model_results_path = results_dir / "sample1_test_results_{}.json".format(model_slug)
+    legacy_qwen_path = results_dir / "sample1_test_results.json"
+    results_path = model_results_path if model_results_path.exists() or selected_model != "qwen3.5:9b" else legacy_qwen_path
+    fresh_run = st.checkbox(
+        "Start a fresh run for this model",
+        value=False,
+        key="sample1_fresh_run",
+        help="Ignore saved results for the selected model and score all 30 questions again.",
+    )
     completed_question_ids = {}
-    if results_path.exists():
+    if results_path.exists() and not fresh_run:
         for result in json.loads(results_path.read_text(encoding="utf-8")):
             completed_question_ids.setdefault(result["company_id"], set()).add((result["question_id"], result.get("question_hash", "")))
     chunks_path = export / "chunks.csv"
@@ -304,7 +322,7 @@ def render_sample1_test_page(current_settings):
         "{} · {} · {} chunks".format(row["company_name"], row["symbol"], chunk_counts.get(row["company_id"], 0)): row["company_id"]
         for row in incomplete_companies
     }
-    st.caption("Current question set: {} questions. Completed companies are hidden until the question set changes.".format(current_question_count))
+    st.caption("Current question set: {} questions. Completion is tracked independently for {}.".format(current_question_count, selected_model))
     if complete_companies:
         st.success("✅ Completed companies: {}".format(", ".join(row["company_name"] for row in complete_companies)))
     selected = st.multiselect("Select one or more Healthcare companies", list(labels), key="sample1_company_selection")
@@ -320,11 +338,11 @@ def render_sample1_test_page(current_settings):
         root = Path(__file__).resolve().parent
         command = [sys.executable, "-u", str(root / "scripts" / "score_healthcare_question_set_offline.py"),
                    "--question-set", str(root / "artifacts" / "sample1_test.json"), "--top-k", str(int(top_k))]
-        if resume:
+        if resume and not fresh_run:
             command.append("--resume")
         for label in selected:
             command.extend(["--company-id", labels[label]])
-        environment = dict(os.environ, PYTHONPATH=str(root / "src") + os.pathsep + str(root / "scripts"))
+        environment = dict(os.environ, OLLAMA_MODEL=selected_model, PYTHONPATH=str(root / "src") + os.pathsep + str(root / "scripts"))
         output = st.empty()
         lines = []
         with st.status("Scoring sample1_test for selected companies…", expanded=True) as status:

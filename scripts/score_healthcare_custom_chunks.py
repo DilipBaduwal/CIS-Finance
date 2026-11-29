@@ -38,9 +38,15 @@ SCORING_RULES = (
 def score_one(settings, question, text):
     prompt = (
         f"Evaluate this annual-report passage for the healthcare AI-readiness question. {SCORING_RULES}\n"
-        f"Question: {question}\nEvidence: {text[:6000]}"
+        f"Question: {question}\nEvidence: {text[:6000]}\n"
+        "Return exactly one JSON object and no other text, using these keys: "
+        "relevant (boolean), score (integer 0-5 or null), confidence (number 0-1), "
+        "rationale (string), evidence_quote (string)."
     )
-    return request_scores(settings, prompt, SCHEMA, 384)
+    # GPT-OSS may use a substantial portion of its output budget for internal
+    # reasoning before emitting the JSON verdict. Keep one passage per request
+    # and allow enough room for the final structured response.
+    return request_scores(settings, prompt, SCHEMA, 2048)
 
 
 def request_scores(settings, prompt, schema, max_output_tokens):
@@ -48,10 +54,11 @@ def request_scores(settings, prompt, schema, max_output_tokens):
         "model": settings.ollama_model,
         "stream": False,
         "think": False,
-        "format": schema,
         "options": {"temperature": 0, "num_predict": max_output_tokens},
         "messages": [{"role": "user", "content": prompt}],
     }
+    if not settings.ollama_model.startswith("gpt-oss"):
+        body["format"] = schema
     endpoint = settings.ollama_base_url.rstrip("/") + "/api/chat"
     request = Request(endpoint, data=json.dumps(body).encode(), headers={"Content-Type": "application/json"}, method="POST")
     try:
@@ -70,17 +77,50 @@ def request_scores(settings, prompt, schema, max_output_tokens):
         fallback_request = Request(endpoint, data=json.dumps(fallback).encode(), headers={"Content-Type": "application/json"}, method="POST")
         with urlopen(fallback_request, timeout=300) as response:
             payload = json.loads(response.read())
-    content = payload["message"]["content"].strip().strip("`")
-    try:
-        return json.loads(content)
-    except json.JSONDecodeError:
-        start, end = content.find("{"), content.rfind("}")
-        if start < 0 or end <= start:
-            raise
-        return json.loads(content[start:end + 1])
+    message = payload.get("message", {})
+    content = (message.get("content") or "").strip().strip("`")
+    # gpt-oss may place the structured answer in its reasoning field when
+    # Ollama returns an empty visible content field.
+    if not content:
+        content = (message.get("thinking") or "").strip().strip("`")
+    if not content:
+        # Some local gpt-oss Ollama builds return an empty message when the
+        # structured-output schema is too large. Retry the same request with
+        # JSON instructions but without the format parameter.
+        fallback = dict(body)
+        fallback.pop("format", None)
+        fallback["options"] = dict(body.get("options", {}), num_predict=max_output_tokens)
+        fallback["messages"] = list(body["messages"]) + [
+            {"role": "user", "content": "Return only valid JSON. Do not include reasoning, Markdown, or extra text."}
+        ]
+        fallback_request = Request(endpoint, data=json.dumps(fallback).encode(), headers={"Content-Type": "application/json"}, method="POST")
+        with urlopen(fallback_request, timeout=300) as response:
+            fallback_payload = json.loads(response.read())
+        fallback_message = fallback_payload.get("message", {})
+        content = (fallback_message.get("content") or fallback_message.get("thinking") or "").strip().strip("`")
+        message = fallback_message
+    decoder = json.JSONDecoder()
+    for offset, character in enumerate(content):
+        if character not in "[{":
+            continue
+        try:
+            value, _end = decoder.raw_decode(content[offset:])
+            if isinstance(value, (dict, list)):
+                return value
+        except json.JSONDecodeError:
+            continue
+    raise ValueError(
+        "Ollama returned no parseable JSON (model={}, visible_chars={}, thinking_chars={})."
+        .format(settings.ollama_model, len(message.get("content") or ""), len(message.get("thinking") or ""))
+    )
 
 
 def score_passages(settings, question, texts):
+    # gpt-oss can spend the entire output budget reasoning when asked for
+    # several structured verdicts at once. Score one passage per request so
+    # every candidate gets a bounded, parseable JSON response.
+    if settings.ollama_model.startswith("gpt-oss"):
+        return [score_one(settings, question, text) for text in texts]
     passages = {str(number): text[:6000] for number, text in enumerate(texts, 1)}
     schema = {
         "type": "object",
@@ -96,9 +136,17 @@ def score_passages(settings, question, texts):
     results = request_scores(settings, prompt, schema, 384 * len(passages))
     if not isinstance(results, dict) or results.keys() != passages.keys():
         raise ValueError("Ollama must return exactly one verdict per passage.")
-    for result in results.values():
-        if not isinstance(result, dict) or not all(key in result for key in SCHEMA["required"]):
-            raise ValueError("Ollama returned an incomplete verdict.")
+    for number, result in list(results.items()):
+        if not isinstance(result, dict):
+            result = {}
+            results[number] = result
+        # Treat an incomplete model response as an explicit abstention rather
+        # than stopping the whole company/question run or inventing evidence.
+        result.setdefault("relevant", False)
+        result.setdefault("score", None)
+        result.setdefault("confidence", 0.0)
+        result.setdefault("rationale", "Model returned an incomplete verdict; no score assigned.")
+        result.setdefault("evidence_quote", "")
         if isinstance(result["relevant"], str):
             result["relevant"] = result["relevant"].strip().lower() == "true"
         if type(result["relevant"]) is not bool:

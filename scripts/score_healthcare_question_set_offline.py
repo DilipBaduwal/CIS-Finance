@@ -42,7 +42,9 @@ def main():
         raise ValueError("Company IDs are not present in the local export: {}. Re-export when Neon is available.".format(", ".join(missing)))
     output_dir = ROOT / "artifacts" / "healthcare_offline_results"
     output_dir.mkdir(parents=True, exist_ok=True)
-    output_path = output_dir / "sample1_test_results.json"
+    settings = Settings.from_env()
+    model_slug = re.sub(r"[^A-Za-z0-9._-]+", "_", settings.ollama_model)
+    output_path = output_dir / "sample1_test_results_{}.json".format(model_slug)
     existing = {}
     if args.resume and output_path.exists():
         existing = {
@@ -50,7 +52,6 @@ def main():
             for row in json.loads(output_path.read_text(encoding="utf-8"))
             if row.get("question_hash")
         }
-    settings = Settings.from_env()
     results = dict(existing)
     for company_index, company in enumerate(selected, 1):
         company_chunks = [row for row in chunks if row["company_id"] == company["company_id"]]
@@ -83,7 +84,24 @@ def main():
                         "evidence_quote": verdict.get("evidence_quote", "") if relevant else "-",
                         "chunk_text": chunk["chunk_text"],
                     })
-            results[key] = {"question_set_id": question_set["question_set_id"], "company_id": company["company_id"], "company_name": company["company_name"], "question_id": question["question_id"], "question_hash": question_hash, "question": question["question"], "candidates": scored}
+                print("  Evidence candidates for {}:".format(question["question_id"]), flush=True)
+                for evidence_index, (chunk, verdict) in enumerate(zip(candidates, verdicts, strict=True), 1):
+                    quote = (verdict.get("evidence_quote") or "").replace("\n", " ").strip()
+                    rationale = (verdict.get("rationale") or "").replace("\n", " ").strip()
+                    print(
+                        "    {}. score={}/5 confidence={:.0%} pages={}-{} relevant={}".format(
+                            evidence_index,
+                            verdict.get("score", "-"),
+                            float(verdict.get("confidence", 0)),
+                            chunk.get("page_start", "-"),
+                            chunk.get("page_end", "-"),
+                            verdict.get("relevant", False),
+                        ),
+                        flush=True,
+                    )
+                    print("       evidence: {}".format(quote or "-"), flush=True)
+                    print("       rationale: {}".format(rationale or "-"), flush=True)
+            results[key] = {"question_set_id": question_set["question_set_id"], "company_id": company["company_id"], "company_name": company["company_name"], "question_id": question["question_id"], "question_hash": question_hash, "question": question["question"], "model": settings.ollama_model, "candidates": scored}
             output_path.write_text(json.dumps(list(results.values()), ensure_ascii=False, indent=2), encoding="utf-8")
             print("Question {}/{} {}: {} candidates".format(question_index, len(questions), question["question_id"], len(scored)), flush=True)
     print("Offline scoring complete: {}".format(output_path), flush=True)

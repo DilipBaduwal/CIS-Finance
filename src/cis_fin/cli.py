@@ -97,6 +97,11 @@ def main(argv: Sequence[str] = None) -> int:
     )
     resume_parser.add_argument("job_id", type=uuid.UUID)
     resume_parser.add_argument("--pdf", type=Path, required=True)
+    resume_parser.add_argument(
+        "--engine",
+        choices=("pymupdf", "docling", "mineru"),
+        help="Override the extractor recorded for this retry (use pymupdf when Docling exceeds GPU memory).",
+    )
     resume_parser.add_argument("--batch-size", type=int, default=100)
     process_parser = subparsers.add_parser(
         "process-job",
@@ -337,12 +342,15 @@ def main(argv: Sequence[str] = None) -> int:
                     return 0
             else:
                 request, _registered_document_id = store.load_request(args.job_id, args.pdf)
+                if args.engine:
+                    request = request.__class__(**{**request.__dict__, "engine": args.engine})
                 registration = resume_extraction_job(
                     args.job_id,
                     request,
                     store,
                     object_store,
                     args.batch_size,
+                    allow_engine_change=bool(args.engine),
                 )
             result = process_document_pipeline(
                 settings,

@@ -111,7 +111,10 @@ class DoclingExtractor:
         page_end: Optional[int] = None,
     ) -> Iterator[PageText]:
         try:
-            from docling.document_converter import DocumentConverter
+            from docling.datamodel.accelerator_options import AcceleratorDevice, AcceleratorOptions
+            from docling.datamodel.base_models import InputFormat
+            from docling.datamodel.pipeline_options import PdfPipelineOptions
+            from docling.document_converter import DocumentConverter, PdfFormatOption
         except ImportError as exc:
             raise ExtractionError(
                 "Docling is not installed. Install the project requirements before using the default extractor."
@@ -122,7 +125,18 @@ class DoclingExtractor:
             # entire report even when the UI only needs opening/TOC pages.
             first_page = page_start or 1
             last_page = page_end or pdf_page_count(path)
-            result = DocumentConverter().convert(str(path), page_range=(first_page, last_page))
+            device_name = os.environ.get("CIS_FIN_DOCLING_DEVICE", "auto").strip().lower()
+            device = AcceleratorDevice.CPU if device_name == "cpu" else AcceleratorDevice.AUTO
+            pipeline_options = PdfPipelineOptions(
+                accelerator_options=AcceleratorOptions(device=device),
+                table_batch_size=int(os.environ.get("CIS_FIN_DOCLING_TABLE_BATCH_SIZE", "1")),
+                layout_batch_size=int(os.environ.get("CIS_FIN_DOCLING_LAYOUT_BATCH_SIZE", "1")),
+                ocr_batch_size=int(os.environ.get("CIS_FIN_DOCLING_OCR_BATCH_SIZE", "1")),
+            )
+            converter = DocumentConverter(
+                format_options={InputFormat.PDF: PdfFormatOption(pipeline_options=pipeline_options)}
+            )
+            result = converter.convert(str(path), page_range=(first_page, last_page))
             pages = {}
             for item, _level in result.document.iterate_items():
                 text = getattr(item, "text", None)

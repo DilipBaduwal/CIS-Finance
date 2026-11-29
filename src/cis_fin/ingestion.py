@@ -799,6 +799,7 @@ def run_extraction_job(
     store: IngestionStore,
     object_store: ObjectStore,
     batch_size: int = 100,
+    allow_engine_change: bool = False,
 ) -> Registration:
     if not 1 <= batch_size <= MAX_BATCH_CHUNKS:
         raise IngestionError("batch_size must be between 1 and {}.".format(MAX_BATCH_CHUNKS))
@@ -812,7 +813,7 @@ def run_extraction_job(
         if job["document_id"] != registration.document_id:
             raise IngestionError("Job ID and input PDF do not refer to the same registered document.")
         checkpoint = job.get("checkpoint") or {}
-        if checkpoint.get("engine", request.engine) != request.engine:
+        if not allow_engine_change and checkpoint.get("engine", request.engine) != request.engine:
             raise IngestionError(
                 "Extraction engine differs from the registered job. Resume with the original engine; "
                 "engine-change reprocessing requires a separate reviewed operation."
@@ -984,6 +985,7 @@ def resume_extraction_job(
     store: IngestionStore,
     object_store: ObjectStore,
     batch_size: int = 100,
+    allow_engine_change: bool = False,
 ) -> Registration:
     checksum = file_sha256(request.path)
     expected_document_id = uuid.uuid5(
@@ -994,7 +996,7 @@ def resume_extraction_job(
         raise IngestionError(
             "The supplied PDF checksum/company does not match the document registered to this job; no work was started."
         )
-    if saved_request.engine != request.engine:
+    if saved_request.engine != request.engine and not allow_engine_change:
         # An incomplete extraction may be recovered with the reliable local
         # PyMuPDF engine when the original adapter (for example Docling)
         # stopped after only part of the selected page range.
@@ -1013,4 +1015,4 @@ def resume_extraction_job(
     store.clear_incomplete_chunks(registered_document_id)
     # The checkpoint is authoritative. Researchers should not need to remember
     # the original page range when retrying the same uploaded PDF.
-    return run_extraction_job(saved_request, registration, store, object_store, batch_size)
+    return run_extraction_job(request, registration, store, object_store, batch_size, allow_engine_change=allow_engine_change)
