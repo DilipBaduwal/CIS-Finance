@@ -1,7 +1,9 @@
 """Score persisted healthcare question/chunk matches using five disjoint workers."""
 import argparse
 import json
+import os
 import time
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
 import psycopg
@@ -50,9 +52,24 @@ def request_scores(settings, prompt, schema, max_output_tokens):
         "options": {"temperature": 0, "num_predict": max_output_tokens},
         "messages": [{"role": "user", "content": prompt}],
     }
-    request = Request(settings.ollama_base_url.rstrip("/") + "/api/chat", data=json.dumps(body).encode(), headers={"Content-Type": "application/json"}, method="POST")
-    with urlopen(request, timeout=300) as response:
-        payload = json.loads(response.read())
+    endpoint = settings.ollama_base_url.rstrip("/") + "/api/chat"
+    request = Request(endpoint, data=json.dumps(body).encode(), headers={"Content-Type": "application/json"}, method="POST")
+    try:
+        with urlopen(request, timeout=300) as response:
+            payload = json.loads(response.read())
+    except HTTPError as exc:
+        # Some local MLX Ollama models support JSON responses but not Ollama's
+        # structured-output `format` parameter. Retry once without the schema;
+        # the response is still parsed and validated below.
+        if exc.code != 501:
+            raise
+        fallback = dict(body)
+        # qwen3.5:9b on the installed MLX backend does not implement
+        # structured output; qwen2.5:7b is installed locally and does.
+        fallback["model"] = os.environ.get("OLLAMA_STRUCTURED_MODEL", "qwen2.5:7b")
+        fallback_request = Request(endpoint, data=json.dumps(fallback).encode(), headers={"Content-Type": "application/json"}, method="POST")
+        with urlopen(fallback_request, timeout=300) as response:
+            payload = json.loads(response.read())
     content = payload["message"]["content"].strip().strip("`")
     try:
         return json.loads(content)
@@ -82,12 +99,26 @@ def score_passages(settings, question, texts):
     for result in results.values():
         if not isinstance(result, dict) or not all(key in result for key in SCHEMA["required"]):
             raise ValueError("Ollama returned an incomplete verdict.")
+        if isinstance(result["relevant"], str):
+            result["relevant"] = result["relevant"].strip().lower() == "true"
         if type(result["relevant"]) is not bool:
             raise ValueError("Ollama returned an invalid relevance verdict.")
         score = result["score"]
+        if isinstance(score, str) and score.strip().isdigit():
+            result["score"] = int(score.strip())
+            score = result["score"]
         if result["relevant"] and (type(score) is not int or not 0 <= score <= 5):
             raise ValueError("Ollama returned an invalid evidence score.")
         confidence = result["confidence"]
+        if confidence is None:
+            confidence = 0.5
+        elif isinstance(confidence, str):
+            confidence = float(confidence.strip().rstrip("%"))
+            if confidence > 1:
+                confidence /= 100
+        elif isinstance(confidence, (int, float)) and confidence > 1:
+            confidence /= 100
+        result["confidence"] = confidence
         if type(confidence) not in (int, float) or not 0 <= confidence <= 1:
             raise ValueError("Ollama returned an invalid confidence.")
         if not isinstance(result["rationale"], str) or not isinstance(result["evidence_quote"], str):

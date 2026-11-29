@@ -1,0 +1,93 @@
+"""Score sample1_test using the local Healthcare CSV export; Neon is not required."""
+import argparse
+import csv
+import hashlib
+import json
+import re
+import sys
+from pathlib import Path
+from collections import Counter
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
+sys.path.insert(0, str(ROOT / "scripts"))
+from cis_fin.settings import Settings
+from score_healthcare_custom_chunks import score_passages_with_retry
+
+
+def tokens(text):
+    return {x for x in re.findall(r"[a-z0-9]{3,}", text.lower()) if x not in {"the", "and", "does", "report", "annual", "organization", "company"}}
+
+
+def read_csv(path):
+    with path.open(encoding="utf-8", newline="") as handle:
+        return list(csv.DictReader(handle))
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--question-set", required=True)
+    parser.add_argument("--company-id", action="append", required=True)
+    parser.add_argument("--top-k", type=int, default=3)
+    parser.add_argument("--resume", action="store_true")
+    args = parser.parse_args()
+    export = ROOT / "artifacts" / "healthcare_offline_export"
+    question_set = json.loads(Path(args.question_set).read_text(encoding="utf-8"))
+    companies = {row["company_id"]: row for row in read_csv(export / "companies.csv")}
+    chunks = read_csv(export / "chunks.csv")
+    questions = question_set["questions"]
+    selected = [companies[cid] for cid in args.company_id if cid in companies]
+    if len(selected) != len(args.company_id):
+        missing = sorted(set(args.company_id) - set(companies))
+        raise ValueError("Company IDs are not present in the local export: {}. Re-export when Neon is available.".format(", ".join(missing)))
+    output_dir = ROOT / "artifacts" / "healthcare_offline_results"
+    output_dir.mkdir(parents=True, exist_ok=True)
+    output_path = output_dir / "sample1_test_results.json"
+    existing = {}
+    if args.resume and output_path.exists():
+        existing = {
+            row["company_id"] + "|" + row["question_id"] + "|" + row.get("question_hash", ""): row
+            for row in json.loads(output_path.read_text(encoding="utf-8"))
+            if row.get("question_hash")
+        }
+    settings = Settings.from_env()
+    results = dict(existing)
+    for company_index, company in enumerate(selected, 1):
+        company_chunks = [row for row in chunks if row["company_id"] == company["company_id"]]
+        print("Company {}/{}: {} ({} local chunks)".format(company_index, len(selected), company["company_name"], len(company_chunks)), flush=True)
+        for question_index, question in enumerate(questions, 1):
+            question_hash = hashlib.sha256(question["question"].strip().encode("utf-8")).hexdigest()
+            key = company["company_id"] + "|" + question["question_id"] + "|" + question_hash
+            if args.resume and key in results:
+                print("Question {}/{} {}: resumed".format(question_index, len(questions), question["question_id"]), flush=True)
+                continue
+            q_tokens = tokens(question["question"])
+            ranked = []
+            for chunk in company_chunks:
+                overlap = len(q_tokens & tokens(chunk["chunk_text"]))
+                if overlap:
+                    ranked.append((overlap, chunk))
+            ranked.sort(key=lambda item: (item[0], -int(item[1].get("chunk_index") or 0)), reverse=True)
+            candidates = [chunk for _, chunk in ranked[:args.top_k]]
+            scored = []
+            if candidates:
+                verdicts = score_passages_with_retry(settings, question["question"], [row["chunk_text"] for row in candidates])
+                for chunk, verdict in zip(candidates, verdicts, strict=True):
+                    relevant = bool(verdict.get("relevant"))
+                    scored.append({
+                        "chunk_id": chunk["chunk_id"], "page_start": chunk["page_start"], "page_end": chunk["page_end"],
+                        "raw_score": int(verdict["score"]) if relevant else "-",
+                        "score_100": int(verdict["score"]) * 20 if relevant else "-",
+                        "confidence": float(verdict.get("confidence", 0)),
+                        "rationale": verdict.get("rationale", "") if relevant else "-",
+                        "evidence_quote": verdict.get("evidence_quote", "") if relevant else "-",
+                        "chunk_text": chunk["chunk_text"],
+                    })
+            results[key] = {"question_set_id": question_set["question_set_id"], "company_id": company["company_id"], "company_name": company["company_name"], "question_id": question["question_id"], "question_hash": question_hash, "question": question["question"], "candidates": scored}
+            output_path.write_text(json.dumps(list(results.values()), ensure_ascii=False, indent=2), encoding="utf-8")
+            print("Question {}/{} {}: {} candidates".format(question_index, len(questions), question["question_id"], len(scored)), flush=True)
+    print("Offline scoring complete: {}".format(output_path), flush=True)
+
+
+if __name__ == "__main__":
+    main()

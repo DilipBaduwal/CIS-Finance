@@ -52,6 +52,50 @@ def export_postgres_json(current_settings):
         "tables": tables,
     }
 
+
+def record_chunked_upload(current_settings, document_id, checksum, filename, company_id, requested_start, requested_end, duplicate=False):
+    """Maintain a local audit register for chunked files and their page windows."""
+    import psycopg
+    from cis_fin.postgres import secure_postgres_dsn
+
+    with psycopg.connect(secure_postgres_dsn(current_settings.database_url), connect_timeout=15) as connection:
+        with connection.cursor() as cursor:
+            cursor.execute(
+                """SELECT d.selected_page_start, d.selected_page_end, COUNT(*)
+                     FROM chunks ch JOIN documents d ON d.document_id=ch.document_id
+                    WHERE ch.document_id=%s GROUP BY d.selected_page_start, d.selected_page_end""",
+                (document_id,),
+            )
+            row = cursor.fetchone()
+            if row:
+                page_start, page_end, chunk_count = row
+            else:
+                page_start, page_end, chunk_count = requested_start, requested_end, 0
+    register_path = Path("artifacts/chunked_files.json")
+    register_path.parent.mkdir(parents=True, exist_ok=True)
+    try:
+        records = json.loads(register_path.read_text(encoding="utf-8")) if register_path.exists() else []
+    except (OSError, ValueError):
+        records = []
+    record = {
+        "filename": filename,
+        "checksum": checksum,
+        "company_id": str(company_id),
+        "document_id": str(document_id),
+        "page_start": page_start,
+        "page_end": page_end,
+        "chunk_count": chunk_count,
+        "duplicate_upload": duplicate,
+        "recorded_at_utc": datetime.now(timezone.utc).isoformat(),
+    }
+    existing = next((item for item in records if item.get("checksum") == checksum and item.get("company_id") == str(company_id)), None)
+    if existing:
+        existing.update(record)
+    else:
+        records.append(record)
+    register_path.write_text(json.dumps(records, indent=2), encoding="utf-8")
+    return page_start, page_end, chunk_count
+
 from cis_fin.company_queries import (
     CompanyLookupError,
     export_document_chunks,
@@ -217,6 +261,110 @@ def run_healthcare_scoring_with_ui_progress(company_id):
         status.update(label="Healthcare 46-question scoring complete", state="complete")
         if not scored_pairs and not irrelevant_pairs:
             details.write("No passages were retrieved for scoring.")
+
+
+def render_sample1_test_page(current_settings):
+    """Score selected companies against sample1_test using the local CSV export."""
+    import csv
+    import hashlib
+    import pandas as pd
+
+    export = Path(__file__).resolve().parent / "artifacts" / "healthcare_offline_export"
+    companies_path = export / "companies.csv"
+    results_path = Path(__file__).resolve().parent / "artifacts" / "healthcare_offline_results" / "sample1_test_results.json"
+    st.markdown('<div class="hero"><h1>Healthcare · sample1_test</h1><p>Local LLM quality testing against saved Healthcare chunks.</p></div>', unsafe_allow_html=True)
+    st.info("Offline mode: Neon is not used. Existing local chunks are reused, and no documents are re-uploaded or re-chunked.")
+    if not companies_path.exists():
+        st.error("Local export is missing: {}".format(companies_path))
+        return
+    with companies_path.open(encoding="utf-8", newline="") as handle:
+        local_companies = list(csv.DictReader(handle))
+    local_companies = [row for row in local_companies if "health" in row.get("industry", "").lower() or "pharma" in row.get("industry", "").lower()]
+    question_file = Path(__file__).resolve().parent / "artifacts" / "sample1_test.json"
+    question_set = json.loads(question_file.read_text(encoding="utf-8"))
+    current_questions = {
+        item["question_id"]: hashlib.sha256(item["question"].strip().encode("utf-8")).hexdigest()
+        for item in question_set.get("questions", [])
+    }
+    current_question_count = len(current_questions)
+    completed_question_ids = {}
+    if results_path.exists():
+        for result in json.loads(results_path.read_text(encoding="utf-8")):
+            completed_question_ids.setdefault(result["company_id"], set()).add((result["question_id"], result.get("question_hash", "")))
+    chunks_path = export / "chunks.csv"
+    chunk_counts = {}
+    if chunks_path.exists():
+        with chunks_path.open(encoding="utf-8", newline="") as handle:
+            for chunk in csv.DictReader(handle):
+                chunk_counts[chunk["company_id"]] = chunk_counts.get(chunk["company_id"], 0) + 1
+    current_question_keys = set(current_questions.items())
+    incomplete_companies = [row for row in local_companies if not current_question_keys.issubset(completed_question_ids.get(row["company_id"], set()))]
+    complete_companies = [row for row in local_companies if current_question_keys.issubset(completed_question_ids.get(row["company_id"], set()))]
+    labels = {
+        "{} · {} · {} chunks".format(row["company_name"], row["symbol"], chunk_counts.get(row["company_id"], 0)): row["company_id"]
+        for row in incomplete_companies
+    }
+    st.caption("Current question set: {} questions. Completed companies are hidden until the question set changes.".format(current_question_count))
+    if complete_companies:
+        st.success("✅ Completed companies: {}".format(", ".join(row["company_name"] for row in complete_companies)))
+    selected = st.multiselect("Select one or more Healthcare companies", list(labels), key="sample1_company_selection")
+    if selected:
+        st.caption("Selected local chunks: {}".format(sum(chunk_counts.get(labels[label], 0) for label in selected)))
+    col1, col2 = st.columns([1, 1])
+    with col1:
+        top_k = st.number_input("Best chunks per question", min_value=1, max_value=5, value=3, step=1, key="sample1_top_k")
+    with col2:
+        resume = st.checkbox("Resume completed company/question work", value=True, key="sample1_resume")
+    st.caption("Each question is scored 0–5 and displayed as 0–100. If no chunk directly answers it, the result is shown as '-'.")
+    if st.button("Start sample1_test scoring", type="primary", disabled=not selected, key="sample1_start"):
+        root = Path(__file__).resolve().parent
+        command = [sys.executable, "-u", str(root / "scripts" / "score_healthcare_question_set_offline.py"),
+                   "--question-set", str(root / "artifacts" / "sample1_test.json"), "--top-k", str(int(top_k))]
+        if resume:
+            command.append("--resume")
+        for label in selected:
+            command.extend(["--company-id", labels[label]])
+        environment = dict(os.environ, PYTHONPATH=str(root / "src") + os.pathsep + str(root / "scripts"))
+        output = st.empty()
+        lines = []
+        with st.status("Scoring sample1_test for selected companies…", expanded=True) as status:
+            with subprocess.Popen(command, cwd=root, env=environment, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, bufsize=1) as process:
+                for line in process.stdout:
+                    lines.append(line.rstrip())
+                    output.code("\n".join(lines[-30:]))
+                exit_code = process.wait()
+            if exit_code == 0:
+                status.update(label="sample1_test scoring complete", state="complete")
+                st.success("Scores and AI evidence were saved for the selected companies.")
+            else:
+                status.update(label="sample1_test scoring failed", state="error")
+                st.error("\n".join(lines[-10:]) or "The scoring process failed.")
+    st.subheader("Saved sample1_test results")
+    if not results_path.exists():
+        st.caption("No local results have been saved yet.")
+        return
+    results = json.loads(results_path.read_text(encoding="utf-8"))
+    selected_ids = {labels[label] for label in selected}
+    visible = [row for row in results if not selected_ids or row["company_id"] in selected_ids]
+    summary = []
+    for company_id in sorted({row["company_id"] for row in visible}):
+        rows = [row for row in visible if row["company_id"] == company_id]
+        scores = [candidate["raw_score"] for row in rows for candidate in row["candidates"] if candidate["raw_score"] != "-"]
+        summary.append({"Company": rows[0]["company_name"], "Questions": len(rows), "Scored evidence chunks": len(scores), "Average raw score": round(sum(scores) / len(scores), 2) if scores else "-"})
+    if summary:
+        st.dataframe(pd.DataFrame(summary), use_container_width=True, hide_index=True)
+    for row in visible:
+        with st.expander("{} · {}".format(row["company_name"], row["question_id"]), expanded=False):
+            st.write(row["question"])
+            evidence = [candidate for candidate in row["candidates"] if candidate["raw_score"] != "-"]
+            if not evidence:
+                st.write("Score: -")
+                st.caption("No retrieved chunk directly answered this question.")
+            for candidate in evidence:
+                st.markdown("**Score:** {}/5 · **{} / 100** · pages {}–{}".format(candidate["raw_score"], candidate["score_100"], candidate["page_start"], candidate["page_end"]))
+                st.write(candidate["rationale"])
+                st.caption("Evidence: {}".format(candidate["evidence_quote"]))
+                st.caption("Chunk ID: {}".format(candidate["chunk_id"]))
 
 
 @st.fragment(run_every="10s")
@@ -385,6 +533,11 @@ with st.sidebar:
     st.caption("Processing capacity")
     st.metric("Concurrent jobs", Settings.from_env().max_concurrent_ingestions)
     st.caption("Jobs are checkpointed and can be resumed safely.")
+    workspace_page = st.radio(
+        "Researcher page",
+        options=("Document ingestion", "Healthcare · sample1_test"),
+        key="researcher_workspace_page",
+    )
     st.divider()
     st.caption("Read-only PostgreSQL export")
     if st.button("Prepare database download", use_container_width=True):
@@ -407,6 +560,10 @@ with st.sidebar:
             use_container_width=True,
             key="download_postgresql_json_backup",
         )
+
+if workspace_page == "Healthcare · sample1_test":
+    render_sample1_test_page(Settings.from_env())
+    st.stop()
 
 st.markdown(
     '<div class="hero"><h1>CIS-FIN Research Pipeline</h1>'
@@ -969,12 +1126,24 @@ if submitted:
                     and result.existing_status in ("queued", "retry_wait")
                 ):
                     pipeline_result = run_pipeline_with_ui_progress(settings, result.job_id, progress)
+            recorded_start, recorded_end, recorded_chunks = record_chunked_upload(
+                settings,
+                result.document_id,
+                result.checksum,
+                uploaded_pdf.name,
+                company_id,
+                int(selected_page_start),
+                int(selected_page_end),
+                duplicate=result.duplicate,
+            )
             if result.duplicate:
                 progress.update(label="Existing document processing checked", state="complete")
                 if pipeline_result is None:
                     st.warning(
-                        "This company already has this document checksum. No duplicate was uploaded or inserted. "
+                        "This file has already been uploaded and chunked from PDF pages {}–{}. "
+                        "To add a different section, change the page range before uploading. "
                         "Existing job: {} (status {}, stage {}).".format(
+                            recorded_start, recorded_end,
                             result.job_id,
                             result.existing_status or "unknown",
                             result.existing_stage or "unknown",
