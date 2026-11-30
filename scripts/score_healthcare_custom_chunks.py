@@ -26,11 +26,13 @@ SCHEMA = {
 
 
 SCORING_RULES = (
-    "Set relevant=true only when the passage directly answers the specific claim in the question. "
-    "Generic digitalisation, business growth, policy, ESG, leadership, or automation language is not relevant unless it directly answers the question. "
+    "Set relevant=true when the passage directly answers the specific claim OR provides material, concrete supporting evidence for a capability the question measures. "
+    "The passage does not need to literally say 'AI-enabled healthcare' when it clearly documents a relevant foundation such as cybersecurity, cloud infrastructure, data governance, enterprise systems, analytics, AI tools, or digital operations. "
+    "Generic digitalisation, business growth, policy, ESG, leadership, or automation language without a concrete capability remains irrelevant. "
     "If relevant=false, score must be null and evidence_quote must be empty. Never infer missing facts. "
     "If relevant=true, score from 0 to 5: 1=aspirational, 2=early or isolated, 3=established, "
     "4=strong/scaled, 5=integrated/leading with clear outcomes. "
+    "For supporting evidence, state exactly what the passage proves and label any connection to the question as supporting rather than claiming an unmentioned clinical AI deployment. "
     "Use a short verbatim quote and a one-sentence rationale for relevant evidence."
 )
 
@@ -109,10 +111,27 @@ def request_scores(settings, prompt, schema, max_output_tokens):
                 return value
         except json.JSONDecodeError:
             continue
-    raise ValueError(
-        "Ollama returned no parseable JSON (model={}, visible_chars={}, thinking_chars={})."
-        .format(settings.ollama_model, len(message.get("content") or ""), len(message.get("thinking") or ""))
-    )
+    # A reasoning-heavy GPT-OSS response may still omit the final JSON after
+    # retries. Record an explicit abstention so one bad response cannot abort
+    # the entire 30-question run; no score or evidence is invented.
+    if schema.get("required") == SCHEMA["required"]:
+        return {
+            "relevant": False,
+            "score": None,
+            "confidence": 0.0,
+            "rationale": "Model did not return a parseable verdict; no score assigned.",
+            "evidence_quote": "",
+        }
+    return {
+        key: {
+            "relevant": False,
+            "score": None,
+            "confidence": 0.0,
+            "rationale": "Model did not return a parseable verdict; no score assigned.",
+            "evidence_quote": "",
+        }
+        for key in schema.get("required", [])
+    }
 
 
 def score_passages(settings, question, texts):
