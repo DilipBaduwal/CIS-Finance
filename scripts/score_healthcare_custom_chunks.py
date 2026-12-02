@@ -3,6 +3,7 @@ import argparse
 import json
 import os
 import time
+from datetime import datetime, timezone
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
@@ -16,23 +17,25 @@ SCHEMA = {
     "type": "object",
     "properties": {
         "relevant": {"type": "boolean"},
+        "evidence_type": {"type": "string", "enum": ["direct", "supporting", "insufficient"]},
         "score": {"type": ["integer", "null"], "minimum": 0, "maximum": 5},
         "confidence": {"type": "number", "minimum": 0, "maximum": 1},
         "rationale": {"type": "string"},
         "evidence_quote": {"type": "string"},
     },
-    "required": ["relevant", "score", "confidence", "rationale", "evidence_quote"],
+    "required": ["relevant", "evidence_type", "score", "confidence", "rationale", "evidence_quote"],
 }
 
 
 SCORING_RULES = (
-    "Set relevant=true when the passage directly answers the specific claim OR provides material, concrete supporting evidence for a capability the question measures. "
-    "The passage does not need to literally say 'AI-enabled healthcare' when it clearly documents a relevant foundation such as cybersecurity, cloud infrastructure, data governance, enterprise systems, analytics, AI tools, or digital operations. "
-    "Generic digitalisation, business growth, policy, ESG, leadership, or automation language without a concrete capability remains irrelevant. "
-    "If relevant=false, score must be null and evidence_quote must be empty. Never infer missing facts. "
-    "If relevant=true, score from 0 to 5: 1=aspirational, 2=early or isolated, 3=established, "
+    "Classify evidence_type as direct, supporting, or insufficient. Direct evidence explicitly answers the question. "
+    "Supporting evidence clearly documents a related foundation but does not prove the full claim. Insufficient evidence is generic or off-scope. "
+    "Match the question's entity, capability, and scope; do not infer clinical, AI, regulatory, enterprise-wide, or health-tech claims that the passage does not state. "
+    "The passage does not need to literally say 'AI-enabled healthcare' when it clearly documents a relevant foundation, but the connection must be concrete. "
+    "If evidence_type=insufficient, relevant=false, score=null, and evidence_quote must be empty. Never infer missing facts. "
+    "If evidence_type=direct, score from 0 to 5: 1=aspirational, 2=early or isolated, 3=established, "
     "4=strong/scaled, 5=integrated/leading with clear outcomes. "
-    "For supporting evidence, state exactly what the passage proves and label any connection to the question as supporting rather than claiming an unmentioned clinical AI deployment. "
+    "If evidence_type=supporting, relevant=true and score must be 1 or 2 maximum. State exactly what the passage proves and do not claim an unmentioned outcome. "
     "Use a short verbatim quote and a one-sentence rationale for relevant evidence."
 )
 
@@ -43,7 +46,7 @@ def score_one(settings, question, text):
         f"Question: {question}\nEvidence: {text[:6000]}\n"
         "Return exactly one JSON object and no other text, using these keys: "
         "relevant (boolean), score (integer 0-5 or null), confidence (number 0-1), "
-        "rationale (string), evidence_quote (string)."
+        "evidence_type (direct, supporting, or insufficient), rationale (string), evidence_quote (string)."
     )
     # GPT-OSS may use a substantial portion of its output budget for internal
     # reasoning before emitting the JSON verdict. Keep one passage per request
@@ -59,8 +62,6 @@ def request_scores(settings, prompt, schema, max_output_tokens):
         "options": {"temperature": 0, "num_predict": max_output_tokens},
         "messages": [{"role": "user", "content": prompt}],
     }
-    if not settings.ollama_model.startswith("gpt-oss"):
-        body["format"] = schema
     endpoint = settings.ollama_base_url.rstrip("/") + "/api/chat"
     request = Request(endpoint, data=json.dumps(body).encode(), headers={"Content-Type": "application/json"}, method="POST")
     try:
@@ -117,6 +118,7 @@ def request_scores(settings, prompt, schema, max_output_tokens):
     if schema.get("required") == SCHEMA["required"]:
         return {
             "relevant": False,
+            "evidence_type": "insufficient",
             "score": None,
             "confidence": 0.0,
             "rationale": "Model did not return a parseable verdict; no score assigned.",
@@ -125,6 +127,7 @@ def request_scores(settings, prompt, schema, max_output_tokens):
     return {
         key: {
             "relevant": False,
+            "evidence_type": "insufficient",
             "score": None,
             "confidence": 0.0,
             "rationale": "Model did not return a parseable verdict; no score assigned.",
@@ -134,12 +137,39 @@ def request_scores(settings, prompt, schema, max_output_tokens):
     }
 
 
+def normalize_verdict(result):
+    result = dict(result) if isinstance(result, dict) else {}
+    result.setdefault("relevant", False)
+    result.setdefault("evidence_type", "insufficient")
+    result.setdefault("score", None)
+    result.setdefault("confidence", 0.0)
+    result.setdefault("rationale", "No complete evidence verdict was returned.")
+    result.setdefault("evidence_quote", "")
+    if result["evidence_type"] not in ("direct", "supporting", "insufficient"):
+        result["evidence_type"] = "insufficient"
+    if result["evidence_type"] == "insufficient":
+        result["relevant"] = False
+        result["score"] = None
+        result["evidence_quote"] = ""
+    elif result["evidence_type"] == "supporting" and isinstance(result["score"], int):
+        result["score"] = min(result["score"], 2)
+    return result
+
+
 def score_passages(settings, question, texts):
-    # gpt-oss can spend the entire output budget reasoning when asked for
-    # several structured verdicts at once. Score one passage per request so
-    # every candidate gets a bounded, parseable JSON response.
-    if settings.ollama_model.startswith("gpt-oss"):
-        return [score_one(settings, question, text) for text in texts]
+    # Score one passage per request for every model. This keeps Qwen and
+    # GPT-OSS on the same evidence unit, prompt, temperature, and validation
+    # path so their results are comparable.
+    results = []
+    for text in texts:
+        started = time.perf_counter()
+        started_at = datetime.now(timezone.utc).isoformat()
+        verdict = normalize_verdict(score_one(settings, question, text))
+        verdict["elapsed_seconds"] = round(time.perf_counter() - started, 2)
+        verdict["started_at_utc"] = started_at
+        verdict["ended_at_utc"] = datetime.now(timezone.utc).isoformat()
+        results.append(verdict)
+    return results
     passages = {str(number): text[:6000] for number, text in enumerate(texts, 1)}
     schema = {
         "type": "object",

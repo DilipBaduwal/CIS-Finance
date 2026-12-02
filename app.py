@@ -280,8 +280,15 @@ def render_sample1_test_page(current_settings):
     with companies_path.open(encoding="utf-8", newline="") as handle:
         local_companies = list(csv.DictReader(handle))
     local_companies = [row for row in local_companies if "health" in row.get("industry", "").lower() or "pharma" in row.get("industry", "").lower()]
-    question_file = Path(__file__).resolve().parent / "artifacts" / "sample1_test.json"
-    question_set = json.loads(question_file.read_text(encoding="utf-8"))
+    question_file = Path(__file__).resolve().parent / "artifacts" / "sample1_test_150.txt"
+    question_lines = [line.strip() for line in question_file.read_text(encoding="utf-8").splitlines() if line.strip()]
+    question_set = {
+        "question_set_id": "sample1_test_150",
+        "questions": [
+            {"question_id": "q{:03d}".format(int(line.split(".", 1)[0])), "question": line.split(".", 1)[1].strip()}
+            for line in question_lines if "." in line and line.split(".", 1)[0].isdigit()
+        ],
+    }
     current_questions = {
         item["question_id"]: hashlib.sha256(item["question"].strip().encode("utf-8")).hexdigest()
         for item in question_set.get("questions", [])
@@ -296,8 +303,8 @@ def render_sample1_test_page(current_settings):
         help="Completion and results are tracked separately for each model.",
     )
     model_slug = selected_model.replace(":", "_")
-    model_results_path = results_dir / "sample1_test_results_{}.json".format(model_slug)
-    legacy_qwen_path = results_dir / "sample1_test_results.json"
+    model_results_path = results_dir / "sample1_test_150_results_{}.json".format(model_slug)
+    legacy_qwen_path = results_dir / "sample1_test_150_results.json"
     results_path = model_results_path if model_results_path.exists() or selected_model != "qwen3.5:9b" else legacy_qwen_path
     fresh_run = st.checkbox(
         "Start a fresh run for this model",
@@ -337,7 +344,7 @@ def render_sample1_test_page(current_settings):
     if st.button("Start sample1_test scoring", type="primary", disabled=not selected, key="sample1_start"):
         root = Path(__file__).resolve().parent
         command = [sys.executable, "-u", str(root / "scripts" / "score_healthcare_question_set_offline.py"),
-                   "--question-set", str(root / "artifacts" / "sample1_test.json"), "--top-k", str(int(top_k))]
+                   "--question-set", str(root / "artifacts" / "sample1_test_150.txt"), "--top-k", str(int(top_k))]
         if resume and not fresh_run:
             command.append("--resume")
         for label in selected:
