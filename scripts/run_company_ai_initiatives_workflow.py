@@ -127,11 +127,11 @@ def main():
      for item in items:
       cur.execute("""INSERT INTO company_ai_initiative_stage1
        (company_id,company_name,model,review_mode,chunk_id,page_start,page_end,chunk_index,topic,initiative,activity,stage,score,confidence,evidence_quote,rationale,abstention_reason,chunk_text,started_at_utc,ended_at_utc,elapsed_seconds)
-       VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)""",
+       VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)""",
        (args.company_id,args.company_name,settings.ollama_model,mode,cid,ps,pe,ci,item.get('topic'),item.get('initiative'),item.get('activity'),item.get('stage'),item.get('score'),item.get('confidence'),item.get('evidence_quote'),item.get('rationale'),result.get('abstention_reason',''),text,started,ended,elapsed))
     db.commit()
    for item in result.get('initiatives',[]): records.append({**item,'mode':mode,'chunk_id':cid,'page_start':ps,'page_end':pe,'chunk_index':ci,'chunk_text':text,'elapsed_seconds':elapsed})
-  if n%10==0 or n==len(chunks): print(f'[{n}/{len(chunks)}] chunks reviewed; initiatives={len(records)}',flush=True)
+  print(f'[{n}/{len(chunks)}] chunks reviewed; initiatives={len(records)}',flush=True)
  groups=[]
  for item in records:
   group=next((g for g in groups if similar(item.get('topic',''),g[0].get('topic',''))),None)
