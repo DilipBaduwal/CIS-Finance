@@ -1,0 +1,150 @@
+1.Does the report disclose use of large-scale, unstructured or real-time health data (EHR/EMR, imaging, genomics, wearables/IoT, claims) at patient or unit level for analytics or AI?
+2.Does the report describe a unified data platform, data warehouse/lake or interoperability mechanism that integrates data and shares it across hospitals, units, labs and business functions?
+3.Does the report mention combining external data (public health registries, health exchanges, partners, payers, research datasets) with internal data?
+4.Does the report describe data quality, standardisation (e.g. HL7/FHIR, ICD coding) or data-governance practices that make data fit for AI?
+5.Does the report mention cloud adoption or cloud-based AI/ML services, including ready-made AI APIs?
+6.Does the report mention computing capacity for AI (GPUs/HPC, own or third-party data centres, edge computing, parallel processing)?
+7.Does the report disclose investment in networking or scalable storage infrastructure that supports digital and AI applications?
+8.Does the report describe cybersecurity or data-protection measures for AI and patient data (e.g. ISO 27001, SOC 2, encryption, zero-trust)?
+9.Does the report name AI use cases in care delivery (diagnostics, imaging, clinical decision support, patient engagement, telehealth)?
+10.Does the report name AI use cases in R&D, manufacturing, supply chain or revenue-cycle/operations?
+11.Does the report disclose funding or capex earmarked for AI, digital or data initiatives?
+12.Does the report mention a dedicated AI/data/digital team or Centre of Excellence, with a roadmap, timelines or milestones?
+13.Does the report describe how the company accesses AI talent (in-house hiring, tech partners, academia, startups)?
+14.Does the report mention in-house data science or analytics capability (ML, NLP, deep learning)?
+15.Does the report mention AI or digital training for data teams and clinical or operational staff?
+16.Does the report show that management links AI to specific clinical or business problems in its strategy?
+17.Does the report name an executive owner for AI/digital (CDO, CTO, CMIO, CAIO) and show board or top-management commitment?
+18.Does the report describe AI governance (responsible-AI policy, ethics or clinical-safety oversight, bias and explainability controls)?
+19.Does the report mention cross-functional collaboration (clinical, IT, R&D, operations) in digital or AI programmes?
+20.Does the report mention change-management efforts: anticipating resistance and communicating the reasons for change?
+21.Does the report mention process re-engineering or HR policy changes to support digital/AI adoption?
+22.Does the report show risk appetite for innovation (pilots, venture investments, digital-health acquisitions, R&D bets)?
+23.Does the report quantify outcomes or KPIs from AI/digital initiatives (accuracy, turnaround time, cost savings, patient reach)?
+24.Does the report refer to data-protection law (e.g. DPDP Act, HIPAA, GDPR) in the context of data or AI?
+25.Does the report refer to regulation of clinical or medical AI (e.g. CDSCO, FDA, EU MDR/AI Act) or to clinical validation of AI tools?
+26.Does the report cite competitor or industry digital/AI trends as a driver of its own adoption?
+27.Does the report name external technology partners (cloud, AI vendors, startups, research institutions)?
+28.Does the report mention government policy, digital-health infrastructure or incentives (e.g. ABDM, national digital programmes, public-private partnerships)?
+29.Does the report mention patient, payer or insurer expectations or trust concerns about digital and AI services?
+30.Does the report list external AI-related risks (cyber threats, liability, reputational or ethical risk) in its risk disclosures?
+31.Does the company have access to large-scale, unstructured or rapidly generated healthcare data, such as electronic health records, medical images, clinical trial data, laboratory results or connected device data?
+32.Does the company integrate internal and external healthcare data through centralized platforms, data warehouses or interoperable systems to support AI-driven analysis?
+33.Does the company have mechanisms for secure, authorized data sharing across departments, facilities and external healthcare partners, using interoperability standards where relevant?
+34.Does the company implement data cleansing, quality checks, standardization and validation to ensure accurate and reliable data for healthcare AI applications?
+35.Does the company capture data at an appropriate level of detail, such as patient, encounter, specimen, product or batch level, to generate meaningful AI insights?
+36.Has the company evaluated or adopted cloud-based AI services, machine learning platforms or advanced AI APIs for healthcare-specific applications?
+37.Does the company invest in computing capacity, including GPUs, high-performance or distributed computing, to support AI model development and deployment?
+38.Does the company invest in scalable, high-bandwidth and low-latency network infrastructure to support AI applications across healthcare facilities or research and manufacturing sites?
+39.Does the company maintain scalable data storage infrastructure capable of handling growing volumes of clinical, research, manufacturing or operational data?
+40.Does the company implement end-to-end cybersecurity and data privacy safeguards for AI systems, including encryption, access controls and protection of sensitive health information?
+41.Does the company disclose dedicated funding or investments for AI development, implementation, validation and ongoing maintenance?
+42.Does the company allocate qualified personnel and establish realistic timelines or milestones for developing, validating and deploying AI projects?
+43.Does the company recruit or access internal and external AI talent, including data scientists, engineers and healthcare domain specialists?
+44.Does the company demonstrate technical expertise and practical experience in machine learning, deep learning, natural language processing or other AI methods relevant to healthcare?
+45.Does the company demonstrate technical capabilities in healthcare data analysis, processing, governance and security to support reliable AI solutions?
+46.Does the company provide ongoing AI training and upskilling for technical teams and relevant healthcare professionals, including responsible and safe AI use?
+47.Does the company identify specific healthcare or business problems suitable for AI, such as diagnostics, drug discovery, patient care, manufacturing quality or operational efficiency?
+48.Does management engage technical teams, healthcare professionals, customers and suppliers to identify AI opportunities and coordinate their implementation?
+49.Does the company disclose executive or board-level oversight, clear accountability and sustained leadership commitment to its AI strategy and projects?
+50.Does the company maintain a forward-looking AI roadmap that anticipates emerging needs of healthcare professionals, patients, customers, suppliers and business functions?
+51.Does the company establish cross-functional AI teams that demonstrate collaboration, teamwork and mutual understanding between clinical, research, manufacturing, commercial and IT functions, as applicable?
+52.Does the company establish shared AI objectives across relevant departments, aligned with healthcare quality, safety, innovation or operational performance?
+53.Does the company facilitate the sharing of information, expertise, infrastructure and other resources across departments to support AI initiatives?
+54.Does the company identify and address workforce resistance, stakeholder conflicts or internal barriers to AI-enabled process redesign?
+55.Does the company implement structured change management and communicate the purpose, expected benefits and implications of AI adoption to affected employees?
+56.Does the company adapt HR policies, roles and workflows for AI adoption, supported by senior management commitment to new ways of working?
+57.Does the company demonstrate willingness to invest in innovative or uncertain AI projects with significant potential returns, supported by risk assessment, model validation, human oversight and ongoing safety monitoring where applicable?
+58.Does the company undertake ambitious AI initiatives or pilots and pursue external collaborations with healthcare institutions, research organizations, technology providers or other ecosystem partners to achieve strategic objectives?
+59.Does the company proactively pursue emerging AI opportunities in response to competitive pressure, evolving healthcare demand and patient or customer expectations?
+60.Does the company demonstrate preparedness to comply with applicable healthcare, medical device, data protection and AI-related regulatory requirements, including processes for evaluating AI safety, bias and performance where relevant?
+61.Does the annual report disclose access to large-scale, unstructured, or granular clinical and operational data (e.g., EHR/EMR, radiology/pathology imaging, genomics, IoMT/wearables) for analytics?
+62.Does the company disclose integrating internal hospital/enterprise systems (HIS, LIS, RIS, pharmacy, billing, ERP) into a centralized data warehouse, data lake, or unified analytics platform?
+63.Does the report evidence the capacity to share clinical and operational data seamlessly across hospital units, clinics, diagnostics, and telehealth networks using interoperability standards?
+64.Does the annual report disclose formal data governance, standardization, anonymization, or data-cleansing protocols to ensure accurate, error-free data for AI/analytics?
+65.Has the organization adopted cloud-based infrastructure or hybrid cloud platforms specifically to process healthcare data and run AI/ML workloads?
+66.Does the report disclose investments in scalable data storage, high-performance computing (CPUs/GPUs), or parallel processing architectures to support heavy clinical AI workloads?
+67.Has the organization invested in modern enterprise networking (e.g., 5G, SD-WAN, fiber, low-latency networks) to support real-time telemedicine, robotic surgery, ICU monitoring, and scalable AI apps?
+68.Does the report disclose adopting advanced cloud AI services, APIs, generative AI, computer vision, or NLP platforms for clinical or administrative workflows (e.g., radiology triage, clinical notes, chatbots)?
+69.Does the organization disclose state-of-the-art cybersecurity infrastructure (e.g., encryption, zero-trust, ISO 27001, SOC) ensuring end-to-end protection of patient and AI data?
+70.Does the annual report provide evidence of actual production-scale AI deployments (beyond pilots) with disclosed clinical, diagnostic, or operational outcomes?
+71.Does the annual report disclose dedicated CapEx, OpEx, or R&D budgets explicitly allocated to digital transformation, IT modernization, or AI initiatives?
+72.Is there evidence of dedicated AI/digital teams (e.g., Digital CoE, Health Informatics unit) and a structured, multi-year execution timeline for AI initiatives?
+73.Does the report disclose in-house data scientists, ML engineers, or clinical informatics specialists capable of building, deploying, and securing AI/ML/NLP models?
+74.Does the organization disclose active recruitment strategies for experienced AI/data science talent or specialized digital health professionals?
+75.Does the annual report disclose structured training, reskilling, or upskilling programs to equip technical staff, clinicians, and nurses to use AI and digital tools?
+76.Does the company disclose senior executive ownership of AI/digital strategy (e.g., CIO, CDO, CTO, CMIO) and board-level oversight or commitment to AI initiatives?
+77.Does management clearly articulate where and how AI solves core healthcare business problems (e.g., ALOS reduction, bed utilization, diagnostic accuracy, revenue cycle, cost efficiency)?
+78.Does the report evidence cross-functional collaboration, teamwork, and a unified digital vision across clinical departments, IT, operations, R&D, and administration?
+79.Does the organization demonstrate enterprise-wide information sharing, mutual alignment, and pooled digital/IT resources across hospitals, labs, and business units?
+80.Does the annual report disclose change management programs, stakeholder communication, or governance mechanisms to address clinician/staff resistance during digital re-engineering?
+81.Does the report reflect HR policy updates for digital/agile roles and senior management's explicit commitment to new innovation-driven organizational values?
+82.Does the organization demonstrate a proactive, bold strategic posture toward high-impact health-tech bets (e.g., greenfield digital hospitals, robotic/AI centers, healthtech M&A/ventures)?
+83.Does the company integrate external datasets (e.g., national health stacks like ABDM/HIE, insurer/payer claims, epidemiological/public health data, market benchmarks) with internal data?
+84.Does the report disclose strategic partnerships with external AI vendors, Big Tech cloud providers, med-tech startups, or academic/clinical research institutes to access AI expertise?
+85.Does the organization disclose designing AI-enabled services in response to patient, physician, and customer needs (e.g., digital patient apps, remote monitoring, personalized care)?
+86.Does the report evidence coordinating AI/analytics across external healthcare value-chain partners—including pharma/device suppliers, insurers/TPAs, and diagnostic/referral networks?
+87.Does the annual report explicitly address compliance with healthcare data protection and digital health regulations (e.g., DPDP Act, HIPAA, GDPR, NABH/JCI digital standards, FDA/CDSCO SaMD)?
+88.Does the report disclose AI-specific risk governance—such as algorithmic bias mitigation, clinical validation of AI tools, patient safety protocols, or ethical AI policies?
+89.Does management analyze AI-driven competitive dynamics in the healthcare industry and explicitly benchmark or position its AI capabilities against peers?
+90.Does the report align the company's AI and digital health initiatives with national healthcare policies, telehealth reimbursement frameworks, or ESG access-to-care goals?
+91.Our organization has access to large volumes of high-quality healthcare data (EHR records, medical imaging, lab results, claims, IoT/wearable data) suitable for AI analysis.
+92.We integrate patient and operational data from multiple internal systems (EHR/HIS, LIS, RIS/PACS, pharmacy, billing) into a unified data warehouse or data platform for easy access.
+93.We combine internal clinical data with external sources (research datasets, public-health data, genomics, social determinants of health, wearables) for high-value analytics.
+94.We can securely share patient and operational data across departments, facilities, and partner organizations (referral networks, insurers, research partners) with appropriate controls.
+95.We are able to prepare, cleanse, de-identify, and validate healthcare data efficiently, and to assess data for errors and bias before AI use.
+96.We can obtain data at the right granularity (patient-level, encounter-level, image-level, gene-level) to produce clinically meaningful AI insights.
+97.We have explored or adopted cloud-based services for processing healthcare data and performing AI and machine learning workloads.
+98.We have the necessary processing power (CPUs, GPUs) to support AI applications such as medical-imaging deep learning and large-scale model training.
+99.We have invested in high-bandwidth, low-latency networking and scalable storage infrastructure capable of handling large medical datasets (imaging, genomics) efficiently.
+100.We leverage advanced AI services/APIs (e.g., NLP for clinical documentation, computer vision for diagnostics) and have end-to-end security architecture protecting AI data and models.
+101.Our AI initiatives (clinical AI, operational AI) are adequately funded with dedicated budgets.
+102.Our AI projects have enough team members, and we have access to internal and external talent (data scientists, ML engineers, clinical informaticists) with the right technical skills.
+103.AI projects are given enough time and realistic timelines for completion, including clinical validation and regulatory clearance where applicable.
+104.Our data scientists and technical staff are capable of applying AI technologies (machine learning, NLP on clinical text, deep learning on imaging) and are effective in data analysis, processing, and security.
+105.Clinical and technical staff are provided with the required training to work with AI applications in their roles.
+106.We are able to hire data scientists and AI specialists with the healthcare AI skills and relevant work experience we need.
+107.Our managers understand clinical and operational business problems and have a good sense of where to apply AI to solve them.
+108.Our managers work effectively with data scientists, clinicians, other employees, and even patients to identify AI opportunities in care delivery.
+109.The executive leader responsible for our AI function has strong leadership skills and the mandate to drive AI strategy.
+110.Our managers anticipate the future needs of clinicians, suppliers, payers, and patients, and proactively design AI solutions to support them.
+111.Our managers can coordinate AI-related activities across the organization in ways that support clinicians, operations, suppliers, and customers, and demonstrate clear ownership of AI projects.
+112.Departments (medicine, nursing, lab, radiology, pharmacy, IT, finance, marketing) collaborate on AI initiatives, set collective goals, work as teams, and share the same vision for AI.
+113.Departments engage in teamwork with mutual understanding, freely sharing information and resources for AI projects.
+114.We are able to anticipate and plan for organizational resistance to AI-driven change, and we consider the internal politics of workflow re-engineering efforts.
+115.We recognize the need for managing change, communicate the reasons for AI-driven change to staff, adapt HR policies and workflows for AI-enabled processes, and senior management commits to the new values AI brings.
+116.Our organization has a proclivity for high-impact AI projects (with manageable risk), takes bold actions to achieve objectives, and adopts an assertive posture to exploit AI opportunities in care.
+117.The regulatory and compliance environment for healthcare AI (patient-data protection, AI-based medical-device rules, ethical-AI guidelines) is clear and enables our responsible AI adoption.
+118.Competitive pressure, industry trends, and patient expectations motivate our organization to adopt AI in care delivery and operations.
+119.We have access to external partners — AI vendors, technology providers, academic/medical research institutions, and start-ups — to co-develop and source healthcare AI solutions.
+120.Government digital-health initiatives, funding schemes, and national health-data infrastructure (e.g., digital health missions, public health data platforms) support our AI investments.
+121.We have access to very large, unstructured, or fast-moving data for analysis
+122.We integrate data from multiple internal sources into a data warehouse or mart for easy access
+123.We are able to prepare and cleanse AI data efficiently and assess data for errors
+124.We are able to obtain data at the right level of granularity to produce meaningful insights
+125.We have explored or adopted cloud-based services for processing data and performing AI and machine learning
+126.We have the necessary processing power to support AI applications (e.g. CPUs, GPUs)
+127.We have invested in scalable data storage infrastructures
+128.We have explored AI infrastructure to ensure that data is secured from end to end with state-of-the-art technology
+129.The AI initiatives are adequately funded
+130.The AI project has enough team members to get the work done
+131.Our data scientists are very capable of using AI technologies (e.g. machine learning, natural language processing, deep learning)
+132.Our data scientists are effective in data analysis, processing, and security
+133.Our data scientists are provided with the required training to deal with AI applications
+134.We hire data scientists that have the AI skills we are looking for
+135.Our managers are able to understand business problems and to direct AI initiatives to solve them
+136.Our managers are able to work with data scientists, other employees and customers to determine opportunities that AI might bring to our organization
+137.Our managers have a good sense of where to apply AI
+138.The executive manager of our AI function has strong leadership skills
+139.We have strong leadership to support AI initiatives and managers demonstrate ownership of and commitment to AI projects
+140.Departments (e.g., marketing, R&D, manufacturing, IT, sales) engage in: Collaboration
+141.Departments (e.g., marketing, R&D, manufacturing, IT, sales) engage in: Shared information
+142.We are able to anticipate and plan for the organizational resistance to change
+143.We recognize the need for managing change
+144.We are capable of communicating the reasons for change to the members of our organization
+145.Senior management commits to new values
+146.In our organization we have a strong proclivity for high risk projects (with chances of very high returns)
+147.We integrate external data with internal to facilitate high-value analysis of our business environment
+148.We have the capacity to share our data across business units and organizational boundaries
+149.We have invested in advanced cloud services to allow complex AI abilities on simple API calls (e.g. Microsoft Cognitive Services, Google Cloud Vision)
+150.The organization has access to internal and external talent with the right technical skills to support AI work

@@ -1,0 +1,794 @@
+[
+  {
+    "question_set_id": "sample1_test",
+    "company_id": "5f43cd2a-4cdd-4f54-ad8f-b529d2f18178",
+    "company_name": "Emcure Pharmaceuticals Limited",
+    "question_id": "q01",
+    "question_hash": "2a6eb659b99815f3b649aa655bd72ad0456b37d8c7e36ed898258764ad75f8bd",
+    "question": "Does the annual report disclose access to large-scale, unstructured, or granular clinical and operational data (e.g., EHR/EMR, radiology/pathology imaging, genomics, IoMT/wearables)?",
+    "model": "gpt-oss:20b",
+    "candidates": [
+      {
+        "chunk_id": "c8a4db64-2437-5380-8ea3-4b363dfde04c",
+        "page_start": "81",
+        "page_end": "81",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.9,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "The Union Budget FY 2026-27 enhances sectoral growth through higher allocations to healthcare, medical education and research, along with measures such as rationalising customs duties on select medicines to support domestic manufacturing and encourage innovation. At the same time, government-led initiatives such as the Biopharma SHAKTI programme, the National Biopharma Mission and the Promotion of Research and Innovation in Pharma (PRIP) scheme are building a stronger ecosystem for biologics, vaccines, diagnostics and med-tech, while encouraging collaboration between industry, start-ups and research institutions.\nHealthcare infrastructure is also being strengthened through programmes such as the PM Ayushman Bharat Health Infrastructure Mission and Pradhan Mantri Swasthya Suraksha Yojana (PMSSY), which are enabling the addition of new hospitals, the upgradation of medical colleges and the expansion of critical care facilities, thereby improving overall access to and the quality of healthcare delivery.\nSource:\n12. https://www.pib.gov.in/PressReleasePage.aspx?PRID=2221616&reg=3&lang=1\n13. https://www.pib.gov.in/PressReleasePage.aspx?PRID=2225734&reg=3&lan&lang=2\n14. \u0007https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2211784&reg=3&lang=1\nStricter Schedule M compliance is likely to increase fixed costs and operational complexity, which may put pressure on smaller pharma players that lack scale, capital and advanced quality systems. Higher requirements for GMP upgrades, documentation, validation and data integrity could reduce their cost competitiveness and accelerate industry consolidation. In contrast, large, organised pharma companies are better placed due to their existing global GMP-compliant facilities, stronger regulatory capabilities and the ability to absorb compliance costs. This creates higher barriers to entry, supports export-readiness and strengthens the competitive advantage of established players.\nCOMPANY OVERVIEW\nAbout the Company"
+      },
+      {
+        "chunk_id": "802dd207-13de-5c42-b9fa-4103d3fc62c3",
+        "page_start": "10",
+        "page_end": "10",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.95,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "The world around us remains complex. Healthcare systems are under pressure to improve access, affordability and quality, while scientific innovation is moving rapidly. At the same time, companies The past year marked an inflection point in the Company's growth journey, with revenues surpassing the USD 1 billion milestone. Beyond scale, this milestone reflects the strength of a diversified business model, the depth of the Company's India franchise, the growing momentum in international markets and the continued focus on operational execution. Equally important, the Company strengthened its profitability profile while continuing to invest in people, science, technology and partnerships. This balance between growth and discipline is essential to long-term value creation.\nThe world around us remains complex. Healthcare systems are under pressure to improve access, affordability and quality, while scientific innovation is moving rapidly. At the same time, companies The past year marked an inflection point in the Company's growth journey, with revenues surpassing the USD 1 billion milestone. Beyond scale, this milestone reflects the strength of a diversified business model, the depth of the Company's India franchise, the growing momentum in international markets and the continued focus on operational execution. Equally important, the Company strengthened its profitability profile while continuing to invest in people, science, technology and partnerships. This balance between growth and discipline is essential to long-term value creation.\nThe year also saw meaningful progress in strengthening the Company's portfolio and market presence. Partnerships with leading global pharmaceutical companies reflect the trust Emcure has earned as a capable commercial partner in India. Portfolio consolidation and targeted acquisitions further strengthened the Company's ability to serve patients across priority markets and therapeutic areas."
+      },
+      {
+        "chunk_id": "a35e6606-f8b0-5729-92c5-e56121ca7c35",
+        "page_start": "40",
+        "page_end": "41",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.95,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "Commercialisation commenced in the UK, Italy and select European markets, with progressive expansion planned across additional territories during FY 2026-27. Given the high technical barriers associated with liposomal products, this launch strengthens our differentiated position in a niche, high-value anti-fungal therapy segment, particularly in critical care and immunocompromised patient populations.\nSTRENGTHENING PORTFOLIO DEPTH\nThe Manx Healthcare portfolio further strengthened our European platform during the year. The acquisition provides access to 120+ marketing authorisations, doubles our UK portfolio and creates a strong runway for future launches, with around 50% of these marketing authorisations yet to be commercialised. This supports our disciplined approach to growth by expanding the portfolio through assets that can be progressively commercialised across defined markets.\nStrategic Priorities\nOutlook\nEurope presents a large opportunity for differentiated generics, with the region's generics market estimated at USD 70 Bn+. Our strategy is focussed on building scale in select segments where product complexity, regulatory requirements and manufacturing capabilities create a more differentiated opportunity. Alongside these drivers, our broader EU pipeline of 55+ products under development positions the business for the next phase of growth.\n品\nCompetitive Positioning\nFocus on high-value therapeutic segments\nEntry into niche product categories\nPortfolio expansion through acquisitions and selective partnerships\nMarket Context\nEurope generics market: USD 70 Bn+\nNear-term complex injectables opportunity: USD 1 Bn+\nEurope Revenue (INR Mn)\nS\nKey Milestones\nLaunched Liposomal Amphotericin B, becoming the first generic company approved for the product in the European Union and entering a ~USD 270 Mn innovator sales market\nManx acquisition provided access to 120+ marketing authorisations\nOur Pipeline 55+\nproducts under development\nKey pipeline products"
+      }
+    ]
+  },
+  {
+    "question_set_id": "sample1_test",
+    "company_id": "5f43cd2a-4cdd-4f54-ad8f-b529d2f18178",
+    "company_name": "Emcure Pharmaceuticals Limited",
+    "question_id": "q02",
+    "question_hash": "74934db1684260d7484c6980eb57509c7e7ef4a3d61ae2138dd927f1c4c0e010",
+    "question": "Does the company disclose integrating internal hospital/enterprise systems (HIS, LIS, RIS, pharmacy, billing, ERP) into a centralized data warehouse, data lake, or unified analytics platform?",
+    "model": "gpt-oss:20b",
+    "candidates": [
+      {
+        "chunk_id": "15ff3d5b-f5eb-5447-888c-bfb2d732e50e",
+        "page_start": "24",
+        "page_end": "25",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.95,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "Relationships with prescribers, patients, partners and regulators\nStrategic in-licensing and selective M&A capabilities\nResource stewardship*\nEnergy consumed: 738,955 GJ\nWater consumed: 549,172 KL\nEnvironmental, health and safety systems across operations\nFIVE-YEAR STRATEGIC ROADMAP\nDeepen the domestic franchise\nScale differentiated international portfolios\nConvert R&D platforms into launches\nImprove productivity, margins and capital efficiency\nOUR APPROACH\nBusiness Activities\nIdentify high-need therapies and highvalue market opportunities\nBuild the portfolio through in-house R&D, strategic in-licensing and selective acquisitions\nDevelop, register and manufacture differentiated products\nCommercialise through domestic and international market engines\nReinvest in pipeline, capacity, quality, digital systems and talent\nUnderpinned By\nEnterprise risk management and strong internal controls\nDigitisation and data-led execution\nA resilient and de-risked supply chain focussed on quality and continuity\nStrategic Pillars\nDomestic franchise deepening\nScaling of International portfolios\nStrengthening in-house innovation and strategic in-licensing\nOur business model is designed to create sustained value by translating scientific capability into disciplined execution across the value chain. It integrates investments, capabilities and operations to deliver consistent financial performance and long-term growth.\nOUTPUTS\nOUTCOMES\nRevenue from operations: INR 92,035 Mn\nEBITDA: INR 17,886 Mn\nPAT: INR 9,413 Mn\nROCE: 23.7%\n25+ domestic launches\n35+ international launches\nNo regulatory adverse actions received during the year\n300+ employees certified under SAKSHAM Technical Academy\n40% of talent gaps filled through internal development programmes\n300+ employees assessed through Development Centres across India (over 2 years)\n6% increase in female hiring\n26 women leaders nominated to Jombay Women Leadership Initiative\n900+ products launched globally (cumulatively)"
+      },
+      {
+        "chunk_id": "4036b086-9742-50ec-a64b-35361c92d4bd",
+        "page_start": "63",
+        "page_end": "65",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.9,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "Advancing Digitisation\nExpand digital workflows across functions to improve efficiency, transparency and process discipline\nReduce manual dependencies through automation and system-led processes\nProgress towards a paper-lite organisation aligned with efficiency and sustainability goals\nStrengthening Data Governance\nEnhance data quality, integrity and consistency across systems\nImprove enterprise-wide access and visibility to support analytics-led decisionmaking\nStrengthen data security, ownership and lifecycle management\nEmcure\nPEOPLE AND CULTURE\nStrengthening Capability. Enabling Execution.\nAt Emcure, a future-ready workforce is central to driving innovation, delivering patientcentric outcomes and supporting long-term growth. Our focus remained on capability building, organisational agility, inclusive culture and leadership development, while upholding high standards of safety, integrity and execution excellence.\nBUILDING A MORE AGILE ORGANISATION\nA key strategic intervention during the year was Project DISHA, a comprehensive organisation transformation programme to align our structure, talent and ways of working with the next phase of growth. The project aims to build a lean, agile and scalable organisational structure. The initiative involved enterprise-wide diagnostic and functional reviews, leadership workshops and workforce diagnostics designed to strengthen organisational effectiveness and improve alignment between business priorities and execution. The programme is intended to support better workforce planning and provide stronger visibility into leadership-readiness across functions. Project implementation is underway and will position Emcure to deliver on its growth aspirations with heightened ownership, faster decision-making and a stronger shared culture.\nTALENT DEVELOPMENT AND WORKFORCE STRENGTHENING"
+      },
+      {
+        "chunk_id": "fbbe25ab-235f-5a4e-b64d-6b1bd35d3dca",
+        "page_start": "58",
+        "page_end": "60",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.9,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "Monitoring of Key Risk Indicators (KRIs)\nTrack risk exposure and mitigation effectiveness\nRisk Reporting and Communication\nReport key risks to management and governance forums\nEscalation Matrix\nPersistent unmitigated risks or failed mitigation efforts shall be escalated to the RMC and the Board\nRisk Governance\nReview residual risks and framework effectiveness\nContinuous KRI monitoring\nMaterial enterprise risks are monitored through defined Key Risk Indicators, ownership structures and escalation mechanisms to support timely action and disciplined execution.\nEmcure\nIT & DIGITAL TRANSFORMATION\nBuilding a Future-Ready Digital Enterprise\nTechnology is becoming fundamental to how we improve speed, visibility and control across the organisation. In FY 2025-26, we advanced our digital infrastructure, cybersecurity, enterprise systems and AI capabilities to support a more scalable, secure and data-driven Emcure.\nADVANCING OUR DIGITAL INFRASTRUCTURE\nA key priority was to ensure Emcure's core digital infrastructure is futureready. Through consolidation and optimisation, we improved the reliability and efficiency of critical systems across operations. Our shift towards a resilient multi-cloud environment reduced dependency on any single platform, while improving scalability and flexibility. Continued optimisation across enterprise systems, networks and data centre operations strengthened application performance and workflow efficiency. These interventions have built data-readiness and improved system uptime, reduced manual dependencies and strengthened the organisation's readiness to support future digital and AI-led initiatives and building datareadiness here to have a corporate memory.\nSTRENGTHENING CYBERSECURITY AND GOVERNANCE\nAs digitalisation expands across pharmaceutical operations, cybersecurity remains central to operational resilience, compliance and stakeholder trust.\nGovernance and Policy Framework:"
+      }
+    ]
+  },
+  {
+    "question_set_id": "sample1_test",
+    "company_id": "5f43cd2a-4cdd-4f54-ad8f-b529d2f18178",
+    "company_name": "Emcure Pharmaceuticals Limited",
+    "question_id": "q03",
+    "question_hash": "09c8910019669948d447d95f9099a01fb036917e71fe1b3890f36ffc027dabf9",
+    "question": "Does the report evidence the capacity to share clinical and operational data seamlessly across hospital units, clinics, diagnostics, and telehealth networks using interoperability standards?",
+    "model": "gpt-oss:20b",
+    "candidates": [
+      {
+        "chunk_id": "072b394b-4834-55e0-afa9-83f5502266fe",
+        "page_start": "13",
+        "page_end": "13",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.9,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "We completed the minority stake buyout in Zuventus, enabling full consolidation of the business. Over time, we expect backend and operational synergies to support stronger performance. Our newer initiatives in dermatology and consumer health through Arth are also progressing. These are early-stage businesses, but they operate in attractive markets and are being built with a long-term view. Our focus is to scale them with the right products, the right teams and the right execution discipline.\nWe completed the minority stake buyout in Zuventus, enabling full consolidation of the business. Over time, we expect backend and operational synergies to support stronger performance. Our newer initiatives in dermatology and consumer health through Arth are also progressing. These are early-stage businesses, but they operate in attractive markets and are being built with a long-term view. Our focus is to scale them with the right products, the right teams and the right execution discipline.\nBUILDING MOMENTUM ACROSS INTERNATIONAL MARKETS\nInternational markets were a major growth driver in FY 2025-26. Revenue from international businesses grew 22% to INR 51,766 million, supported by base business ramp-up, new launches, a healthy ARV order book and the integration of acquired portfolios. Europe delivered strong growth, helped by the Manx portfolio and the initial launch of Amphotericin B in select markets. We expect Amphotericin B to contribute meaningfully in FY 2026-27 as registrations and launches expand across Europe and Rest of World markets.\nCanada continued to perform well, driven by market share gains, new launches and improved product availability across hospital and retail channels. The recent acquisition of Cutimed strengthens our dermatology range in Canada and complements our broader strategy in this therapeutic area. In the Rest of World markets,"
+      },
+      {
+        "chunk_id": "22d3194f-8be8-5ce4-86ff-bb08ec60565f",
+        "page_start": "17",
+        "page_end": "18",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.95,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "The domestic business grew 10% in FY 2025-26 but growth was notably softer in Q4 at 5.2%. How is management addressing the integration risks associated with the Zuventus buyout, and when will domestic growth normalise?\nThe domestic deceleration in Q4 was a temporary and calculated transition phase.\nThe complete financial consolidation of Zuventus required comprehensive leadership changes along with portfolio and field force restructuring. This resulted in elevated short-term attrition rates, which impacted performance. However, this reorganisation was firmly completed by the end of the fiscal year. Early FY 2026-27 data shows visible green shoots, suggesting that the integration drag is not expected to persist. We remain confident of delivering above-industry domestic growth moving forward.\nCould you share insights into the growth drivers for the domestic business in the coming years?\nFirstly, we have a very strong team and portfolio, which will support above-industry growth going forward, especially in cardio-metabolics, biologics, women's health and newly entered therapies. The second growth lever will be our semaglutide partnership, along with our dermatology division. The third lever is our consumer business, Arth, which is showing good uptake and stabilising reasonably well. All these initiatives are in the initial stages of scale-up, and we expect returns from this to build over the next few years.\nEmcure\nHow is Emcure thinking about capital allocation going forward, particularly across capacity expansion, R&D investment and M&A?\nOur capital allocation approach remains disciplined and balanced, with a clear focus on supporting longterm growth through a combination of capex, R&D and selective M&A."
+      },
+      {
+        "chunk_id": "b0e5654a-3324-5b1b-86a2-81fa12de1ff7",
+        "page_start": "33",
+        "page_end": "34",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.9,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "In-licensing as a Strategic Growth Lever\nIn-licensing continues to be an important lever for expanding our domestic portfolio with differentiated and first-to-market assets. This enables us to enter new therapy areas and white spaces, deepen our presence in chosen therapies and increase our share of chronic segments. It also strengthens engagement with specialist prescribers and creates opportunities for co-prescription across both in-house and inlicensed brands.\nDuring the year, we entered the GLP-1 segment through an exclusive partnership with Novo Nordisk for semaglutide under the Poviztra brand, enabling early entry into a category with strong cardio-metabolic adjacency and long-term potential.\nWe also partnered with Roche to strengthen our nephrology and transplant care portfolio, while expanding our collaboration with Sanofi to include oral anti-diabetes brands such as Amaryl and Cetapin. These additions further deepen our cardio-metabolics presence and enhance our position in a high-priority therapy segment.\nTogether, these partnerships reinforce our position as a trusted commercialisation partner for leading global pharmaceutical companies in India, supported by strong therapy reach and disciplined execution.\nEmcure\nTenectase:\nExpanding Access in Acute Stroke Care\nAcute ischaemic stroke remains a highly timesensitive condition where early recognition, rapid hospital access and treatment-readiness are critical to improving patient outcomes. In India, delayed presentation, diagnosis and uneven stroke preparedness continue to limit treatment conversion across healthcare settings.\nTenectase is addressing this gap through a simplified and clinically supported treatment approach. Backed by its regulatory journey, Indian real-world evidence and guideline inclusion, its single-bolus administration enables faster and simpler workflows, making it well suited for diverse hospital settings."
+      }
+    ]
+  },
+  {
+    "question_set_id": "sample1_test",
+    "company_id": "5f43cd2a-4cdd-4f54-ad8f-b529d2f18178",
+    "company_name": "Emcure Pharmaceuticals Limited",
+    "question_id": "q04",
+    "question_hash": "5c97136514731d223e7d73596cabaf7f89a8a3b93d96c32070ddab70bd477851",
+    "question": "Does the annual report disclose formal data governance, standardization, anonymization, or data-cleansing protocols to ensure accurate, error-free data for AI/analytics?",
+    "model": "gpt-oss:20b",
+    "candidates": [
+      {
+        "chunk_id": "c11eb738-0754-5018-97e7-fceb7630ec1a",
+        "page_start": "60",
+        "page_end": "61",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.9,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "As digitalisation expands across pharmaceutical operations, cybersecurity remains central to operational resilience, compliance and stakeholder trust.\nGovernance and Policy Framework:\nOur cybersecurity framework is anchored in a formally approved Cybersecurity and Information Security Policy aligned with globally recognised standards, including the NIST Cybersecurity Framework and ISO/IEC 27001 principles. Governance oversight, enterprise-wide accountability and risk management mechanisms were strengthened across digital systems and infrastructure.\nThreat Monitoring and Security Controls:\nDuring the year, identity and access management controls, endpoint protection systems and network segmentation initiatives were expanded across the organisation. These measures strengthened the security architecture and reduced cyber risk exposure across IT and Operational Technology (OT) environments. Cybersecurity preparedness was supported by continuous monitoring, managed security services and incident response capabilities across global infrastructure.\nCloud, Data and Resilience:\nWe strengthened cloud security and data governance through Cloud Security Posture Management and Data Security Posture Management tools. These platforms improved visibility across cloud environments, digital assets and enterprise data flows. Attack surface management, deep and dark web monitoring and brand monitoring were also implemented. Business continuity and disaster recovery frameworks for critical enterprise systems, like SAP ERP, are in place and continue to be tested periodically in line with defined protocols.\nCybersecurity Governance Framework\nBoard / Risk Management Committee\nReview of cybersecurity risks, remediation progress and control environment\nInformation Security Leadership\nEnterprise-wide cybersecurity strategy, governance and risk management\nPolicy & Standards Framework\nCybersecurity and Information Security Policy aligned with global standards\nSecurity Operations & Monitoring"
+      },
+      {
+        "chunk_id": "ca6fe094-d637-58b9-bba0-25a5f4b3ef5d",
+        "page_start": "61",
+        "page_end": "63",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.9,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "61%\nDigital maturity achieved across several operational areas Emcure\nDigital maturity achieved across several operational areas Emcure\nSCALING AI AND AUTOMATION\nHarnessing AI capabilities and incorporating AI across functions to improve productivity and enhance execution is a key focus area for the organisation. AI and automation initiatives are now moving from pilot stages to targeted deployment across a growing set of use cases, with practical enterprise applications being developed across functions. AI-enabled tools are supporting documentation workflows, scientific and safety reviews, talent decisions, knowledge access, commercial analytics and operational reporting - improving speed, accuracy and decision-making. Rapid-development platforms and automation initiatives are also helping reduce bottlenecks, improve turnaround time and strengthen workflow efficiency.\nFunction-wise Highlights of AI Deployment\nWAY FORWARD - FY 2026-27 AND BEYOND\nBuilding on a strong digital foundation, enhanced cybersecurity and expanding AI capabilities, Emcure is well positioned to move towards a more intelligent, agile and insight-driven operating model.\nIn FY 2026-27 and beyond, the focus will be on scaling digital capabilities in a structured, outcome-led manner, with emphasis on the following priorities:\nScaling AI Adoption\nAccelerate AI deployment across functions to drive productivity, improve execution speed and enhance decision-making\nExpand from targeted use cases to broader integration across workflows, analytics and knowledge systems\nBuilding AI platform in R&D for API root synthesis and new product launch identification\nStrengthen governance to ensure responsible, secure and compliant use of AI\nAdvancing Digitisation\nExpand digital workflows across functions to improve efficiency, transparency and process discipline\nReduce manual dependencies through automation and system-led processes"
+      },
+      {
+        "chunk_id": "fe379acc-e3ca-5664-b542-195de761ea42",
+        "page_start": "163",
+        "page_end": "164",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.9,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "TUV Rheinland India affirms our independence from Emcure Pharmaceuticals Limited, being free from bias and conflicts of interest with the organization, its subsidiaries, and stakeholders.\nThe assurance team was assembled based on their knowledge, experience, and qualifications for this assignment, and comprised auditors registered with AA1000-PCSAP, GHG verifier, ISO14001, ISO45001\nEmcure\nScope of Assurance\nThe assurance process involved assessing the quality, accuracy, and reliability of BRSR Core Indicators, including all KPI's within the report for the period April 1, 2025, to March 31, 2026. The reporting scope and boundaries include 9 manufacturing sites across India and one corporate office at Pimpri with operational control of Emcure Pharmaceuticals Limited, as follows\nEmcure Pimpri FII API Plant\nEmcure Kurkumbh API Plant\nEmcure P2, Plot II Hinjawadi Plant\nEmcure P1, Plot I Hinjawadi Plant\nEmcure Kadu Plant (Surendra Nagar)\nEmcure Sanand Plant\nEmcure Mehsana Plant\nEmcure Jammu Plant\nEmcure Ahmedabad R&D\nCorporate Office at Pimpri\nAssurance Methodology\nThe assurance comprised a combination of desktop review, interaction with the key personnel engaged in the process of developing the report, on-site visits, and remote verification of data.\nSpecifically, TUV Rheinland undertook the following activities:\nAssessment of the reporting criteria in terms of their comprehensiveness, reliability, and accuracy.\nAssessment of the policies, process, procedures of the company\nInteraction with key personnel responsible for collecting, consolidating, and calculating the BRSR core and essential indicators, and assessing the internal control mechanisms in place to ensure data quality.\nData, Documents and Records checking, verification, analysis and evaluation\nApplication of analytical procedures and verification of documents on a sample basis for the compilation and reporting of the KPIs.\nAssessing the aggregation process of data at the Corporate Office level."
+      }
+    ]
+  },
+  {
+    "question_set_id": "sample1_test",
+    "company_id": "5f43cd2a-4cdd-4f54-ad8f-b529d2f18178",
+    "company_name": "Emcure Pharmaceuticals Limited",
+    "question_id": "q05",
+    "question_hash": "4158f6b5bccbb8c2d72db360c5e8d2558c7ec6e638ea948e937e5e5037837842",
+    "question": "Has the organization adopted cloud-based infrastructure or hybrid cloud platforms specifically to process healthcare data and run AI/ML workloads?",
+    "model": "gpt-oss:20b",
+    "candidates": [
+      {
+        "chunk_id": "7b00de99-951d-525b-bbbc-b74cf4ae2c40",
+        "page_start": "48",
+        "page_end": "49",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.95,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "This approach is further strengthened by our Scientific Advisory Committee, which brings global expertise across process chemistry, new drug discovery and drug delivery systems to guide long-term innovation strategy, refine platform direction and enhance cost efficiency through more targeted allocation of resource to scalable and high-potential programmes.\nPLATFORM-LED INNOVATION\nOur innovation model continues to be shaped by platforms that can extend to a range of products, rather than isolated product outcomes. Over time, this has created a stronger base for portfolio expansion and category leadership.\nChirality\nDeveloping products with improved efficacy or safety profiles compared with their racemic counterparts, such as S-Metoprolol, S-Amlodipine and S-Etodolac. For example, Amlodipine, an anti-hypertensive, is known to cause pedal oedema in patients, a safety problem not observed with Emcure's chirally pure S-Amlodipine.\nIron-based platforms\nReinforcing our women's health and haematology portfolio through advanced formulations and improved patient compliance. With deep expertise in iron chemistry, we have delivered innovative solutions such as Ferrous Ascorbate and Ferric Carboxymaltose (FCM), helping reinforce prescriber confidence in both safety and efficacy.\nComplex injectables\nBuilding differentiated capabilities across liposomal formulations, long-acting injectables and other highentry-barrier injectable platforms, including Liposomal Amphotericin B, Propofol, Enoxaparin, Cidofovir and Carmustine.\nComplex chemistry\nSupporting high-value products through specialised synthetic capabilities, including Eribulin, Treosulfan and Trientine. Emcure also secured a voluntary licence to develop and market Gilead's advanced antiretroviral drug, Lenacapavir Sodium, across injectable and tablet forms, as well as a licence from MSD for the NNRTI Doravirine and Islatravir combination.\nBiologics"
+      },
+      {
+        "chunk_id": "c11eb738-0754-5018-97e7-fceb7630ec1a",
+        "page_start": "60",
+        "page_end": "61",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.9,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "As digitalisation expands across pharmaceutical operations, cybersecurity remains central to operational resilience, compliance and stakeholder trust.\nGovernance and Policy Framework:\nOur cybersecurity framework is anchored in a formally approved Cybersecurity and Information Security Policy aligned with globally recognised standards, including the NIST Cybersecurity Framework and ISO/IEC 27001 principles. Governance oversight, enterprise-wide accountability and risk management mechanisms were strengthened across digital systems and infrastructure.\nThreat Monitoring and Security Controls:\nDuring the year, identity and access management controls, endpoint protection systems and network segmentation initiatives were expanded across the organisation. These measures strengthened the security architecture and reduced cyber risk exposure across IT and Operational Technology (OT) environments. Cybersecurity preparedness was supported by continuous monitoring, managed security services and incident response capabilities across global infrastructure.\nCloud, Data and Resilience:\nWe strengthened cloud security and data governance through Cloud Security Posture Management and Data Security Posture Management tools. These platforms improved visibility across cloud environments, digital assets and enterprise data flows. Attack surface management, deep and dark web monitoring and brand monitoring were also implemented. Business continuity and disaster recovery frameworks for critical enterprise systems, like SAP ERP, are in place and continue to be tested periodically in line with defined protocols.\nCybersecurity Governance Framework\nBoard / Risk Management Committee\nReview of cybersecurity risks, remediation progress and control environment\nInformation Security Leadership\nEnterprise-wide cybersecurity strategy, governance and risk management\nPolicy & Standards Framework\nCybersecurity and Information Security Policy aligned with global standards\nSecurity Operations & Monitoring"
+      },
+      {
+        "chunk_id": "156612b3-b6e6-5fa1-a8df-049d308b887b",
+        "page_start": "76",
+        "page_end": "76",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.95,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "Emcure\nINDIAN ECONOMY\nThe Indian economy remained resilient during the year, supported by strong domestic consumption, continued policy reforms, rising investments and steady growth in the manufacturing sector. India's real Gross Domestic Product (GDP), based on 2022-23 as the base year, grew by 7.6% 2 in FY 2025-26, up from 7.1% 2 in FY 2024-25, highlighting its position among the world's fastest-growing major economies.\nIndian GDP Growth (%)\nE=Estimated\nSource: Ministry of Statistics & Programme Implementation (MoSPI)\nINDUSTRY OVERVIEW\nGlobal Pharmaceutical Market\nThe global pharmaceutical industry entered a pivotal phase in 2025, supported by scientific advancements, evolving regulatory and policy frameworks and shifting market dynamics. The global pharmaceutical market reached approximately USD 1.7 4 trillion in 2025, growing by 10% 4 year over year (YoY), reflecting steady expansion over the past five years, driven by innovation, increasing healthcare access, rising chronic disease prevalence and growing demand for specialty therapies.\nGlobalRx list price sales (USD Bn)\nNotes: *Obesity therapy area calculated using Forecast Link data; sales and growth shown at Constant Exchange Rates (CER) and using price sales; COVID-19 vaccines & treatments excluded Source: IQVIA Thought Leadership; IQVIA MIDAS MAT Nov 2025; Rx-only\nSource: IQVIA February 2026 Report\nThe Government and the Reserve Bank of India (RBI) continued to support economic growth through tax rationalisation, liquidity measures and monetary easing, helping the economy manage external challenges and market volatility. During the year, the RBI reduced the Repo Rate by a cumulative 125 basis points from 6.50% 3 to 5.25% 3 and adopted a neutral policy stance in June 2026."
+      }
+    ]
+  },
+  {
+    "question_set_id": "sample1_test",
+    "company_id": "5f43cd2a-4cdd-4f54-ad8f-b529d2f18178",
+    "company_name": "Emcure Pharmaceuticals Limited",
+    "question_id": "q06",
+    "question_hash": "647c835ddb6c37a4fc7e614c989dd31e3da07be3233112e189ef7acb6dafe222",
+    "question": "Does the report disclose investments in scalable data storage, high-performance computing (CPUs/GPUs), or parallel processing architectures to support heavy clinical AI workloads?",
+    "model": "gpt-oss:20b",
+    "candidates": [
+      {
+        "chunk_id": "15ff3d5b-f5eb-5447-888c-bfb2d732e50e",
+        "page_start": "24",
+        "page_end": "25",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.95,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "Relationships with prescribers, patients, partners and regulators\nStrategic in-licensing and selective M&A capabilities\nResource stewardship*\nEnergy consumed: 738,955 GJ\nWater consumed: 549,172 KL\nEnvironmental, health and safety systems across operations\nFIVE-YEAR STRATEGIC ROADMAP\nDeepen the domestic franchise\nScale differentiated international portfolios\nConvert R&D platforms into launches\nImprove productivity, margins and capital efficiency\nOUR APPROACH\nBusiness Activities\nIdentify high-need therapies and highvalue market opportunities\nBuild the portfolio through in-house R&D, strategic in-licensing and selective acquisitions\nDevelop, register and manufacture differentiated products\nCommercialise through domestic and international market engines\nReinvest in pipeline, capacity, quality, digital systems and talent\nUnderpinned By\nEnterprise risk management and strong internal controls\nDigitisation and data-led execution\nA resilient and de-risked supply chain focussed on quality and continuity\nStrategic Pillars\nDomestic franchise deepening\nScaling of International portfolios\nStrengthening in-house innovation and strategic in-licensing\nOur business model is designed to create sustained value by translating scientific capability into disciplined execution across the value chain. It integrates investments, capabilities and operations to deliver consistent financial performance and long-term growth.\nOUTPUTS\nOUTCOMES\nRevenue from operations: INR 92,035 Mn\nEBITDA: INR 17,886 Mn\nPAT: INR 9,413 Mn\nROCE: 23.7%\n25+ domestic launches\n35+ international launches\nNo regulatory adverse actions received during the year\n300+ employees certified under SAKSHAM Technical Academy\n40% of talent gaps filled through internal development programmes\n300+ employees assessed through Development Centres across India (over 2 years)\n6% increase in female hiring\n26 women leaders nominated to Jombay Women Leadership Initiative\n900+ products launched globally (cumulatively)"
+      },
+      {
+        "chunk_id": "fbbe25ab-235f-5a4e-b64d-6b1bd35d3dca",
+        "page_start": "58",
+        "page_end": "60",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.9,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "Monitoring of Key Risk Indicators (KRIs)\nTrack risk exposure and mitigation effectiveness\nRisk Reporting and Communication\nReport key risks to management and governance forums\nEscalation Matrix\nPersistent unmitigated risks or failed mitigation efforts shall be escalated to the RMC and the Board\nRisk Governance\nReview residual risks and framework effectiveness\nContinuous KRI monitoring\nMaterial enterprise risks are monitored through defined Key Risk Indicators, ownership structures and escalation mechanisms to support timely action and disciplined execution.\nEmcure\nIT & DIGITAL TRANSFORMATION\nBuilding a Future-Ready Digital Enterprise\nTechnology is becoming fundamental to how we improve speed, visibility and control across the organisation. In FY 2025-26, we advanced our digital infrastructure, cybersecurity, enterprise systems and AI capabilities to support a more scalable, secure and data-driven Emcure.\nADVANCING OUR DIGITAL INFRASTRUCTURE\nA key priority was to ensure Emcure's core digital infrastructure is futureready. Through consolidation and optimisation, we improved the reliability and efficiency of critical systems across operations. Our shift towards a resilient multi-cloud environment reduced dependency on any single platform, while improving scalability and flexibility. Continued optimisation across enterprise systems, networks and data centre operations strengthened application performance and workflow efficiency. These interventions have built data-readiness and improved system uptime, reduced manual dependencies and strengthened the organisation's readiness to support future digital and AI-led initiatives and building datareadiness here to have a corporate memory.\nSTRENGTHENING CYBERSECURITY AND GOVERNANCE\nAs digitalisation expands across pharmaceutical operations, cybersecurity remains central to operational resilience, compliance and stakeholder trust.\nGovernance and Policy Framework:"
+      },
+      {
+        "chunk_id": "4036b086-9742-50ec-a64b-35361c92d4bd",
+        "page_start": "63",
+        "page_end": "65",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.9,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "Advancing Digitisation\nExpand digital workflows across functions to improve efficiency, transparency and process discipline\nReduce manual dependencies through automation and system-led processes\nProgress towards a paper-lite organisation aligned with efficiency and sustainability goals\nStrengthening Data Governance\nEnhance data quality, integrity and consistency across systems\nImprove enterprise-wide access and visibility to support analytics-led decisionmaking\nStrengthen data security, ownership and lifecycle management\nEmcure\nPEOPLE AND CULTURE\nStrengthening Capability. Enabling Execution.\nAt Emcure, a future-ready workforce is central to driving innovation, delivering patientcentric outcomes and supporting long-term growth. Our focus remained on capability building, organisational agility, inclusive culture and leadership development, while upholding high standards of safety, integrity and execution excellence.\nBUILDING A MORE AGILE ORGANISATION\nA key strategic intervention during the year was Project DISHA, a comprehensive organisation transformation programme to align our structure, talent and ways of working with the next phase of growth. The project aims to build a lean, agile and scalable organisational structure. The initiative involved enterprise-wide diagnostic and functional reviews, leadership workshops and workforce diagnostics designed to strengthen organisational effectiveness and improve alignment between business priorities and execution. The programme is intended to support better workforce planning and provide stronger visibility into leadership-readiness across functions. Project implementation is underway and will position Emcure to deliver on its growth aspirations with heightened ownership, faster decision-making and a stronger shared culture.\nTALENT DEVELOPMENT AND WORKFORCE STRENGTHENING"
+      }
+    ]
+  },
+  {
+    "question_set_id": "sample1_test",
+    "company_id": "5f43cd2a-4cdd-4f54-ad8f-b529d2f18178",
+    "company_name": "Emcure Pharmaceuticals Limited",
+    "question_id": "q07",
+    "question_hash": "d98c22c6c6a88e31ca5ecb0833e4d6bcb42945d5da6106ebad110c02c8f914c2",
+    "question": "Has the organization invested in modern enterprise networking (e.g., 5G, SD-WAN, fiber, low-latency networks) to support real-time telemedicine, robotic surgery, ICU monitoring, and scalable AI apps?",
+    "model": "gpt-oss:20b",
+    "candidates": [
+      {
+        "chunk_id": "013a968e-310f-5ecc-aa5f-3e5064ba9a24",
+        "page_start": "56",
+        "page_end": "58",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.95,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "From a logistics standpoint, we have strengthened planning discipline across markets to manage longer transit times, freight fluctuations and route-related disruptions. Improved coordination between manufacturing, supply chain and commercial teams has helped reduce lead time pressures and ensure better product availability across geographies.\nAs the business takes more differentiated products into wider markets, supply chain responsiveness becomes even more critical. Digitisation is improving visibility across manufacturing, inventory and distribution, enabling faster decision-making and better alignment with launch and demand cycles. Together, these initiatives are helping us build a more resilient, agile and future-ready supply chain.\nSUSTAINABILITY IN MANUFACTURING OPERATIONS\nSustainability is being integrated more closely into manufacturing decisions across energy, water, waste and emissions. One visible area of progress has been the shift towards renewable energy, with the share of renewables in total energy usage rising from 0.5% in FY 2022-23 to 64.7% in FY 2025-26, reflecting a steady change in the energy mix.\nWaste management has also become more structured, with stronger protocols for monitoring, safe handling and responsible disposal. The use of eco-friendly alternatives has increased, including reduced dependence on hazardous substances such as chlorinated solvents.\nThe broader objective is to ensure that sustainability remains embedded in day-to-day manufacturing decisions, supported by measurable and auditable systems.\nSustainability metrics dashboard*\nENERGY CONSUMPTION (GJ)\nWATER CONSUMPTION (KL)\n*All figures as per the BRSR\nRENEWABLE ENERGY (%)\nEmcure\nENTERPRISE RISK MANAGEMENT\nManaging Risk with Discipline\nIn a business shaped by scientific complexity, evolving global regulations and expanding market opportunities, disciplined risk management enables us to protect value, strengthen execution and support sustainable long-term growth."
+      },
+      {
+        "chunk_id": "fbbe25ab-235f-5a4e-b64d-6b1bd35d3dca",
+        "page_start": "58",
+        "page_end": "60",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.95,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "Monitoring of Key Risk Indicators (KRIs)\nTrack risk exposure and mitigation effectiveness\nRisk Reporting and Communication\nReport key risks to management and governance forums\nEscalation Matrix\nPersistent unmitigated risks or failed mitigation efforts shall be escalated to the RMC and the Board\nRisk Governance\nReview residual risks and framework effectiveness\nContinuous KRI monitoring\nMaterial enterprise risks are monitored through defined Key Risk Indicators, ownership structures and escalation mechanisms to support timely action and disciplined execution.\nEmcure\nIT & DIGITAL TRANSFORMATION\nBuilding a Future-Ready Digital Enterprise\nTechnology is becoming fundamental to how we improve speed, visibility and control across the organisation. In FY 2025-26, we advanced our digital infrastructure, cybersecurity, enterprise systems and AI capabilities to support a more scalable, secure and data-driven Emcure.\nADVANCING OUR DIGITAL INFRASTRUCTURE\nA key priority was to ensure Emcure's core digital infrastructure is futureready. Through consolidation and optimisation, we improved the reliability and efficiency of critical systems across operations. Our shift towards a resilient multi-cloud environment reduced dependency on any single platform, while improving scalability and flexibility. Continued optimisation across enterprise systems, networks and data centre operations strengthened application performance and workflow efficiency. These interventions have built data-readiness and improved system uptime, reduced manual dependencies and strengthened the organisation's readiness to support future digital and AI-led initiatives and building datareadiness here to have a corporate memory.\nSTRENGTHENING CYBERSECURITY AND GOVERNANCE\nAs digitalisation expands across pharmaceutical operations, cybersecurity remains central to operational resilience, compliance and stakeholder trust.\nGovernance and Policy Framework:"
+      },
+      {
+        "chunk_id": "566b3244-af8f-56c3-b9ad-b5023ca93ec4",
+        "page_start": "47",
+        "page_end": "48",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.95,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "Rest of World: Non-ARV Business\nOur Rest of World Non-ARV business is evolving into a more structured RoW markets platform. The focus is on building a scalable and diversified business through stronger product registrations, established field presence and deeper partnerships.\nPRODUCT MIX\nThe current business is anchored in branded generics, supported by tender business and API exports in select markets. Going forward, the focus is on strengthening the portfolio through complex generics, biosimilars and in-licensing opportunities. These are expected to accelerate market entry and improve portfolio depth across markets.\nGEOGRAPHIC FOOTPRINT\nThe business has a presence across Latin America, Central America, Asia, MENA, Africa, ASEAN and\nKey Growth Drivers\nRegulatory Progress\nDuring FY 2025-26, the business filed 80+ dossiers across markets and aims to further file 140+ dossiers over the next two years. These filings will support new launches, widen market access and provide growth opportunity across priority markets.\nOutlook\nOur Non-ARV business is well positioned to become a stronger growth engine within Rest of World Markets business. With wider geographic reach, a more controlled operating model and an expanding product pipeline, the business is expected to support sustainable growth across markets.\nCIS, covering 70+ countries. We are transitioning from a largely distributor-led model to a more controlled subsidiary-led model in select markets. This model is already present in key markets in ASEAN, Africa and LATAM with increased penetration planned in these regions.\nPERFORMANCE\nThe business saw strong traction in markets such as the ASEAN, MENA and LATAM. Growth was supported by HCP relationships, brand-building initiatives and continued focus on key therapies such as Gynaecology and Cardiology.\nNew registrations have started contributing to growth across markets. These include Ferric Carboxymaltose, Vildagliptin, Dapagliflozin and Liposomal Amphotericin B.\nEmcure"
+      }
+    ]
+  },
+  {
+    "question_set_id": "sample1_test",
+    "company_id": "5f43cd2a-4cdd-4f54-ad8f-b529d2f18178",
+    "company_name": "Emcure Pharmaceuticals Limited",
+    "question_id": "q08",
+    "question_hash": "ee7bbc566eeccce3ac927d67815fa469e59aac1dee720ddd1e933dc9004947d7",
+    "question": "Does the report disclose adopting advanced cloud AI services, APIs, generative AI, computer vision, or NLP platforms for clinical or administrative workflows (e.g., radiology triage, clinical notes, chatbots)?",
+    "model": "gpt-oss:20b",
+    "candidates": [
+      {
+        "chunk_id": "df238352-fef4-5eeb-b488-d2631576510b",
+        "page_start": "51",
+        "page_end": "51",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.95,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "Complex Injectables\nOur complex injectables portfolio focusses on highentry-barrier technologies such as liposomal, emulsion and protein-bound particle systems. It includes a healthy pipeline, including doxorubicin liposome, aimed at improving controlled release, enabling targeted delivery and reducing systemic toxicity.\nNew Drug Delivery Systems (NDDS)\nNDDS are a key pillar of our innovation strategy. We repurpose existing molecules using novel delivery routes to expand therapeutic applications, improve efficacy, reduce onset time and enhance bioavailability.\nTopical and Localised Drug Delivery\nOur work in topical and localised drug delivery is focussed on dermatology, antiviral therapy and women's health, with emphasis on repurposing molecules to broaden therapeutic applications and enhance clinical effectiveness. At present, two projects under this platform are at an advanced stage of development, addressing both new and approved drugs across selected therapeutic indications, including psoriasis and viral warts.\nNasal Drug Delivery Platforms\nWe are developing intranasal formulations for rapid onset, non-invasive administration across both systemic and localised applications.\nSublingual and Immediate-Release Solid Dosage Forms\nWe are developing sublingual and immediaterelease formulations to improve absorption and bioavailability, particularly for hormone and nutraceutical combinations, supporting our women's health portfolio.\nAntibody-Drug Conjugates (ADCs)\nADCs represent a long-term strategic focus combining Emcure's scientific prowess in both chemistry and biology. Our programmes are structured across two pathways:\n01 \u0007 \u0007A biosimilar ADC with a shorter development and approval cycle.\n02\u0007 \u0007A novel ADC with a proprietary linker and payload."
+      },
+      {
+        "chunk_id": "c11eb738-0754-5018-97e7-fceb7630ec1a",
+        "page_start": "60",
+        "page_end": "61",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.95,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "As digitalisation expands across pharmaceutical operations, cybersecurity remains central to operational resilience, compliance and stakeholder trust.\nGovernance and Policy Framework:\nOur cybersecurity framework is anchored in a formally approved Cybersecurity and Information Security Policy aligned with globally recognised standards, including the NIST Cybersecurity Framework and ISO/IEC 27001 principles. Governance oversight, enterprise-wide accountability and risk management mechanisms were strengthened across digital systems and infrastructure.\nThreat Monitoring and Security Controls:\nDuring the year, identity and access management controls, endpoint protection systems and network segmentation initiatives were expanded across the organisation. These measures strengthened the security architecture and reduced cyber risk exposure across IT and Operational Technology (OT) environments. Cybersecurity preparedness was supported by continuous monitoring, managed security services and incident response capabilities across global infrastructure.\nCloud, Data and Resilience:\nWe strengthened cloud security and data governance through Cloud Security Posture Management and Data Security Posture Management tools. These platforms improved visibility across cloud environments, digital assets and enterprise data flows. Attack surface management, deep and dark web monitoring and brand monitoring were also implemented. Business continuity and disaster recovery frameworks for critical enterprise systems, like SAP ERP, are in place and continue to be tested periodically in line with defined protocols.\nCybersecurity Governance Framework\nBoard / Risk Management Committee\nReview of cybersecurity risks, remediation progress and control environment\nInformation Security Leadership\nEnterprise-wide cybersecurity strategy, governance and risk management\nPolicy & Standards Framework\nCybersecurity and Information Security Policy aligned with global standards\nSecurity Operations & Monitoring"
+      },
+      {
+        "chunk_id": "12cac9e2-12f7-5e51-a1ad-98a8f1ec2f4a",
+        "page_start": "14",
+        "page_end": "14",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.9,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "Quality remains non-negotiable. As we enter more complex therapies and regulated markets, our ability to maintain consistent standards across sites and products becomes even more important. During the year, we continued to strengthen our quality systems through greater digitisation, stronger documentation controls and platforms such as LIMS, DMS and TrackWise. These interventions are improving Our digital transformation roadmap is helping us improve productivity, strengthen reliability and build a more responsive organisation.\nQuality remains non-negotiable. As we enter more complex therapies and regulated markets, our ability to maintain consistent standards across sites and products becomes even more important. During the year, we continued to strengthen our quality systems through greater digitisation, stronger documentation controls and platforms such as LIMS, DMS and TrackWise. These interventions are improving Our digital transformation roadmap is helping us improve productivity, strengthen reliability and build a more responsive organisation.\ntraceability, compliance discipline and visibility across critical quality workflows, while reinforcing a quality-first culture across our sites.\nOur people strategy is closely linked to the scale and complexity of the organisation we are building. During the year, we strengthened leadership across key businesses, continued capability-building programmes and advanced organisation-wide initiatives to improve role clarity, accountability and execution. Programmes such as SAKSHAM, EmpoweredmE and EmCoach continued to support technical capability, leadership development and field-force coaching. Project Disha also helped align structure, talent and responsibilities with our long-term strategic priorities. These efforts are important as we build a more agile, capable and future-ready Emcure."
+      }
+    ]
+  },
+  {
+    "question_set_id": "sample1_test",
+    "company_id": "5f43cd2a-4cdd-4f54-ad8f-b529d2f18178",
+    "company_name": "Emcure Pharmaceuticals Limited",
+    "question_id": "q09",
+    "question_hash": "c291125252d6c6dbc45c150b509a81fd9d7b60cde0b7611190c7e44cfe79782b",
+    "question": "Does the organization disclose state-of-the-art cybersecurity infrastructure (e.g., encryption, zero-trust, ISO 27001, SOC) ensuring end-to-end protection of patient and AI data?",
+    "model": "gpt-oss:20b",
+    "candidates": [
+      {
+        "chunk_id": "c11eb738-0754-5018-97e7-fceb7630ec1a",
+        "page_start": "60",
+        "page_end": "61",
+        "raw_score": 4,
+        "score_100": 80,
+        "confidence": 0.9,
+        "rationale": "The passage details a comprehensive cybersecurity framework aligned with ISO/IEC 27001 and NIST, including identity and access management, endpoint protection, network segmentation, continuous monitoring, managed security services, incident response, and cloud/data posture management—indicating a strong, scaled state‑of‑the‑art infrastructure.",
+        "evidence_quote": "Our cybersecurity framework is anchored in a formally approved Cybersecurity and Information Security Policy aligned with globally recognised standards, including the NIST Cybersecurity Framework and ISO/IEC 27001 principles.",
+        "chunk_text": "As digitalisation expands across pharmaceutical operations, cybersecurity remains central to operational resilience, compliance and stakeholder trust.\nGovernance and Policy Framework:\nOur cybersecurity framework is anchored in a formally approved Cybersecurity and Information Security Policy aligned with globally recognised standards, including the NIST Cybersecurity Framework and ISO/IEC 27001 principles. Governance oversight, enterprise-wide accountability and risk management mechanisms were strengthened across digital systems and infrastructure.\nThreat Monitoring and Security Controls:\nDuring the year, identity and access management controls, endpoint protection systems and network segmentation initiatives were expanded across the organisation. These measures strengthened the security architecture and reduced cyber risk exposure across IT and Operational Technology (OT) environments. Cybersecurity preparedness was supported by continuous monitoring, managed security services and incident response capabilities across global infrastructure.\nCloud, Data and Resilience:\nWe strengthened cloud security and data governance through Cloud Security Posture Management and Data Security Posture Management tools. These platforms improved visibility across cloud environments, digital assets and enterprise data flows. Attack surface management, deep and dark web monitoring and brand monitoring were also implemented. Business continuity and disaster recovery frameworks for critical enterprise systems, like SAP ERP, are in place and continue to be tested periodically in line with defined protocols.\nCybersecurity Governance Framework\nBoard / Risk Management Committee\nReview of cybersecurity risks, remediation progress and control environment\nInformation Security Leadership\nEnterprise-wide cybersecurity strategy, governance and risk management\nPolicy & Standards Framework\nCybersecurity and Information Security Policy aligned with global standards\nSecurity Operations & Monitoring"
+      },
+      {
+        "chunk_id": "fbbe25ab-235f-5a4e-b64d-6b1bd35d3dca",
+        "page_start": "58",
+        "page_end": "60",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.9,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "Monitoring of Key Risk Indicators (KRIs)\nTrack risk exposure and mitigation effectiveness\nRisk Reporting and Communication\nReport key risks to management and governance forums\nEscalation Matrix\nPersistent unmitigated risks or failed mitigation efforts shall be escalated to the RMC and the Board\nRisk Governance\nReview residual risks and framework effectiveness\nContinuous KRI monitoring\nMaterial enterprise risks are monitored through defined Key Risk Indicators, ownership structures and escalation mechanisms to support timely action and disciplined execution.\nEmcure\nIT & DIGITAL TRANSFORMATION\nBuilding a Future-Ready Digital Enterprise\nTechnology is becoming fundamental to how we improve speed, visibility and control across the organisation. In FY 2025-26, we advanced our digital infrastructure, cybersecurity, enterprise systems and AI capabilities to support a more scalable, secure and data-driven Emcure.\nADVANCING OUR DIGITAL INFRASTRUCTURE\nA key priority was to ensure Emcure's core digital infrastructure is futureready. Through consolidation and optimisation, we improved the reliability and efficiency of critical systems across operations. Our shift towards a resilient multi-cloud environment reduced dependency on any single platform, while improving scalability and flexibility. Continued optimisation across enterprise systems, networks and data centre operations strengthened application performance and workflow efficiency. These interventions have built data-readiness and improved system uptime, reduced manual dependencies and strengthened the organisation's readiness to support future digital and AI-led initiatives and building datareadiness here to have a corporate memory.\nSTRENGTHENING CYBERSECURITY AND GOVERNANCE\nAs digitalisation expands across pharmaceutical operations, cybersecurity remains central to operational resilience, compliance and stakeholder trust.\nGovernance and Policy Framework:"
+      },
+      {
+        "chunk_id": "da302a30-effa-5fba-b926-94a596fc1ecc",
+        "page_start": "136",
+        "page_end": "136",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.9,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "At Emcure, our purpose is driven by the belief of making quality healthcare accessible to patients across the globe. Over the years, we have built a strong presence across diverse therapeutic segments through our focus on innovation, research excellence, operational efficiency, and patient-centric solutions. Our commitment extends beyond business performance to creating a positive impact on society and the environment.\nSustainability remains an integral part of our business strategy. We continuously strive to strengthen our environmental stewardship by improving resource efficiency, reducing emissions, optimising energy consumption, promoting responsible waste management, and enhancing water conservation practices across our operations. We remain committed to identifying and managing climate-related risks and opportunities while supporting a more sustainable future.\nOur people continue to be our greatest strength. We are focused on fostering a safe, diverse, equitable, and inclusive workplace that encourages collaboration, innovation, continuous learning, and professional growth. Through employee engagement initiatives, capability-building programs, and a strong culture of respect and integrity, we aim to create an environment where every individual can thrive and contribute meaningfully to organisational success.\nAs a responsible corporate citizen, we actively contribute towards community development through initiatives focused on healthcare access, education, environmental sustainability, skill development, and social well-being. Through our CSR programs, we seek to create a lasting positive impact and contribute to inclusive and equitable growth.\nWe continue to strengthen our governance framework through transparency, accountability, ethical conduct, and robust risk management practices. Our focus on data privacy, cybersecurity, regulatory compliance, and responsible business conduct enables us to maintain stakeholder trust and build long-term resilience."
+      }
+    ]
+  },
+  {
+    "question_set_id": "sample1_test",
+    "company_id": "5f43cd2a-4cdd-4f54-ad8f-b529d2f18178",
+    "company_name": "Emcure Pharmaceuticals Limited",
+    "question_id": "q10",
+    "question_hash": "dbae7e01e95bae7ef2ec0bc873f33382092891ea8fa6e9e021b799ba40f49515",
+    "question": "Does the annual report provide evidence of actual production-scale AI deployments (beyond pilots) with disclosed clinical, diagnostic, or operational outcomes?",
+    "model": "gpt-oss:20b",
+    "candidates": [
+      {
+        "chunk_id": "802dd207-13de-5c42-b9fa-4103d3fc62c3",
+        "page_start": "10",
+        "page_end": "10",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.9,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "The world around us remains complex. Healthcare systems are under pressure to improve access, affordability and quality, while scientific innovation is moving rapidly. At the same time, companies The past year marked an inflection point in the Company's growth journey, with revenues surpassing the USD 1 billion milestone. Beyond scale, this milestone reflects the strength of a diversified business model, the depth of the Company's India franchise, the growing momentum in international markets and the continued focus on operational execution. Equally important, the Company strengthened its profitability profile while continuing to invest in people, science, technology and partnerships. This balance between growth and discipline is essential to long-term value creation.\nThe world around us remains complex. Healthcare systems are under pressure to improve access, affordability and quality, while scientific innovation is moving rapidly. At the same time, companies The past year marked an inflection point in the Company's growth journey, with revenues surpassing the USD 1 billion milestone. Beyond scale, this milestone reflects the strength of a diversified business model, the depth of the Company's India franchise, the growing momentum in international markets and the continued focus on operational execution. Equally important, the Company strengthened its profitability profile while continuing to invest in people, science, technology and partnerships. This balance between growth and discipline is essential to long-term value creation.\nThe year also saw meaningful progress in strengthening the Company's portfolio and market presence. Partnerships with leading global pharmaceutical companies reflect the trust Emcure has earned as a capable commercial partner in India. Portfolio consolidation and targeted acquisitions further strengthened the Company's ability to serve patients across priority markets and therapeutic areas."
+      },
+      {
+        "chunk_id": "fc33ed6d-23ad-5801-8af5-5531eee75fdf",
+        "page_start": "46",
+        "page_end": "47",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.95,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "Key Growth Drivers\nTHERAPY LEADERSHIP\nContinued strength in dolutegravir-based regimens and combinations\nAlignment with evolving global ARV treatment protocols\nStrategic Priorities\nthrough global funding agencies such as PEPFAR and the Global Fund. The market is characterised by high-volume, tender-based procurement systems, increasing adoption of dolutegravir-based regimens as the standard of care, and competitive pricing dynamics, where scale, reliability and compliance are key differentiators.\nOTHER MARKETS\nMarkets across Asia, Latin America and other emerging regions provide incremental growth opportunities, supported by a balanced mix of institutional and branded generics channels, relatively greater pricing flexibility, and rising demand for patient-centric formulations.\nPERFORMANCE\nPerformance during the year was supported by strong execution in key institutional tenders and sustained volume growth in core markets. The business maintained operational stability and growth momentum despite pricing pressures.\nVOLUME AND MARKET EXPANSION\nStrong participation in institutional tenders\nDeeper penetration across existing geographies\nNEW PRODUCT INTRODUCTIONS\nLaunch of next-generation and differentiated formulations\nPipeline aligned with future treatment standards\nOutlook\nOur RoW Markets ARV business is wellpositioned to deliver disciplined growth, supported by a healthy orderbook, strong execution, regulatory credibility and deep institutional partnerships. As the global HIV treatment landscape evolves, we remain focussed on strengthening access, advancing development and commercialisation of next-generation therapies and creating long-term value through scale, innovation and execution excellence.\nRest of World: Non-ARV Business"
+      },
+      {
+        "chunk_id": "97362f7b-0bc4-5076-8718-daaef3baec95",
+        "page_start": "52",
+        "page_end": "54",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.9,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "Tablets, capsules and liquids Our manufacturing network forms the backbone of our ability to deliver highquality, affordable pharmaceutical products at scale. With 13 state-of-the-art facilities across India, we support both domestic and international markets.\nOur origins as a contract development and manufacturing organisation have built a strong foundation in managing complex processes with scale, cost efficiency and consistency, supported by quality and compliance aligned to global standards. Today, this is complemented by an integrated supply chain that enables tighter cost control, operational flexibility and reliable product delivery across geographies.\nINJECTABLES\nEmulsion injectables, lyophilised products, liposomal injectables, powder filling, and high-potency sterile formats in vials, prefilled syringes and drug device combination presentations\nAPI\nHigh-potency APIs, hormones, hematinics, immunosuppressants, ARVs and peptides\nBIOLOGICS\nRecombinant products across bacterial, mammalian based platforms\nDuring the year, the focus remained on scaling high-value products, particularly in injectables and oncology, improving operational throughput and accelerating time-to-market, while strengthening structural cost competitiveness.\nCapital allocation remained disciplined and ROI-driven, aligned with medium-term demand visibility. Our vertically integrated model continues to provide flexibility, cost control and consistent quality oversight, while the selective use of CMOs strengthens resilience, adds capacity flexibility and diversifies supply risk without compromising capital efficiency.\nEmcure\nSOLID ORAL DOSAGE FORMS\nThe OSD network balances volume scale with regulatory complexity.\nLIQUID ORALS AND DRY SYRUPS"
+      }
+    ]
+  },
+  {
+    "question_set_id": "sample1_test",
+    "company_id": "5f43cd2a-4cdd-4f54-ad8f-b529d2f18178",
+    "company_name": "Emcure Pharmaceuticals Limited",
+    "question_id": "q11",
+    "question_hash": "186a170d13e966d81eb0bd39569f122cc07e17df35650bde120de12c5959d3a3",
+    "question": "Does the annual report disclose dedicated CapEx, OpEx, or R&D budgets explicitly allocated to digital transformation, IT modernization, or AI initiatives?",
+    "model": "gpt-oss:20b",
+    "candidates": [
+      {
+        "chunk_id": "12cac9e2-12f7-5e51-a1ad-98a8f1ec2f4a",
+        "page_start": "14",
+        "page_end": "14",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.95,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "Quality remains non-negotiable. As we enter more complex therapies and regulated markets, our ability to maintain consistent standards across sites and products becomes even more important. During the year, we continued to strengthen our quality systems through greater digitisation, stronger documentation controls and platforms such as LIMS, DMS and TrackWise. These interventions are improving Our digital transformation roadmap is helping us improve productivity, strengthen reliability and build a more responsive organisation.\nQuality remains non-negotiable. As we enter more complex therapies and regulated markets, our ability to maintain consistent standards across sites and products becomes even more important. During the year, we continued to strengthen our quality systems through greater digitisation, stronger documentation controls and platforms such as LIMS, DMS and TrackWise. These interventions are improving Our digital transformation roadmap is helping us improve productivity, strengthen reliability and build a more responsive organisation.\ntraceability, compliance discipline and visibility across critical quality workflows, while reinforcing a quality-first culture across our sites.\nOur people strategy is closely linked to the scale and complexity of the organisation we are building. During the year, we strengthened leadership across key businesses, continued capability-building programmes and advanced organisation-wide initiatives to improve role clarity, accountability and execution. Programmes such as SAKSHAM, EmpoweredmE and EmCoach continued to support technical capability, leadership development and field-force coaching. Project Disha also helped align structure, talent and responsibilities with our long-term strategic priorities. These efforts are important as we build a more agile, capable and future-ready Emcure."
+      },
+      {
+        "chunk_id": "fbbe25ab-235f-5a4e-b64d-6b1bd35d3dca",
+        "page_start": "58",
+        "page_end": "60",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.9,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "Monitoring of Key Risk Indicators (KRIs)\nTrack risk exposure and mitigation effectiveness\nRisk Reporting and Communication\nReport key risks to management and governance forums\nEscalation Matrix\nPersistent unmitigated risks or failed mitigation efforts shall be escalated to the RMC and the Board\nRisk Governance\nReview residual risks and framework effectiveness\nContinuous KRI monitoring\nMaterial enterprise risks are monitored through defined Key Risk Indicators, ownership structures and escalation mechanisms to support timely action and disciplined execution.\nEmcure\nIT & DIGITAL TRANSFORMATION\nBuilding a Future-Ready Digital Enterprise\nTechnology is becoming fundamental to how we improve speed, visibility and control across the organisation. In FY 2025-26, we advanced our digital infrastructure, cybersecurity, enterprise systems and AI capabilities to support a more scalable, secure and data-driven Emcure.\nADVANCING OUR DIGITAL INFRASTRUCTURE\nA key priority was to ensure Emcure's core digital infrastructure is futureready. Through consolidation and optimisation, we improved the reliability and efficiency of critical systems across operations. Our shift towards a resilient multi-cloud environment reduced dependency on any single platform, while improving scalability and flexibility. Continued optimisation across enterprise systems, networks and data centre operations strengthened application performance and workflow efficiency. These interventions have built data-readiness and improved system uptime, reduced manual dependencies and strengthened the organisation's readiness to support future digital and AI-led initiatives and building datareadiness here to have a corporate memory.\nSTRENGTHENING CYBERSECURITY AND GOVERNANCE\nAs digitalisation expands across pharmaceutical operations, cybersecurity remains central to operational resilience, compliance and stakeholder trust.\nGovernance and Policy Framework:"
+      },
+      {
+        "chunk_id": "a8030b54-d1b6-50d3-ac0f-70ebced379a2",
+        "page_start": "65",
+        "page_end": "66",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.9,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "TALENT DEVELOPMENT AND WORKFORCE STRENGTHENING\nTalent strategy during the year was consciously designed to reduce dependency on external hiring and build a sustainable internal talent pipeline. We have built a dedicated function-wise programme to build a strong bench strength and the second level of leadership. This includes initiatives such as the Prarambh \"Earn & Learn\" programme, conducted in partnership with academic institutions, which provides a talent-building platform for manufacturing operations by combining classroom learning with practical operational exposure.\nWe also established the Development Centre (DC) for India business to strengthen internal capability identification and succession-readiness. Structured identification of ACE (ready), TALENT (near-ready), and GROWTH talent pools, enabled a more proactive and planned approach towards career progression and leadership development.\nTalent Development Highlights\n300+\nemployees covered under Development Centre assessments across India Business over the last two years\n40%\nof identified talent requirements addressed through internal talent development initiatives\n26\nwomen leaders nominated for the Jombay Women Leadership Initiative, strengthening the future women leadership pipeline\n6%\nincrease in female hiring during FY 2025-26\nContinued participation in\nPilot 3\nof the Government of India's Pradhan Mantri Internship Scheme (PMIS)\nEmcure\nCAPABILITY BUILDING AND LEARNING\nThe year marked a shift towards a structured, capability-led Learning & Organisational Development (L&OD) ecosystem, aligned with our focus on building a high-performance workforce. The framework was built across five integrated pillars: Technical Excellence, Behavioural Capability, Leadership Development, Operational Excellence, and Future Skills & Digital-Readiness, ensuring that learning interventions remained closely aligned to role requirements and business outcomes.\nProject DISHA"
+      }
+    ]
+  },
+  {
+    "question_set_id": "sample1_test",
+    "company_id": "5f43cd2a-4cdd-4f54-ad8f-b529d2f18178",
+    "company_name": "Emcure Pharmaceuticals Limited",
+    "question_id": "q12",
+    "question_hash": "06056d18b9fd616e5f8825ba0a87ad93b5dce3a6ec07d86a3bde1d9962d59ad1",
+    "question": "Is there evidence of dedicated AI/digital teams (e.g., Digital CoE, Health Informatics unit) and a structured, multi-year execution timeline for AI initiatives?",
+    "model": "gpt-oss:20b",
+    "candidates": [
+      {
+        "chunk_id": "eb1ef4c7-b1b1-5188-8524-ea23af412071",
+        "page_start": "34",
+        "page_end": "35",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.9,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "During the year, Tenectase achieved ~50% market share in the thrombolysis market segment and recorded a monthly lysis peak of 2,000+ lysis procedures, with a sustained average of\nStrategic Priorities\n~1,900. Adoption expanded across neurologists, consulting physicians and emergency physicians with increasing penetration in both metro and nonmetro markets.\nThe next phase of growth is focussed on expanding the treatable patient pool through a more integrated approach to awareness, access and capability building. Key priorities include strengthening stroke awareness, enhancing regional language patient outreach, advancing digital tools such as a pincode-based stroke locator app, deepening scientific engagement, supporting hospital protocol implementation and training paramedical teams. Additional focus areas include real-world evidence generation, integration with government programmes, institutional formulary inclusion and development of stronger referral pathways.\nOutlook\nOur domestic priorities remain anchored in disciplined execution, sharper therapy focus and stronger prescription depth.\nSCALING DIFFERENTIATED GROWTH PLATFORMS\nWe will continue to scale priority portfolios where we have strong scientific relevance, differentiated products and the ability to build sustainable therapy leadership. Focus areas include biologics, the Super Specialty Division, CNS, women's health and the chiral portfolio. In women's health, we will further strengthen the anaemia franchise by expanding our gynaecology presence, including the creation of an additional dedicated division, while selectively increasing commercial focus on key chronic brands.\nSTRENGTHENING TEAMS AND BUSINESS UNIT ACCOUNTABILITY\nEach business unit will be supported by stronger leadership, clearer accountability and enhanced execution capabilities. This will help improve commercial productivity, sharpen therapy-level ownership and support higherquality prescription growth across priority segments."
+      },
+      {
+        "chunk_id": "e04d841b-2ae9-5e54-bb59-1ab2988900a3",
+        "page_start": "33",
+        "page_end": "33",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.9,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "In stroke care, our approach extends beyond product promotion to a broader focus on awareness, capability building and access enablement. Initiatives include public awareness outreach, clinician and hospital capability programmes, stroke-readiness support and strategic partnerships aimed at improving timely treatment. Further details are outlined in the Tenectase case study.\nEMERGING GROWTH VERTICALS\nDermatology has emerged as a focussed growth vertical establishing our presence across prescription dermatology and cosmo-derma. Consumer health is also gaining traction through platforms such as Arth and Galact, extending our presence into wellness, post pregnancy support and adjacent lifestyle categories.\nStrengthening the Execution Engine\nDuring FY 2025-26, we strengthened the domestic operating structure through targeted new leadership additions, sharper business unit alignment and a more focussed, therapy-led model. The objective has been to improve execution depth across priority segments, expand doctor coverage and strengthen accountability at the business unit level.\nThe reorganised structure is enabling more disciplined execution through sharper doctor engagement, improved healthcare professional segmentation and stronger therapy-level focus. It is also aligning field teams more closely with priority brands, enhancing commercial productivity and deepening prescription relevance across core and emerging therapies.\nAlongside this, we are strengthening patient engagement across chronic and specialty portfolios through structured support initiatives. This is helping us move beyond product-led promotion towards a more integrated model of science, service and patient care.\nIn-licensing as a Strategic Growth Lever"
+      },
+      {
+        "chunk_id": "a8030b54-d1b6-50d3-ac0f-70ebced379a2",
+        "page_start": "65",
+        "page_end": "66",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.9,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "TALENT DEVELOPMENT AND WORKFORCE STRENGTHENING\nTalent strategy during the year was consciously designed to reduce dependency on external hiring and build a sustainable internal talent pipeline. We have built a dedicated function-wise programme to build a strong bench strength and the second level of leadership. This includes initiatives such as the Prarambh \"Earn & Learn\" programme, conducted in partnership with academic institutions, which provides a talent-building platform for manufacturing operations by combining classroom learning with practical operational exposure.\nWe also established the Development Centre (DC) for India business to strengthen internal capability identification and succession-readiness. Structured identification of ACE (ready), TALENT (near-ready), and GROWTH talent pools, enabled a more proactive and planned approach towards career progression and leadership development.\nTalent Development Highlights\n300+\nemployees covered under Development Centre assessments across India Business over the last two years\n40%\nof identified talent requirements addressed through internal talent development initiatives\n26\nwomen leaders nominated for the Jombay Women Leadership Initiative, strengthening the future women leadership pipeline\n6%\nincrease in female hiring during FY 2025-26\nContinued participation in\nPilot 3\nof the Government of India's Pradhan Mantri Internship Scheme (PMIS)\nEmcure\nCAPABILITY BUILDING AND LEARNING\nThe year marked a shift towards a structured, capability-led Learning & Organisational Development (L&OD) ecosystem, aligned with our focus on building a high-performance workforce. The framework was built across five integrated pillars: Technical Excellence, Behavioural Capability, Leadership Development, Operational Excellence, and Future Skills & Digital-Readiness, ensuring that learning interventions remained closely aligned to role requirements and business outcomes.\nProject DISHA"
+      }
+    ]
+  },
+  {
+    "question_set_id": "sample1_test",
+    "company_id": "5f43cd2a-4cdd-4f54-ad8f-b529d2f18178",
+    "company_name": "Emcure Pharmaceuticals Limited",
+    "question_id": "q13",
+    "question_hash": "7dc10e0954f15c9b469209a5696c2d7cfb24c67d686e51d0b0bd27367a0f99ae",
+    "question": "Does the report disclose in-house data scientists, ML engineers, or clinical informatics specialists capable of building, deploying, and securing AI/ML/NLP models?",
+    "model": "gpt-oss:20b",
+    "candidates": [
+      {
+        "chunk_id": "9cfc7535-1ea0-53f8-89f3-3b7dcff42cce",
+        "page_start": "11",
+        "page_end": "11",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.95,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "The year also saw meaningful progress in strengthening the Company's portfolio and market presence. Partnerships with leading global pharmaceutical companies reflect the trust Emcure has earned as a capable commercial partner in India. Portfolio consolidation and targeted acquisitions further strengthened the Company's ability to serve patients across priority markets and therapeutic areas.\nWhat continues to stand out for me is Emcure's scientific orientation. The Company has continued to strengthen its investments in research and development, with a focus on building differentiated capabilities and supporting an innovation portfolio aligned with evolving patient and market needs. As the global pharmaceutical industry moves towards more complex and specialised therapies, these capabilities across chemistry, biologics and advanced delivery systems provide a strong foundation for the future.\nThe Board continues to maintain a strong focus on disciplined capital allocation, ensuring that investments in growth are balanced with profitability, cash flow generation and long-term shareholder value creation. This approach is central to how opportunities are assessed, resources are allocated and the business is strengthened for the long term. Robust corporate governance is anchored in longterm accountability, with continued emphasis on compliance, risk management and the quality of execution. A value-led culture based on Entrepreneurship, Quality, Innovation, Teamwork and Integrity permeates the organisation and continues to guide decision-making."
+      },
+      {
+        "chunk_id": "bd40d305-6cd0-52d0-a825-2e8899d04812",
+        "page_start": "13",
+        "page_end": "14",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.95,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "During the year, we took important steps to expand our domestic opportunity. Our partnership with Novo Nordisk for Poviztra ® , their rDNA biologic semaglutide for obesity and related comorbidities, is a significant development.\nDuring FY 2025-26, Emcure crossed the USD 1 billion revenue milestone, with revenue from operations growing 16.6% to INR 92,035 million.\nEmcure\nboth ARV and non-ARV segments contributed to growth. The non-ARV business is especially important for long-term diversification and is being supported by filings, registrations and the scale-up of our in-house developed portfolio across Asia, Africa and LATAM.\nADVANCING A DIFFERENTIATED INNOVATION PORTFOLIO\nOur R&D pipeline remains one of the most important drivers of our future growth. Amphotericin B is a key nearterm opportunity. Bevacizumab, our ophthalmic biosimilar for wet age-related macular degeneration, has received endorsement from CDSCO's Subject Expert Committee, and we are preparing for launch in FY 2026-27, subject to approval. In HIV, where Emcure has a strong global position, we are one of the six global voluntary licensees for Gilead's Lenacapavir. We have filed the DMF and expect to seek product registration in FY 2026-27.\nOur Scientific Advisory Committee continues to guide our long-term pipeline across complex injectables, biosimilars, new delivery routes for existing medicines and antibody drug conjugates. These are areas where the industry is moving and where Emcure has the opportunity to combine chemistry, biologics, formulation science and commercial reach. The innovative portfolio we are building is intended to strengthen differentiation, expand patient access and support a more sustainable growth profile over the coming years.\nEXECUTION AS A COMPETITIVE ADVANTAGE"
+      },
+      {
+        "chunk_id": "12cac9e2-12f7-5e51-a1ad-98a8f1ec2f4a",
+        "page_start": "14",
+        "page_end": "14",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.9,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "Quality remains non-negotiable. As we enter more complex therapies and regulated markets, our ability to maintain consistent standards across sites and products becomes even more important. During the year, we continued to strengthen our quality systems through greater digitisation, stronger documentation controls and platforms such as LIMS, DMS and TrackWise. These interventions are improving Our digital transformation roadmap is helping us improve productivity, strengthen reliability and build a more responsive organisation.\nQuality remains non-negotiable. As we enter more complex therapies and regulated markets, our ability to maintain consistent standards across sites and products becomes even more important. During the year, we continued to strengthen our quality systems through greater digitisation, stronger documentation controls and platforms such as LIMS, DMS and TrackWise. These interventions are improving Our digital transformation roadmap is helping us improve productivity, strengthen reliability and build a more responsive organisation.\ntraceability, compliance discipline and visibility across critical quality workflows, while reinforcing a quality-first culture across our sites.\nOur people strategy is closely linked to the scale and complexity of the organisation we are building. During the year, we strengthened leadership across key businesses, continued capability-building programmes and advanced organisation-wide initiatives to improve role clarity, accountability and execution. Programmes such as SAKSHAM, EmpoweredmE and EmCoach continued to support technical capability, leadership development and field-force coaching. Project Disha also helped align structure, talent and responsibilities with our long-term strategic priorities. These efforts are important as we build a more agile, capable and future-ready Emcure."
+      }
+    ]
+  },
+  {
+    "question_set_id": "sample1_test",
+    "company_id": "5f43cd2a-4cdd-4f54-ad8f-b529d2f18178",
+    "company_name": "Emcure Pharmaceuticals Limited",
+    "question_id": "q14",
+    "question_hash": "467421e8fd4424a458134f7a2f920fe47865509d1799bc451c19e9f5d27d02f6",
+    "question": "Does the organization disclose active recruitment strategies for experienced AI/data science talent or specialized digital health professionals?",
+    "model": "gpt-oss:20b",
+    "candidates": [
+      {
+        "chunk_id": "4dba87d8-0d4e-5734-819a-67fde62cc7f1",
+        "page_start": "21",
+        "page_end": "24",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.9,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "ENTREPRENEURIAL MINDSET\nWe think with ownership, act with urgency and remain open to new opportunities that can strengthen the business\nINNOVATION\nWe invest in new ideas, cutting-edge science and better ways of solving patient and market needs.\nINTEGRITY\nWe act with honesty, fairness and responsibility, knowing that trust is built over time and protected every day.\nTEAMWORK\nWe work across functions and businesses with a shared commitment to outcomes, accountability and progress.\nKEY REVENUE GENERATING GEOGRAPHIES\nMap not to scale. For illustrative purposes only.\nEmcure\nOUR JOURNEY\nMilestones that Shaped Us\nPOST IPO SCORECARD\nFASTER GROWTH THAN INDUSTRY ACROSS MARKETS 01\nSTRATEGIC INLICENSING AND M&A 04\nMARGIN EXPANSION 02\nDOMESTIC FRANCHISE STRENGTHENING 05\nROBUST R&D PIPELINE 03\nINTERNATIONAL\nSCALING\nEmcure\nOUR BUSINESS MODEL\nValue Creation in Action\nINPUTS\nFunding and reinvestment base\nEquity: INR 49,767 Mn\nNet debt: INR 10,538 Mn\nGross block: INR 51,791 Mn\nR&D investment: INR 3,835 Mn\nCapex deployed: INR 4,342 Mn (Excluding Manx Acquisition)\nScience and knowledge base\n5 R&D facilities\nPlatforms across biologics, NDDS, injectables, peptides, complex generics, ADCs and LAIs\nR&D investment at 4.2% of revenue\n548 scientists, including 48 PhDs\n220 patents\nManufacturing and quality backbone\n13 manufacturing facilities across India\nCapabilities across oral, injectable, APIs, peptides and biotherapeutics\nGlobal regulatory approvals\nRobust quality and compliance systems\nPeople and leadership strength\n11,686 employees\nLeadership depth across functions and geographies\nScientific, commercial, digital and operating talent\nLearning and development platforms\nMarket relationships and partnership network\nPresence across 80+ countries\nBranded India and international commercial platforms\nRelationships with prescribers, patients, partners and regulators\nStrategic in-licensing and selective M&A capabilities\nResource stewardship*\nEnergy consumed: 738,955 GJ\nWater consumed: 549,172 KL"
+      },
+      {
+        "chunk_id": "15ff3d5b-f5eb-5447-888c-bfb2d732e50e",
+        "page_start": "24",
+        "page_end": "25",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.95,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "Relationships with prescribers, patients, partners and regulators\nStrategic in-licensing and selective M&A capabilities\nResource stewardship*\nEnergy consumed: 738,955 GJ\nWater consumed: 549,172 KL\nEnvironmental, health and safety systems across operations\nFIVE-YEAR STRATEGIC ROADMAP\nDeepen the domestic franchise\nScale differentiated international portfolios\nConvert R&D platforms into launches\nImprove productivity, margins and capital efficiency\nOUR APPROACH\nBusiness Activities\nIdentify high-need therapies and highvalue market opportunities\nBuild the portfolio through in-house R&D, strategic in-licensing and selective acquisitions\nDevelop, register and manufacture differentiated products\nCommercialise through domestic and international market engines\nReinvest in pipeline, capacity, quality, digital systems and talent\nUnderpinned By\nEnterprise risk management and strong internal controls\nDigitisation and data-led execution\nA resilient and de-risked supply chain focussed on quality and continuity\nStrategic Pillars\nDomestic franchise deepening\nScaling of International portfolios\nStrengthening in-house innovation and strategic in-licensing\nOur business model is designed to create sustained value by translating scientific capability into disciplined execution across the value chain. It integrates investments, capabilities and operations to deliver consistent financial performance and long-term growth.\nOUTPUTS\nOUTCOMES\nRevenue from operations: INR 92,035 Mn\nEBITDA: INR 17,886 Mn\nPAT: INR 9,413 Mn\nROCE: 23.7%\n25+ domestic launches\n35+ international launches\nNo regulatory adverse actions received during the year\n300+ employees certified under SAKSHAM Technical Academy\n40% of talent gaps filled through internal development programmes\n300+ employees assessed through Development Centres across India (over 2 years)\n6% increase in female hiring\n26 women leaders nominated to Jombay Women Leadership Initiative\n900+ products launched globally (cumulatively)"
+      },
+      {
+        "chunk_id": "3f0d69e7-841f-50a7-8b3b-73bdd49f14ba",
+        "page_start": "67",
+        "page_end": "67",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.95,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "Enterprise-wide engagement platforms including leadership town halls, skip-level interactions, women connect forums, annual celebrations and team engagement activities helped foster a more connected workplace culture across locations and functions.\nAnnual Day celebrations across locations, along with One Emcure Day in Pune, served as important platforms for celebrating achievements, reinforcing organisational values, and strengthening employee engagement across the organisation.\nGennova retained its Great Place to Work certification during the year, reflecting continued focus on building a positive, inclusive, and purpose-driven workplace culture.\nEmployee Engagement Snapshot\n70-80%\nparticipation across major employee engagement initiatives at key sites\nAnnual Sports Day\nand cross-functional engagement initiatives\nDIGITAL ENABLEMENT OF TALENT AND LEARNING\nThe implementation and expansion of human resource information system enabled greater process standardisation, improved employee access to services and enhanced workforce visibility. The upgraded learning management system, Enthral, further strengthened learning accessibility and tracking across employee groups. Complementing this, EmByte-enabled mobile-first learning through WhatsApp-based modules, bite-sized content, quizzes, reminders and completion certificates. We also introduced AI-enabled recruitment tools to improve role matching, hiring efficiencies and candidate experience.\nRECOGNITION AND PERFORMANCE CULTURE\nRecognition remained a key lever for reinforcing both performance and organisational culture. The One Emcure EQITI Awards celebrated employees and teams who demonstrated strong alignment with business priorities, operational excellence, and the Company's core values, generating broad participation while fostering organisational pride."
+      }
+    ]
+  },
+  {
+    "question_set_id": "sample1_test",
+    "company_id": "5f43cd2a-4cdd-4f54-ad8f-b529d2f18178",
+    "company_name": "Emcure Pharmaceuticals Limited",
+    "question_id": "q15",
+    "question_hash": "93fb2c522dd11b12f9cbd443fc4ff44fc24e1363320fb7c9afb2183e87883502",
+    "question": "Does the annual report disclose structured training, reskilling, or upskilling programs to equip technical staff, clinicians, and nurses to use AI and digital tools?",
+    "model": "gpt-oss:20b",
+    "candidates": [
+      {
+        "chunk_id": "ca6fe094-d637-58b9-bba0-25a5f4b3ef5d",
+        "page_start": "61",
+        "page_end": "63",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.9,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "61%\nDigital maturity achieved across several operational areas Emcure\nDigital maturity achieved across several operational areas Emcure\nSCALING AI AND AUTOMATION\nHarnessing AI capabilities and incorporating AI across functions to improve productivity and enhance execution is a key focus area for the organisation. AI and automation initiatives are now moving from pilot stages to targeted deployment across a growing set of use cases, with practical enterprise applications being developed across functions. AI-enabled tools are supporting documentation workflows, scientific and safety reviews, talent decisions, knowledge access, commercial analytics and operational reporting - improving speed, accuracy and decision-making. Rapid-development platforms and automation initiatives are also helping reduce bottlenecks, improve turnaround time and strengthen workflow efficiency.\nFunction-wise Highlights of AI Deployment\nWAY FORWARD - FY 2026-27 AND BEYOND\nBuilding on a strong digital foundation, enhanced cybersecurity and expanding AI capabilities, Emcure is well positioned to move towards a more intelligent, agile and insight-driven operating model.\nIn FY 2026-27 and beyond, the focus will be on scaling digital capabilities in a structured, outcome-led manner, with emphasis on the following priorities:\nScaling AI Adoption\nAccelerate AI deployment across functions to drive productivity, improve execution speed and enhance decision-making\nExpand from targeted use cases to broader integration across workflows, analytics and knowledge systems\nBuilding AI platform in R&D for API root synthesis and new product launch identification\nStrengthen governance to ensure responsible, secure and compliant use of AI\nAdvancing Digitisation\nExpand digital workflows across functions to improve efficiency, transparency and process discipline\nReduce manual dependencies through automation and system-led processes"
+      },
+      {
+        "chunk_id": "fe455abe-7848-59de-a709-c79ba8ca1c7a",
+        "page_start": "14",
+        "page_end": "14",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.9,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "EXECUTION AS A COMPETITIVE ADVANTAGE\nExecution will remain the defining priority. Over the past two years, field productivity in India improved from INR 0.54 million to INR 0.70 million per medical representative per month. This improvement reflects better deployment, sharper portfolio focus and stronger management of the front end. Across manufacturing, supply chain, quality and support functions, we are continuing to improve productivity, reduce inefficiencies and strengthen operating discipline.\nExecution will remain the defining priority. Over the past two years, field productivity in India improved from INR 0.54 million to INR 0.70 million per medical representative per month. This improvement reflects better deployment, sharper portfolio focus and stronger management of the front end. Across manufacturing, supply chain, quality and support functions, we are continuing to improve productivity, reduce inefficiencies and strengthen operating discipline.\nTECHNOLOGY, QUALITY AND PEOPLE\nTechnology is becoming an increasingly important enabler of this execution agenda. We are using digital tools and AI across areas where they can create practical business impact, from regulatory documentation and quality investigations to sales intelligence and demand planning. AI-assisted dossier creation is helping improve the speed and consistency of submissions, while AI-led root cause analysis is supporting more structured quality investigations. In the commercial business, dataled insights are enabling sharper field-force deployment and better decision-making. Overall, our digital transformation roadmap is helping us improve productivity, strengthen reliability and build a more responsive organisation."
+      },
+      {
+        "chunk_id": "eb1ef4c7-b1b1-5188-8524-ea23af412071",
+        "page_start": "34",
+        "page_end": "35",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.95,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "During the year, Tenectase achieved ~50% market share in the thrombolysis market segment and recorded a monthly lysis peak of 2,000+ lysis procedures, with a sustained average of\nStrategic Priorities\n~1,900. Adoption expanded across neurologists, consulting physicians and emergency physicians with increasing penetration in both metro and nonmetro markets.\nThe next phase of growth is focussed on expanding the treatable patient pool through a more integrated approach to awareness, access and capability building. Key priorities include strengthening stroke awareness, enhancing regional language patient outreach, advancing digital tools such as a pincode-based stroke locator app, deepening scientific engagement, supporting hospital protocol implementation and training paramedical teams. Additional focus areas include real-world evidence generation, integration with government programmes, institutional formulary inclusion and development of stronger referral pathways.\nOutlook\nOur domestic priorities remain anchored in disciplined execution, sharper therapy focus and stronger prescription depth.\nSCALING DIFFERENTIATED GROWTH PLATFORMS\nWe will continue to scale priority portfolios where we have strong scientific relevance, differentiated products and the ability to build sustainable therapy leadership. Focus areas include biologics, the Super Specialty Division, CNS, women's health and the chiral portfolio. In women's health, we will further strengthen the anaemia franchise by expanding our gynaecology presence, including the creation of an additional dedicated division, while selectively increasing commercial focus on key chronic brands.\nSTRENGTHENING TEAMS AND BUSINESS UNIT ACCOUNTABILITY\nEach business unit will be supported by stronger leadership, clearer accountability and enhanced execution capabilities. This will help improve commercial productivity, sharpen therapy-level ownership and support higherquality prescription growth across priority segments."
+      }
+    ]
+  },
+  {
+    "question_set_id": "sample1_test",
+    "company_id": "5f43cd2a-4cdd-4f54-ad8f-b529d2f18178",
+    "company_name": "Emcure Pharmaceuticals Limited",
+    "question_id": "q16",
+    "question_hash": "5e2751174d24be60de28b53a51de8c24972b9839c9f94e8b91992d2c73ce3595",
+    "question": "Does the company disclose senior executive ownership of AI/digital strategy (e.g., CIO, CDO, CTO, CMIO) and board-level oversight or commitment to AI initiatives?",
+    "model": "gpt-oss:20b",
+    "candidates": [
+      {
+        "chunk_id": "778cc71b-931c-5d04-8020-c96f3774c09e",
+        "page_start": "58",
+        "page_end": "58",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.9,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "ERM GOVERNANCE STRUCTURE\nWe view risk management as an integral part of how we operate, allocate capital and pursue long-term growth. Our Enterprise Risk Management (ERM) framework enables us to identify, assess and respond to risks that could impact strategy, operations, compliance, financial performance and stakeholder trust.\nOur approach combines continuous scanning of internal and external environments, structured risk evaluation using likelihood and impact parameters, mitigation planning with defined ownership and timelines and periodic review through governance forums. Material risks are tracked through a centralised Risk Register and monitored through Key Risk Indicators (KRIs), enabling timely escalation and management action where required.\nOur ERM Process\nBoard of Directors\nOverall oversight of enterprise risks and approval of the Risk Management Policy\nRisk Management Committee (RMC)\nReviews enterprise risks, mitigation plans, business continuity and disaster recovery preparedness\nAudit Committee\nOversees risks linked to internal controls, compliance and financial reporting\nChief Risk Officer\nDrives implementation of ERM, monitors KRIs and escalates material risks\nInternal Risk Management Committee\nReviews risks periodically and monitors mitigation effectiveness\nRisk Owners / Business Functions\nIdentify, assess and manage risks within their respective functions\nExecutive Risk Committee\nReviews key enterprise risks and supports organisation-wide implementation\nRisk Identification\nIdentify internal and external events that may impact objectives\nRisk Assessment\nEvaluate likelihood and impact using defined parameters\nRisk Mitigation\nDefine action plans with ownership and timelines\nRisk Prioritisation\nRank risks based on materiality and risk rating\nMonitoring of Key Risk Indicators (KRIs)\nTrack risk exposure and mitigation effectiveness\nRisk Reporting and Communication\nReport key risks to management and governance forums\nEscalation Matrix"
+      },
+      {
+        "chunk_id": "c11eb738-0754-5018-97e7-fceb7630ec1a",
+        "page_start": "60",
+        "page_end": "61",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.9,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "As digitalisation expands across pharmaceutical operations, cybersecurity remains central to operational resilience, compliance and stakeholder trust.\nGovernance and Policy Framework:\nOur cybersecurity framework is anchored in a formally approved Cybersecurity and Information Security Policy aligned with globally recognised standards, including the NIST Cybersecurity Framework and ISO/IEC 27001 principles. Governance oversight, enterprise-wide accountability and risk management mechanisms were strengthened across digital systems and infrastructure.\nThreat Monitoring and Security Controls:\nDuring the year, identity and access management controls, endpoint protection systems and network segmentation initiatives were expanded across the organisation. These measures strengthened the security architecture and reduced cyber risk exposure across IT and Operational Technology (OT) environments. Cybersecurity preparedness was supported by continuous monitoring, managed security services and incident response capabilities across global infrastructure.\nCloud, Data and Resilience:\nWe strengthened cloud security and data governance through Cloud Security Posture Management and Data Security Posture Management tools. These platforms improved visibility across cloud environments, digital assets and enterprise data flows. Attack surface management, deep and dark web monitoring and brand monitoring were also implemented. Business continuity and disaster recovery frameworks for critical enterprise systems, like SAP ERP, are in place and continue to be tested periodically in line with defined protocols.\nCybersecurity Governance Framework\nBoard / Risk Management Committee\nReview of cybersecurity risks, remediation progress and control environment\nInformation Security Leadership\nEnterprise-wide cybersecurity strategy, governance and risk management\nPolicy & Standards Framework\nCybersecurity and Information Security Policy aligned with global standards\nSecurity Operations & Monitoring"
+      },
+      {
+        "chunk_id": "4233ca46-b3e4-527a-934e-d57b0253587c",
+        "page_start": "69",
+        "page_end": "70",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.9,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "Environment\nCreating value for future generations by helping build a greener tomorrow remains central to our environmental efforts. During the year, multiple initiatives were undertaken to encourage conservation, improve local surroundings and promote sustainable practices.\nTree plantation drives across urban and rural locations contributed towards greener community spaces and biodiversity enhancement. Cleanliness and waste management initiatives supported improved sanitation standards and encouraged responsible waste disposal practices at the local level.\nEfforts to address plastic waste included recycling initiatives and awareness programmes promoting environmentally conscious alternatives and behaviour.\nWorld Environment Day was observed through plantation activities, awareness sessions and employee engagement programmes focussed on sustainability and conservation.\nEmcure\nBOARD OF DIRECTORS\nDisciplined Execution. Experienced Leadership.\nExecutive Directors\nMr. Satish Mehta Managing Director & CEO\nMr. Satish Mehta, founder of Emcure Pharmaceuticals, has led the company since its inception in 1981 with a vision to make quality healthcare affordable and accessible. Under his leadership, Emcure has established a strong global presence across more than 80 countries, backed by world-class manufacturing, research and biotechnology capabilities. He has been instrumental in forging strategic alliances, driving innovation and strengthening Emcure's commitment to sustainability, employee empowerment and social responsibility. A postgraduate in Chemistry from Pune University and a PGDM from IIM Ahmedabad, he has also served on various government and policy advisory committees.\n品\nMr. Sunil Mehta Whole-time Director"
+      }
+    ]
+  },
+  {
+    "question_set_id": "sample1_test",
+    "company_id": "5f43cd2a-4cdd-4f54-ad8f-b529d2f18178",
+    "company_name": "Emcure Pharmaceuticals Limited",
+    "question_id": "q17",
+    "question_hash": "1b4fb502561c947e19d46db6a04d012759345fe3eff8eabac5a3b36903d902e6",
+    "question": "Does management clearly articulate where and how AI solves core healthcare business problems (e.g., ALOS reduction, bed utilization, diagnostic accuracy, revenue cycle, cost efficiency)?",
+    "model": "gpt-oss:20b",
+    "candidates": [
+      {
+        "chunk_id": "4386a5e5-ec4f-54fd-ad1c-0ff465e824f8",
+        "page_start": "20",
+        "page_end": "21",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.9,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "Emcure\nCORPORATE OVERVIEW\nBuilt on Science.\nShaped by Purpose.\nWe are a scienceled pharmaceutical company focussed on expanding access to quality medicines across India and international markets.\nV I S I O N\nHarnessing science for better patient solutions.\nV A L U E S\nOur culture is driven by EQITI, a shared value system that shapes how we innovate, collaborate, execute and create lasting impact.\nOver more than four decades, we have built a diversified business across key therapeutic areas, supported by strengths in complex chemistry, biologics, injectables and other differentiated dosage forms. This breadth allows us to serve varied patient needs while steadily deepening our presence in segments where science, quality and execution matter most.\nOur portfolio and market presence have evolved with a clear sense of direction. In India, we continue to strengthen our position in core therapies while building newer growth spaces. Across international markets, we have established a growing footprint through market-specific strategies and selective portfolio expansion. Today, our presence spans 80+ countries, including Canada, Europe and RoW markets.\nWe firmly believe that growth must be responsible. Guided by our focus on patient access, we support the availability of critical medicines through our product portfolio and global partnerships. Quality, compliance and governance remain central to the way we operate, alongside a strong focus on people and environmental stewardship. This approach also informs our broader commitment to creating long-term value while contributing to better healthcare outcomes for patients and communities.\nWe are headquartered in Pune, India.\nQUALITY\nWe hold ourselves to high standards across development, manufacturing, compliance and delivery.\nENTREPRENEURIAL MINDSET\nWe think with ownership, act with urgency and remain open to new opportunities that can strengthen the business\nINNOVATION"
+      },
+      {
+        "chunk_id": "fa83da24-d73a-5fa1-94be-ec813c6ae363",
+        "page_start": "73",
+        "page_end": "74",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.95,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "Mr. Tajuddin Shaikh has been associated with Emcure for nearly two decades and has led several strategic initiatives He is a Chartered Accountant and Cost Accountant, with\nexecutive education from IIM Ahmedabad. Mr. Tajuddin Shaikh Chief Financial Officer\nMr. Srinivasan Raghavachari\nPresident - India Business\nMr. R.S. Vasan has over 40+ years of experience in the Pharmaceuticals Industry and has held various senior leadership positions in MNC's. Earlier, he was associated with Sun Pharma as Cluster Head & Senior Vice-President for 15 years. Mr. Vasan holds a PG in Management a Master of Science in Organic Chemistry.\nMr. Vikas Thapar\nPresident - Corporate Development, Strategy & Finance\nMr. Vikas Thapar has over two decades of experience in business development, strategy and finance. He has played a critical role in driving Emcure's international expansion, acquisitions, fundraising initiatives and strategic growth across Europe and Canada. Prior to joining Emcure, he worked with eBay/PayPal and Agilent Technologies in the USA. He holds a bachelor's degree in management science from the University of California, San Diego and an MBA from USC Marshall.\nDr. Deepak Gondaliya President - Technical Operations\nDr. Deepak Gondaliya oversees Emcure's technical operations, manufacturing excellence and process efficiency initiatives. A Ph.D. in Pharmaceutics and Pharmaceutical Technology, he is also an inventor on multiple patents.\nMr. Rajesh Nair\nPresident - HR\nMr. Rajesh Nair has worked across HR operations, employee relations, talent acquisition and management, among other functions. He works passionately in the development and implementation of diversity and inclusive initiatives in the organisation.\nEmcure\nKEY PERFORMANCE INDICATORS\nPerformance Powered by Strong Execution\nRevenue from Operations (INR 92,035 Mn)\nDomestic\nEBITDA and EBITDA Margin 1 (INR Mn)\nPAT and PAT Margin (INR Mn)\nRoCE 2 (%)"
+      },
+      {
+        "chunk_id": "29369a78-d34a-508a-aca5-f547f4f9a59d",
+        "page_start": "82",
+        "page_end": "82",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.95,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "19 / 20\nTop Brands Ranked Top 3 in Therapy Areas\n~50%\nDomestic Revenue from Complex Products\n44%\nDomestic Revenue Contribution\n#2\nRank in Gynaecology (India)\n900+\nProducts Launched Globally\nIn FY 2025-26, Emcure deepened its in-licensing strategy through exclusive commercialisation partnerships with leading global innovators. In collaboration with Sanofi, the Company took on marketing rights for oral anti-diabetic brands Amaryl and Cetapin in India, with Sanofi retaining manufacturing responsibilities while Emcure uses its domestic distribution and field force capabilities to broaden patient access. Emcure also partnered with Novo Nordisk to commercialise and distribute Poviztra (semaglutide 2.4 mg/ml injection) for chronic weight management, establishing a meaningful presence in India's fast-growing obesity therapeutics market.\nDuring FY 2025-26, Emcure acquired the remaining 20.4% stake in Zuventus Healthcare, thereby making it a wholly-owned subsidiary. Internationally, the Company's European subsidiary, Tillomed Laboratories, strengthened its generics portfolio through the acquisition of select assets from Manx Pharma, including marketing authorisations, intellectual property rights, product dossiers and inventory.\nR&D\nAt Emcure, research and development remains central to how we sustain therapeutic relevance and prepare for the next phase of growth. Over time, innovation has supported leadership in selected therapies, enabled first-to-market opportunities and strengthened our ability to enter newer segments. Emcure's medium- to long-term pipeline comprises differentiated and complex products, including complex chemistry, biologics, novel drug delivery systems (NDDS), complex injectables, including long-acting injectables (LAIs) and Antibody-Drug Conjugates (ADCs), underscoring a strong focus on innovation-driven growth.\nDOMESTIC BUSINESS"
+      }
+    ]
+  },
+  {
+    "question_set_id": "sample1_test",
+    "company_id": "5f43cd2a-4cdd-4f54-ad8f-b529d2f18178",
+    "company_name": "Emcure Pharmaceuticals Limited",
+    "question_id": "q18",
+    "question_hash": "91330dfaf82000331edbefff4f580f986adbcaf1c37e384eefd6e7b0b2ac2226",
+    "question": "Does the report evidence cross-functional collaboration, teamwork, and a unified digital vision across clinical departments, IT, operations, R&D, and administration?",
+    "model": "gpt-oss:20b",
+    "candidates": [
+      {
+        "chunk_id": "b0e5654a-3324-5b1b-86a2-81fa12de1ff7",
+        "page_start": "33",
+        "page_end": "34",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.9,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "In-licensing as a Strategic Growth Lever\nIn-licensing continues to be an important lever for expanding our domestic portfolio with differentiated and first-to-market assets. This enables us to enter new therapy areas and white spaces, deepen our presence in chosen therapies and increase our share of chronic segments. It also strengthens engagement with specialist prescribers and creates opportunities for co-prescription across both in-house and inlicensed brands.\nDuring the year, we entered the GLP-1 segment through an exclusive partnership with Novo Nordisk for semaglutide under the Poviztra brand, enabling early entry into a category with strong cardio-metabolic adjacency and long-term potential.\nWe also partnered with Roche to strengthen our nephrology and transplant care portfolio, while expanding our collaboration with Sanofi to include oral anti-diabetes brands such as Amaryl and Cetapin. These additions further deepen our cardio-metabolics presence and enhance our position in a high-priority therapy segment.\nTogether, these partnerships reinforce our position as a trusted commercialisation partner for leading global pharmaceutical companies in India, supported by strong therapy reach and disciplined execution.\nEmcure\nTenectase:\nExpanding Access in Acute Stroke Care\nAcute ischaemic stroke remains a highly timesensitive condition where early recognition, rapid hospital access and treatment-readiness are critical to improving patient outcomes. In India, delayed presentation, diagnosis and uneven stroke preparedness continue to limit treatment conversion across healthcare settings.\nTenectase is addressing this gap through a simplified and clinically supported treatment approach. Backed by its regulatory journey, Indian real-world evidence and guideline inclusion, its single-bolus administration enables faster and simpler workflows, making it well suited for diverse hospital settings."
+      },
+      {
+        "chunk_id": "3f0d69e7-841f-50a7-8b3b-73bdd49f14ba",
+        "page_start": "67",
+        "page_end": "67",
+        "raw_score": "-",
+        "score_100": "-",
+        "confidence": 0.9,
+        "rationale": "-",
+        "evidence_quote": "-",
+        "chunk_text": "Enterprise-wide engagement platforms including leadership town halls, skip-level interactions, women connect forums, annual celebrations and team engagement activities helped foster a more connected workplace culture across locations and functions.\nAnnual Day celebrations across locations, along with One Emcure Day in Pune, served as important platforms for celebrating achievements, reinforcing organisational values, and strengthening employee engagement across the organisation.\nGennova retained its Great Place to Work certification during the year, reflecting continued focus on building a positive, inclusive, and purpose-driven workplace culture.\nEmployee Engagement Snapshot\n70-80%\nparticipation across major employee engagement initiatives at key sites\nAnnual Sports Day\nand cross-functional engagement initiatives\nDIGITAL ENABLEMENT OF TALENT AND LEARNING\nThe implementation and expansion of human resource information system enabled greater process standardisation, improved employee access to services and enhanced workforce visibility. The upgraded learning management system, Enthral, further strengthened learning accessibility and tracking across employee groups. Complementing this, EmByte-enabled mobile-first learning through WhatsApp-based modules, bite-sized content, quizzes, reminders and completion certificates. We also introduced AI-enabled recruitment tools to improve role matching, hiring efficiencies and candidate experience.\nRECOGNITION AND PERFORMANCE CULTURE\nRecognition remained a key lever for reinforcing both performance and organisational culture. The One Emcure EQITI Awards celebrated employees and teams who demonstrated strong alignment with business priorities, operational excellence, and the Company's core values, generating broad participation while fostering organisational pride."
+      },
+      {
+        "chunk_id": "4dba87d8-0d4e-5734-819a-67fde62cc7f1",
+        "page_start": "21",
+        "page_end": "24",
+        "raw_score": 2,
+        "score_100": 40,
+        "confidence": 0.8,
+        "rationale": "The passage explicitly states cross‑functional teamwork and a shared commitment to outcomes across functions, indicating collaboration among clinical, IT, operations, R&D, and administration, though it remains largely aspirational without concrete operational details.",
+        "evidence_quote": "We work across functions and businesses with a shared commitment to outcomes, accountability and progress.",
+        "chunk_text": "ENTREPRENEURIAL MINDSET\nWe think with ownership, act with urgency and remain open to new opportunities that can strengthen the business\nINNOVATION\nWe invest in new ideas, cutting-edge science and better ways of solving patient and market needs.\nINTEGRITY\nWe act with honesty, fairness and responsibility, knowing that trust is built over time and protected every day.\nTEAMWORK\nWe work across functions and businesses with a shared commitment to outcomes, accountability and progress.\nKEY REVENUE GENERATING GEOGRAPHIES\nMap not to scale. For illustrative purposes only.\nEmcure\nOUR JOURNEY\nMilestones that Shaped Us\nPOST IPO SCORECARD\nFASTER GROWTH THAN INDUSTRY ACROSS MARKETS 01\nSTRATEGIC INLICENSING AND M&A 04\nMARGIN EXPANSION 02\nDOMESTIC FRANCHISE STRENGTHENING 05\nROBUST R&D PIPELINE 03\nINTERNATIONAL\nSCALING\nEmcure\nOUR BUSINESS MODEL\nValue Creation in Action\nINPUTS\nFunding and reinvestment base\nEquity: INR 49,767 Mn\nNet debt: INR 10,538 Mn\nGross block: INR 51,791 Mn\nR&D investment: INR 3,835 Mn\nCapex deployed: INR 4,342 Mn (Excluding Manx Acquisition)\nScience and knowledge base\n5 R&D facilities\nPlatforms across biologics, NDDS, injectables, peptides, complex generics, ADCs and LAIs\nR&D investment at 4.2% of revenue\n548 scientists, including 48 PhDs\n220 patents\nManufacturing and quality backbone\n13 manufacturing facilities across India\nCapabilities across oral, injectable, APIs, peptides and biotherapeutics\nGlobal regulatory approvals\nRobust quality and compliance systems\nPeople and leadership strength\n11,686 employees\nLeadership depth across functions and geographies\nScientific, commercial, digital and operating talent\nLearning and development platforms\nMarket relationships and partnership network\nPresence across 80+ countries\nBranded India and international commercial platforms\nRelationships with prescribers, patients, partners and regulators\nStrategic in-licensing and selective M&A capabilities\nResource stewardship*\nEnergy consumed: 738,955 GJ\nWater consumed: 549,172 KL"
+      }
+    ]
+  }
+]
