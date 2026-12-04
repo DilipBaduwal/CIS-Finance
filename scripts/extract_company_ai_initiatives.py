@@ -59,9 +59,16 @@ CHUNK:
 # company initiative.
 RETRIEVAL_TERMS = re.compile(
     r"\b(ai|artificial intelligence|machine learning|deep learning|genai|generative|"
-    r"n[lp]|large language|analytics|algorithm|automation|computer vision|robotic|"
-    r"digital|data science|predictive|clinical decision|ehr|emr|lims|ris|"
-    r"cloud|api|interoperab|cyber|technology training|ai training|upskill|reskill)\b",
+    r"llm|large language model|language model|natural language|nlp|analytics|algorithm|"
+    r"automation|intelligent automation|computer vision|robotic|robotics|radiomics|"
+    r"predictive|clinical decision|decision support|symptom search|digital health|"
+    r"digital transformation|digital workflow|digital platform|chatbot|conversational|"
+    r"virtual assistant|intelligent|smart|ehr|emr|lims|ris|his|cloud|api|interoperab|"
+    r"data lake|data warehouse|data science|cyber|cybersecurity|cyber defence|data privacy|"
+    r"information security|technology training|ai training|employee training|workforce|"
+    r"upskill|reskill|recruitment technology|behavioural segmentation|personalisation|"
+    r"patient journey|voice[- ]to[- ]text|speech[- ]to[- ]text|clinical summar|"
+    r"health[- ]tech|technology-enabled|technology driven|technology-driven)\b",
     re.IGNORECASE,
 )
 
@@ -104,6 +111,8 @@ def main():
     p.add_argument("--fresh", action="store_true")
     p.add_argument("--rag-filter", action="store_true",
                    help="Fast local candidate retrieval before sending chunks to Ollama")
+    p.add_argument("--retrieve-only", action="store_true",
+                   help="Save RAG candidates only; do not call Ollama")
     p.add_argument("--lenient", action="store_true",
                    help="Include credible AI-enabling activities instead of only explicit deployments")
     args = p.parse_args()
@@ -120,6 +129,14 @@ def main():
     if args.rag_filter:
         rows = [row for row in rows if RETRIEVAL_TERMS.search(row[4] or "")]
         print(f"RAG candidate filter: {len(rows)}/{total_rows} chunks selected", flush=True)
+    if args.retrieve_only:
+        records = [{"chunk_id": cid, "chunk_index": chunk_index,
+                    "page_start": page_start, "page_end": page_end,
+                    "status": "retrieved", "retrieval_method": "expanded_rag_terms",
+                    "chunk_text": text} for cid, page_start, page_end, chunk_index, text in rows]
+        out.write_text(json.dumps(records, ensure_ascii=False, indent=2))
+        print(f"Saved {len(records)} RAG candidates: {out}", flush=True)
+        return
     print(f"Max Healthcare: {len(rows)} chunks to review; model={settings.ollama_model}", flush=True)
     for n, (chunk_id, page_start, page_end, chunk_index, text) in enumerate(rows, 1):
         if chunk_id in results and results[chunk_id].get("status") == "complete":

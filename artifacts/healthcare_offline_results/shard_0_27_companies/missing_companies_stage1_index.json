@@ -1,0 +1,23 @@
+[
+  {
+    "company_id": "5bf00567-3786-4fb2-afa5-141611b645bb",
+    "company_name": "KMC Speciality Hospitals India Limited",
+    "stage1_rows": 477,
+    "stage2_rows": 0,
+    "file": "artifacts/healthcare_offline_results/shard_0_27_companies/kmc_speciality_hospitals_india_limited_stage1_index.xlsx"
+  },
+  {
+    "company_id": "c878b985-c030-4da5-9ee3-104248d2bb6e",
+    "company_name": "Sai Life Sciences Ltd",
+    "stage1_rows": 447,
+    "stage2_rows": 0,
+    "file": "artifacts/healthcare_offline_results/shard_0_27_companies/sai_life_sciences_ltd_stage1_index.xlsx"
+  },
+  {
+    "company_id": "e0ea485d-b455-411a-9e62-7b3c0d5a67aa",
+    "company_name": "Thyrocare Technologies Limited",
+    "stage1_rows": 374,
+    "stage2_rows": 0,
+    "file": "artifacts/healthcare_offline_results/shard_0_27_companies/thyrocare_technologies_limited_stage1_index.xlsx"
+  }
+]

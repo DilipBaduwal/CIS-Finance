@@ -1,0 +1,167 @@
+[
+  {
+    "company_id": "26367f02-3206-4d0b-a099-0cac14366c88",
+    "company_name": "Granules India Limited",
+    "rag_chunks": 123
+  },
+  {
+    "company_id": "b4e9941d-e0e7-471c-87bf-65553ac2c31d",
+    "company_name": "JUBILANT PHARMOVA LIMITED",
+    "rag_chunks": 106
+  },
+  {
+    "company_id": "d11be5d9-9609-4a4b-b1c9-d01ce915d2d9",
+    "company_name": "Hikal",
+    "rag_chunks": 79
+  },
+  {
+    "company_id": "69dc2bab-11a3-433e-92f4-6a5e8cb955a2",
+    "company_name": "Torrent Pharmaceuticals Limited",
+    "rag_chunks": 75
+  },
+  {
+    "company_id": "a3e7e7d2-6df2-4302-9472-0599246a5290",
+    "company_name": "Akums Drugs and Pharmaceuticals Limited",
+    "rag_chunks": 71
+  },
+  {
+    "company_id": "948f3ece-5eea-418f-9b94-2d3e2911c092",
+    "company_name": "Dr. Lal Pathlabs Limited",
+    "rag_chunks": 68
+  },
+  {
+    "company_id": "1dac386a-88e0-4d07-b28d-a575568652ff",
+    "company_name": "Concord Biotech Limited",
+    "rag_chunks": 66
+  },
+  {
+    "company_id": "68638790-3dd0-49e4-b213-ebaa496ad99a",
+    "company_name": "Rainbow Childrens Medicare Limited",
+    "rag_chunks": 58
+  },
+  {
+    "company_id": "185de6f4-8e57-4347-ba5e-faf975c7e013",
+    "company_name": "Acutaas Chemicals Ltd.",
+    "rag_chunks": 56
+  },
+  {
+    "company_id": "e61eb7ad-edc8-410b-8536-5cc67fa668a8",
+    "company_name": "Natco Pharma Limited",
+    "rag_chunks": 55
+  },
+  {
+    "company_id": "3936d877-1391-41cd-b847-55a8c5b35c34",
+    "company_name": "Dishman Carbogen Amcis Limited",
+    "rag_chunks": 48
+  },
+  {
+    "company_id": "c86707bc-c5ae-4cc1-9af9-d444d677c0e2",
+    "company_name": "Tarsons Products Limited",
+    "rag_chunks": 48
+  },
+  {
+    "company_id": "57b35e2e-7010-4c81-8a86-f90efd2dfc8f",
+    "company_name": "Sun Pharmaceutical Industries Limited",
+    "rag_chunks": 44
+  },
+  {
+    "company_id": "30590508-ab58-468b-a577-0a927618e203",
+    "company_name": "RPG Life Sciences Limited",
+    "rag_chunks": 43
+  },
+  {
+    "company_id": "f0f5927e-82f8-4d8e-8020-904d47248819",
+    "company_name": "Krsnaa Diagnostics Limited",
+    "rag_chunks": 41
+  },
+  {
+    "company_id": "60229e81-c12f-4a63-9115-a91467f0582d",
+    "company_name": "Aarti Drugs Limited",
+    "rag_chunks": 38
+  },
+  {
+    "company_id": "f3e0536e-dcd8-44ef-95cd-27e8607fff07",
+    "company_name": "Rubicon Research Ltd",
+    "rag_chunks": 38
+  },
+  {
+    "company_id": "4885dfbe-9b15-4fd3-a392-47324eee9d42",
+    "company_name": "NGL Fine-Chem Limited",
+    "rag_chunks": 34
+  },
+  {
+    "company_id": "a883f204-c929-4eda-91a1-65a9446502e6",
+    "company_name": "Unichem Laboratories Limited",
+    "rag_chunks": 34
+  },
+  {
+    "company_id": "4ad1cbc7-23a4-4662-8252-15d19a723ba9",
+    "company_name": "Supriya Lifescience",
+    "rag_chunks": 32
+  },
+  {
+    "company_id": "be43b2d9-160b-4b5e-9f0f-ca52c40d810e",
+    "company_name": "Panacea Biotec Limited",
+    "rag_chunks": 30
+  },
+  {
+    "company_id": "51b63091-1d02-431c-a547-f0dfdaaf5cdb",
+    "company_name": "Procter & Gamble Health Ltd.",
+    "rag_chunks": 30
+  },
+  {
+    "company_id": "8bd0ba08-60af-4734-8211-84d6900af17f",
+    "company_name": "FDC Limited",
+    "rag_chunks": 28
+  },
+  {
+    "company_id": "938ab3f2-aa94-4183-a70e-14505692e4ce",
+    "company_name": "Jagsonpal Pharmaceuticals Limited",
+    "rag_chunks": 27
+  },
+  {
+    "company_id": "1d580c29-6223-41ae-97fe-b0d8c3a40c53",
+    "company_name": "Ajanta Pharma Limited",
+    "rag_chunks": 24
+  },
+  {
+    "company_id": "aba7f3ca-6cc9-4ec3-819a-0e7d9c66b90f",
+    "company_name": "Abbott India Limited",
+    "rag_chunks": 23
+  },
+  {
+    "company_id": "56bc0055-e8f8-4442-a0e9-d25b4c103b58",
+    "company_name": "Anlon Healthcare Ltd",
+    "rag_chunks": 20
+  },
+  {
+    "company_id": "9e68d716-e5b6-4d6f-9516-22f3b31754f1",
+    "company_name": "Gaudium IVF and Women Health Limited",
+    "rag_chunks": 20
+  },
+  {
+    "company_id": "f9dba9d5-e3c0-44fe-8c6d-a54d22495b79",
+    "company_name": "Kovai Medical Center and Hospital (KMCH)",
+    "rag_chunks": 15
+  },
+  {
+    "company_id": "de516df4-7569-4640-a381-3eaefd3d9994",
+    "company_name": "Dr.Agarwals Eye Hospital Ltd.",
+    "rag_chunks": 14
+  },
+  {
+    "company_id": "4dfbae25-a2db-4a77-bb0f-ee819405c0b2",
+    "company_name": "Medicamen Biotech Limited",
+    "rag_chunks": 10
+  },
+  {
+    "company_id": "f0fe0ab7-430d-4d91-9bc6-7b578f761fce",
+    "company_name": "Lincoln Pharmaceuticals Limited",
+    "rag_chunks": 8
+  },
+  {
+    "company_id": "2d9eac03-3954-4ee5-98e8-2d31a2ef0465",
+    "company_name": "Gennex Laboratories Ltd",
+    "rag_chunks": 4
+  }
+]

@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'src'))
 from cis_fin.postgres import secure_postgres_dsn
 from cis_fin.settings import Settings
+from extract_company_ai_initiatives import RETRIEVAL_TERMS
 
 SCHEMA = {"type":"object","properties":{
  "initiatives":{"type":"array","items":{"type":"object","properties":{
@@ -87,8 +88,13 @@ TOPIC: """+topic+"\nEVIDENCE:\n"+"\n".join(evidence)
  return json.loads(content[a:b+1])
 
 def main():
- p=argparse.ArgumentParser(); p.add_argument('--company-id',required=True); p.add_argument('--company-name',default='company'); p.add_argument('--output',required=True); args=p.parse_args()
+ p=argparse.ArgumentParser(); p.add_argument('--company-id',required=True); p.add_argument('--company-name',default='company'); p.add_argument('--output',required=True); p.add_argument('--rag-filter',action='store_true'); args=p.parse_args()
  settings=Settings.from_env()
+ try:
+  with urlopen(settings.ollama_base_url.rstrip('/')+'/api/tags',timeout=5) as health:
+   if health.status != 200: raise RuntimeError(f'Ollama health check returned HTTP {health.status}')
+ except Exception as exc:
+  raise SystemExit(f'Ollama is not reachable at {settings.ollama_base_url}: {exc}')
  dsn=secure_postgres_dsn(settings.database_url)
  with psycopg.connect(dsn,connect_timeout=15) as con:
   with con.cursor() as cur:
@@ -113,6 +119,10 @@ def main():
    cur.execute("SELECT chunk_id::text,page_start,page_end,chunk_index,chunk_text FROM chunks WHERE company_id=%s ORDER BY chunk_index,page_start,chunk_id",(args.company_id,))
    chunks=cur.fetchall()
  if not chunks: raise SystemExit('No chunks found')
+ total_chunks=len(chunks)
+ if args.rag_filter:
+  chunks=[row for row in chunks if RETRIEVAL_TERMS.search(row[4] or '')]
+  print(f'Expanded RAG candidates: {len(chunks)}/{total_chunks}',flush=True)
  print(f'{args.company_name}: {len(chunks)} chunks; strict + lenient; model={settings.ollama_model}',flush=True)
  records=[]
  for n,(cid,ps,pe,ci,text) in enumerate(chunks,1):

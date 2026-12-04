@@ -1,0 +1,162 @@
+[
+  {
+    "company_id": "507a4929-188b-4bc4-8217-e467549ddb54",
+    "company_name": "Zydus Lifesciences Limited",
+    "rag_chunks": 111
+  },
+  {
+    "company_id": "605f5ebd-fb61-42c9-b198-b21dea875897",
+    "company_name": "Dr. Reddy's Laboratories Limited",
+    "rag_chunks": 106
+  },
+  {
+    "company_id": "0f1cf676-b0db-40e6-8043-617e9b2b09f9",
+    "company_name": "Onesource Speciality Pharma Ltd.",
+    "rag_chunks": 93
+  },
+  {
+    "company_id": "68d8a567-8a60-4b42-8e24-58c1d3786a8e",
+    "company_name": "Caplin Point Laboratories Limited",
+    "rag_chunks": 74
+  },
+  {
+    "company_id": "7267c614-a2a4-4702-a4fa-49b5d166d259",
+    "company_name": "Cipla Limited",
+    "rag_chunks": 71
+  },
+  {
+    "company_id": "e3914907-d689-4344-add2-5cd20c3a48ee",
+    "company_name": "Mankind Pharma Limited",
+    "rag_chunks": 67
+  },
+  {
+    "company_id": "5c957ad3-b089-4da7-bef3-233427077ae7",
+    "company_name": "Shilpa Medicare Limited",
+    "rag_chunks": 63
+  },
+  {
+    "company_id": "1c3e65bd-fd77-4305-a1d8-2f8b5dcd176c",
+    "company_name": "Anthem Biosciences Limited",
+    "rag_chunks": 61
+  },
+  {
+    "company_id": "416d25b9-e8d9-4487-8715-0bff6e2ff9e5",
+    "company_name": "Alkem Laboratories Limited",
+    "rag_chunks": 56
+  },
+  {
+    "company_id": "9371f4dd-de09-4e22-b8b3-ad2af0245a85",
+    "company_name": "Nephrocare Health Services Ltd.",
+    "rag_chunks": 54
+  },
+  {
+    "company_id": "ce42cfec-afef-4b07-a501-53f3b4e8d463",
+    "company_name": "Indoco Remedies Limited",
+    "rag_chunks": 49
+  },
+  {
+    "company_id": "f9c2708e-34f3-4e1b-bf65-716ac15acf9d",
+    "company_name": "Viyash Scientific Limited",
+    "rag_chunks": 47
+  },
+  {
+    "company_id": "e0ea485d-b455-411a-9e62-7b3c0d5a67aa",
+    "company_name": "Thyrocare Technologies Limited",
+    "rag_chunks": 46
+  },
+  {
+    "company_id": "93f41c80-e773-4673-8c74-f275fce22147",
+    "company_name": "Venus Remedies Limited",
+    "rag_chunks": 43
+  },
+  {
+    "company_id": "5f43cd2a-4cdd-4f54-ad8f-b529d2f18178",
+    "company_name": "Emcure Pharmaceuticals Limited",
+    "rag_chunks": 39
+  },
+  {
+    "company_id": "dc41a6b0-e019-48b6-9ab8-19f9c974d1cd",
+    "company_name": "Fortis Healthcare Limited",
+    "rag_chunks": 39
+  },
+  {
+    "company_id": "42d40045-b575-4b72-bea7-fbd004e62c10",
+    "company_name": "Eris Lifesciences Limited",
+    "rag_chunks": 37
+  },
+  {
+    "company_id": "dc4fca44-98b4-47d9-930c-2dc46f76fa6d",
+    "company_name": "Blue Jet Healthcare Limited",
+    "rag_chunks": 34
+  },
+  {
+    "company_id": "48eab892-99db-4347-9d16-b2ee78d209c8",
+    "company_name": "Sequent Scientific Limited",
+    "rag_chunks": 34
+  },
+  {
+    "company_id": "5bf00567-3786-4fb2-afa5-141611b645bb",
+    "company_name": "KMC Speciality Hospitals India Limited",
+    "rag_chunks": 32
+  },
+  {
+    "company_id": "015637d4-1706-4220-8c1a-84d23e025565",
+    "company_name": "Themis Medicare Limited",
+    "rag_chunks": 31
+  },
+  {
+    "company_id": "5821f26b-4740-4b7b-975b-1d8cea9afe9e",
+    "company_name": "AstraZeneca Pharma India Limited",
+    "rag_chunks": 29
+  },
+  {
+    "company_id": "b6b28e15-eec7-4a12-8331-5fda79a2404a",
+    "company_name": "SENORES PHARMACEUTICALS LIMITED",
+    "rag_chunks": 29
+  },
+  {
+    "company_id": "584b74b1-4d5e-4874-90ec-21d96d81e3e9",
+    "company_name": "Laxmi Dental Limited",
+    "rag_chunks": 26
+  },
+  {
+    "company_id": "f1db1638-e347-4e88-8e80-bbe20f1b0d8f",
+    "company_name": "SAI PARENTALS",
+    "rag_chunks": 25
+  },
+  {
+    "company_id": "13124e91-0e11-4021-a2e7-b55328f78806",
+    "company_name": "Sanofi Consumer Healthcare India Limited",
+    "rag_chunks": 22
+  },
+  {
+    "company_id": "674fee7f-8cf0-4f59-812b-bd9a12dabced",
+    "company_name": "Wanbury Limited",
+    "rag_chunks": 22
+  },
+  {
+    "company_id": "c0860080-80d3-4dea-81a6-8848ac782685",
+    "company_name": "MEDICO REMEDIES LIMITED",
+    "rag_chunks": 18
+  },
+  {
+    "company_id": "74bffd92-66f7-484d-853e-17044879310c",
+    "company_name": "Novartis India Limited.",
+    "rag_chunks": 18
+  },
+  {
+    "company_id": "a38b3774-643b-49ff-8059-cbdb28b20aa4",
+    "company_name": "FERMENTA BIOTECH LIMITED",
+    "rag_chunks": 12
+  },
+  {
+    "company_id": "742d08bf-77dd-4393-94f3-31e350177bff",
+    "company_name": "3B BlackBio Dx Limited",
+    "rag_chunks": 9
+  },
+  {
+    "company_id": "00560398-d8ea-4ff8-9fe2-513e314e7559",
+    "company_name": "Gujarat Kidney & Super Speciality Ltd",
+    "rag_chunks": 9
+  }
+]

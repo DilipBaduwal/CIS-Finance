@@ -1,0 +1,167 @@
+[
+  {
+    "company_id": "33f997ea-95d4-4a6c-9db0-43bdb8b6c3c6",
+    "company_name": "Indegene Limited",
+    "rag_chunks": 111
+  },
+  {
+    "company_id": "2d8fdad8-ffe7-4948-b6f2-a4672fb0a39f",
+    "company_name": "Aurobindo Pharma Limited",
+    "rag_chunks": 108
+  },
+  {
+    "company_id": "c3140810-f7de-4409-a8f3-a1b6c939f74d",
+    "company_name": "Cohance",
+    "rag_chunks": 84
+  },
+  {
+    "company_id": "ae9c2719-e652-43d6-b1b3-bebafde87a71",
+    "company_name": "Alembic Limited",
+    "rag_chunks": 76
+  },
+  {
+    "company_id": "a43df6e7-8b1c-4604-bc70-80163f55fae0",
+    "company_name": "Metropolis Healthcare Limited",
+    "rag_chunks": 74
+  },
+  {
+    "company_id": "723166fe-ba5a-4800-9d35-7a82e1675bf8",
+    "company_name": "STRIDES PHARMA SCIENCE LIMITED",
+    "rag_chunks": 69
+  },
+  {
+    "company_id": "7f28ccb4-ed9c-426c-a9bf-e1eae8d9086b",
+    "company_name": "Narayana Hrudayalaya Ltd.",
+    "rag_chunks": 63
+  },
+  {
+    "company_id": "6503db8b-e4f6-4387-a95a-8b051129c90d",
+    "company_name": "Morepen Laboratories Limited",
+    "rag_chunks": 62
+  },
+  {
+    "company_id": "49768c25-f866-4ba7-9699-142767dc8784",
+    "company_name": "PIRAMAL PHARMA LIMITED",
+    "rag_chunks": 56
+  },
+  {
+    "company_id": "a5cf116d-e85a-40ac-8c8b-f3711602e6b2",
+    "company_name": "FISCHER MEDICAL VENTURES LIMITED",
+    "rag_chunks": 51
+  },
+  {
+    "company_id": "010a3a58-b7c8-46b1-9595-9c8acdc48e6b",
+    "company_name": "SOLARA ACTIVE PHARMA SCIENCES LIMITED",
+    "rag_chunks": 51
+  },
+  {
+    "company_id": "10a9ee7e-1bbe-4140-a79c-112b9c0ab321",
+    "company_name": "Amrutanjan Health Care Limited",
+    "rag_chunks": 47
+  },
+  {
+    "company_id": "5f3b2a64-5cac-42f1-b4a8-914a5b33ca3f",
+    "company_name": "Bajaj Healthcare Limited",
+    "rag_chunks": 46
+  },
+  {
+    "company_id": "b5bb2792-e8f9-4b10-8d39-1ef7a11020d6",
+    "company_name": "Shalby Limited",
+    "rag_chunks": 43
+  },
+  {
+    "company_id": "bdebd8db-26ea-4e03-bb0e-9caf76d41c17",
+    "company_name": "Park Medi World Ltd.",
+    "rag_chunks": 40
+  },
+  {
+    "company_id": "aa622883-cc9c-411a-8b76-a6bd1f136ac7",
+    "company_name": "Ind-Swift Limited",
+    "rag_chunks": 38
+  },
+  {
+    "company_id": "12ee0e88-be86-4352-8fd7-43afd14a4a17",
+    "company_name": "YATHARTH HOSPITAL & TRAUMA CARE SERVICES LIMITED",
+    "rag_chunks": 38
+  },
+  {
+    "company_id": "9b0d100c-f2a5-4d17-845d-bd609ca80434",
+    "company_name": "Poly Medicure Limited",
+    "rag_chunks": 34
+  },
+  {
+    "company_id": "709c056d-42a1-4cd2-abf3-0fd7367855fc",
+    "company_name": "Apollo Hospitals Enterprise Limited",
+    "rag_chunks": 33
+  },
+  {
+    "company_id": "9c8d922b-85df-4169-a4a0-68644f426ad1",
+    "company_name": "Divi's Laboratories Limited",
+    "rag_chunks": 32
+  },
+  {
+    "company_id": "b73a08df-0c41-4fe6-96b2-e1722e278ffc",
+    "company_name": "Gufic Biosciences Limited",
+    "rag_chunks": 31
+  },
+  {
+    "company_id": "097938ed-3f15-4dab-bbef-3c10be51273c",
+    "company_name": "SMS Pharmaceuticals Ltd.",
+    "rag_chunks": 30
+  },
+  {
+    "company_id": "01e68413-86b0-4067-9d56-097c42c5634a",
+    "company_name": "Kwality Pharmaceuticals Limited",
+    "rag_chunks": 28
+  },
+  {
+    "company_id": "71282e9c-b03f-4eea-aeb6-dc334610b095",
+    "company_name": "Jupiter Life Line Hospitals Limited",
+    "rag_chunks": 26
+  },
+  {
+    "company_id": "250321fa-1f70-4286-bbd3-da33ddd3b450",
+    "company_name": "Gujarat Themis Biosyn Limited",
+    "rag_chunks": 25
+  },
+  {
+    "company_id": "517e43bd-57c5-466d-96a2-c193f61fe18e",
+    "company_name": "Advanced Enzyme Technologies Limited",
+    "rag_chunks": 22
+  },
+  {
+    "company_id": "afd045b9-ba65-40a2-98ab-531d44e6f2ac",
+    "company_name": "Suven Life Sciences Limited",
+    "rag_chunks": 22
+  },
+  {
+    "company_id": "390e3dfa-d54e-4904-af79-5eb84be122c7",
+    "company_name": "Wockhardt Limited",
+    "rag_chunks": 19
+  },
+  {
+    "company_id": "593cd5c9-a636-41af-a81b-172473034bc0",
+    "company_name": "Windlas Biotech Limited",
+    "rag_chunks": 15
+  },
+  {
+    "company_id": "255d2252-3221-4b6a-8ea1-6c74281551ec",
+    "company_name": "Anuh Pharma Limited",
+    "rag_chunks": 13
+  },
+  {
+    "company_id": "a06c9882-f1b2-41ee-ad7a-05e8677c0bbb",
+    "company_name": "Fredun Pharmaceuticals Limited",
+    "rag_chunks": 12
+  },
+  {
+    "company_id": "14ca4eca-3247-4927-af20-ca12e6a599ae",
+    "company_name": "Biocon Limited",
+    "rag_chunks": 7
+  },
+  {
+    "company_id": "ec075326-f242-4634-b242-778f4dff085e",
+    "company_name": "Manipal Health Enterprises Ltd.",
+    "rag_chunks": 3
+  }
+]
