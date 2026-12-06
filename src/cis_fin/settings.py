@@ -2,7 +2,7 @@
 
 import os
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from typing import Mapping, Optional, Tuple
 
 
@@ -24,6 +24,12 @@ class Settings:
     ollama_embedding_model: str
     qdrant_collection: str
     qdrant_embedding_version: str
+    # TypeSafe Jev (optional; used only by the Jev comparison experiment).
+    # repr=False keeps the key out of logs, tracebacks and printed settings.
+    typesafe_api_key: Optional[str] = field(default=None, repr=False)
+    typesafe_base_url: str = "https://api.typesafe.ai"
+    jev_model: str = "jev-1.14.0"
+    jev_timeout_seconds: float = 120.0
 
     @classmethod
     def from_env(cls, environ: Optional[Mapping[str, str]] = None) -> "Settings":
@@ -52,6 +58,15 @@ class Settings:
         qdrant_collection = configured("QDRANT_COLLECTION") or "cis_fin_chunks_nomic_v1"
         if not re.fullmatch(r"[A-Za-z0-9_-]{1,128}", qdrant_collection):
             raise ValueError("QDRANT_COLLECTION may contain only letters, numbers, underscores, and hyphens.")
+        typesafe_base_url = (configured("TYPESAFE_BASE_URL") or "https://api.typesafe.ai").rstrip("/")
+        if not typesafe_base_url.startswith("https://"):
+            raise ValueError("TYPESAFE_BASE_URL must use HTTPS.")
+        try:
+            jev_timeout_seconds = float(configured("JEV_TIMEOUT_SECONDS") or "120")
+        except ValueError as exc:
+            raise ValueError("JEV_TIMEOUT_SECONDS must be a number of seconds.") from exc
+        if not 1 <= jev_timeout_seconds <= 600:
+            raise ValueError("JEV_TIMEOUT_SECONDS must be between 1 and 600.")
 
         return cls(
             database_url=configured("DATABASE_URL"),
@@ -70,12 +85,17 @@ class Settings:
             ollama_embedding_model=configured("OLLAMA_EMBEDDING_MODEL") or "nomic-embed-text:latest",
             qdrant_collection=qdrant_collection,
             qdrant_embedding_version=configured("QDRANT_EMBEDDING_VERSION") or "nomic-embed-text-v1",
+            typesafe_api_key=configured("TYPESAFE_API_KEY"),
+            typesafe_base_url=typesafe_base_url,
+            jev_model=configured("JEV_MODEL") or "jev-1.14.0",
+            jev_timeout_seconds=jev_timeout_seconds,
         )
 
     def missing_for(self, service: str) -> Tuple[str, ...]:
         required = {
             "database": (("DATABASE_URL", self.database_url),),
             "qdrant": (("QDRANT_URL", self.qdrant_url),),
+            "jev": (("TYPESAFE_API_KEY", self.typesafe_api_key),),
             "storage": (
                 ("S3_BUCKET", self.s3_bucket),
                 ("S3_ACCESS_KEY_ID", self.s3_access_key_id),
