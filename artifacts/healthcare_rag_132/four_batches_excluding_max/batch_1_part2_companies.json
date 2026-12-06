@@ -1,0 +1,57 @@
+[
+  {
+    "company_id": "8ff22379-6306-464a-bece-8ac2fd546035",
+    "company_name": "HealthCare Global Enterprises Limited",
+    "rag_chunks": 96
+  },
+  {
+    "company_id": "65997b70-e66f-4a15-a47c-6bd10445ad28",
+    "company_name": "IOL Chemicals and Pharmaceuticals Limited",
+    "rag_chunks": 72
+  },
+  {
+    "company_id": "9f058cfa-ce35-4aad-a816-a8dafad385b5",
+    "company_name": "Lupin Limited",
+    "rag_chunks": 59
+  },
+  {
+    "company_id": "c878b985-c030-4da5-9ee3-104248d2bb6e",
+    "company_name": "Sai Life Sciences Ltd",
+    "rag_chunks": 50
+  },
+  {
+    "company_id": "1b263457-0c44-43be-be3e-e4186d016499",
+    "company_name": "Aarti Pharmalabs Limited",
+    "rag_chunks": 43
+  },
+  {
+    "company_id": "9738dbc9-03f0-4705-8504-8d9ce27d3ae2",
+    "company_name": "INNOVA CAPTAB LIMITED",
+    "rag_chunks": 37
+  },
+  {
+    "company_id": "9ddba6ec-b428-4a74-b0d8-bba015a4dbc0",
+    "company_name": "Kopran Limited",
+    "rag_chunks": 32
+  },
+  {
+    "company_id": "2925d629-df52-46c4-bde6-c71630dafc29",
+    "company_name": "IPCA Laboratories Limited",
+    "rag_chunks": 29
+  },
+  {
+    "company_id": "7b740614-a53a-4386-99da-45e2535f1c33",
+    "company_name": "Bliss GVS Pharma Limited",
+    "rag_chunks": 25
+  },
+  {
+    "company_id": "ea07b7b7-a8f2-41c0-b459-9d64e413ab1c",
+    "company_name": "Shukra Pharmaceuticals Limited",
+    "rag_chunks": 19
+  },
+  {
+    "company_id": "bf7c9864-ae08-4156-b479-5c89a59c518e",
+    "company_name": "Kilitch Drugs (India) Limited",
+    "rag_chunks": 8
+  }
+]

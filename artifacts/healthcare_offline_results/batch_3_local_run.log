@@ -1,0 +1,1228 @@
+START BATCH 3 [1/33] 19:39:03: Indegene Limited
+Expanded RAG candidates: 111/351
+Indegene Limited: 111 chunks; strict + lenient; model=qwen3.5:9b
+[1/111] chunks reviewed; initiatives=0
+[2/111] chunks reviewed; initiatives=0
+[3/111] chunks reviewed; initiatives=2
+[4/111] chunks reviewed; initiatives=6
+[5/111] chunks reviewed; initiatives=7
+[6/111] chunks reviewed; initiatives=7
+[7/111] chunks reviewed; initiatives=7
+[8/111] chunks reviewed; initiatives=7
+[9/111] chunks reviewed; initiatives=7
+[10/111] chunks reviewed; initiatives=11
+[11/111] chunks reviewed; initiatives=11
+[12/111] chunks reviewed; initiatives=11
+[13/111] chunks reviewed; initiatives=11
+[14/111] chunks reviewed; initiatives=13
+[15/111] chunks reviewed; initiatives=13
+[16/111] chunks reviewed; initiatives=19
+[17/111] chunks reviewed; initiatives=23
+[18/111] chunks reviewed; initiatives=30
+[19/111] chunks reviewed; initiatives=38
+[20/111] chunks reviewed; initiatives=42
+[21/111] chunks reviewed; initiatives=42
+[22/111] chunks reviewed; initiatives=42
+[23/111] chunks reviewed; initiatives=42
+[24/111] chunks reviewed; initiatives=42
+[25/111] chunks reviewed; initiatives=42
+[26/111] chunks reviewed; initiatives=42
+[27/111] chunks reviewed; initiatives=42
+[28/111] chunks reviewed; initiatives=42
+[29/111] chunks reviewed; initiatives=42
+[30/111] chunks reviewed; initiatives=42
+[31/111] chunks reviewed; initiatives=42
+[32/111] chunks reviewed; initiatives=42
+[33/111] chunks reviewed; initiatives=42
+[34/111] chunks reviewed; initiatives=42
+[35/111] chunks reviewed; initiatives=42
+[36/111] chunks reviewed; initiatives=46
+[37/111] chunks reviewed; initiatives=50
+[38/111] chunks reviewed; initiatives=50
+[39/111] chunks reviewed; initiatives=50
+[40/111] chunks reviewed; initiatives=50
+[41/111] chunks reviewed; initiatives=50
+[42/111] chunks reviewed; initiatives=50
+[43/111] chunks reviewed; initiatives=56
+[44/111] chunks reviewed; initiatives=56
+[45/111] chunks reviewed; initiatives=56
+[46/111] chunks reviewed; initiatives=56
+[47/111] chunks reviewed; initiatives=56
+[48/111] chunks reviewed; initiatives=56
+[49/111] chunks reviewed; initiatives=56
+[50/111] chunks reviewed; initiatives=56
+[51/111] chunks reviewed; initiatives=56
+[52/111] chunks reviewed; initiatives=56
+[53/111] chunks reviewed; initiatives=56
+[54/111] chunks reviewed; initiatives=56
+[55/111] chunks reviewed; initiatives=56
+[56/111] chunks reviewed; initiatives=56
+[57/111] chunks reviewed; initiatives=56
+[58/111] chunks reviewed; initiatives=56
+[59/111] chunks reviewed; initiatives=56
+[60/111] chunks reviewed; initiatives=56
+[61/111] chunks reviewed; initiatives=56
+[62/111] chunks reviewed; initiatives=56
+[63/111] chunks reviewed; initiatives=56
+[64/111] chunks reviewed; initiatives=56
+[65/111] chunks reviewed; initiatives=56
+[66/111] chunks reviewed; initiatives=56
+[67/111] chunks reviewed; initiatives=56
+[68/111] chunks reviewed; initiatives=56
+[69/111] chunks reviewed; initiatives=56
+[70/111] chunks reviewed; initiatives=56
+[71/111] chunks reviewed; initiatives=56
+[72/111] chunks reviewed; initiatives=56
+[73/111] chunks reviewed; initiatives=56
+[74/111] chunks reviewed; initiatives=56
+[75/111] chunks reviewed; initiatives=56
+[76/111] chunks reviewed; initiatives=56
+[77/111] chunks reviewed; initiatives=56
+[78/111] chunks reviewed; initiatives=56
+[79/111] chunks reviewed; initiatives=56
+[80/111] chunks reviewed; initiatives=56
+[81/111] chunks reviewed; initiatives=56
+[82/111] chunks reviewed; initiatives=56
+[83/111] chunks reviewed; initiatives=56
+[84/111] chunks reviewed; initiatives=56
+[85/111] chunks reviewed; initiatives=56
+[86/111] chunks reviewed; initiatives=56
+[87/111] chunks reviewed; initiatives=56
+[88/111] chunks reviewed; initiatives=56
+[89/111] chunks reviewed; initiatives=56
+[90/111] chunks reviewed; initiatives=56
+[91/111] chunks reviewed; initiatives=56
+[92/111] chunks reviewed; initiatives=56
+[93/111] chunks reviewed; initiatives=56
+[94/111] chunks reviewed; initiatives=56
+[95/111] chunks reviewed; initiatives=56
+[96/111] chunks reviewed; initiatives=56
+[97/111] chunks reviewed; initiatives=56
+[98/111] chunks reviewed; initiatives=56
+[99/111] chunks reviewed; initiatives=56
+[100/111] chunks reviewed; initiatives=56
+[101/111] chunks reviewed; initiatives=56
+[102/111] chunks reviewed; initiatives=56
+[103/111] chunks reviewed; initiatives=56
+[104/111] chunks reviewed; initiatives=56
+[105/111] chunks reviewed; initiatives=56
+[106/111] chunks reviewed; initiatives=56
+[107/111] chunks reviewed; initiatives=56
+[108/111] chunks reviewed; initiatives=57
+[109/111] chunks reviewed; initiatives=57
+[110/111] chunks reviewed; initiatives=57
+[111/111] chunks reviewed; initiatives=57
+Saved /home/ashok/Desktop/cis-fin/artifacts/healthcare_offline_results/indegene_limited_ai_initiatives.xlsx (34 merged topics)
+DONE  BATCH 3 [1/33] 23:58:32: Indegene Limited
+START BATCH 3 [2/33] 23:58:32: Aurobindo Pharma Limited
+Expanded RAG candidates: 108/380
+Aurobindo Pharma Limited: 108 chunks; strict + lenient; model=qwen3.5:9b
+[1/108] chunks reviewed; initiatives=0
+[2/108] chunks reviewed; initiatives=0
+[3/108] chunks reviewed; initiatives=0
+[4/108] chunks reviewed; initiatives=0
+[5/108] chunks reviewed; initiatives=0
+[6/108] chunks reviewed; initiatives=0
+[7/108] chunks reviewed; initiatives=0
+[8/108] chunks reviewed; initiatives=0
+[9/108] chunks reviewed; initiatives=0
+[10/108] chunks reviewed; initiatives=0
+[11/108] chunks reviewed; initiatives=0
+[12/108] chunks reviewed; initiatives=0
+[13/108] chunks reviewed; initiatives=0
+[14/108] chunks reviewed; initiatives=0
+[15/108] chunks reviewed; initiatives=0
+[16/108] chunks reviewed; initiatives=0
+[17/108] chunks reviewed; initiatives=0
+[18/108] chunks reviewed; initiatives=0
+[19/108] chunks reviewed; initiatives=0
+[20/108] chunks reviewed; initiatives=0
+[21/108] chunks reviewed; initiatives=0
+[22/108] chunks reviewed; initiatives=0
+[23/108] chunks reviewed; initiatives=0
+[24/108] chunks reviewed; initiatives=0
+[25/108] chunks reviewed; initiatives=0
+[26/108] chunks reviewed; initiatives=0
+[27/108] chunks reviewed; initiatives=0
+[28/108] chunks reviewed; initiatives=0
+[29/108] chunks reviewed; initiatives=0
+[30/108] chunks reviewed; initiatives=0
+[31/108] chunks reviewed; initiatives=0
+[32/108] chunks reviewed; initiatives=0
+[33/108] chunks reviewed; initiatives=2
+[34/108] chunks reviewed; initiatives=2
+[35/108] chunks reviewed; initiatives=2
+[36/108] chunks reviewed; initiatives=2
+[37/108] chunks reviewed; initiatives=2
+[38/108] chunks reviewed; initiatives=2
+[39/108] chunks reviewed; initiatives=2
+[40/108] chunks reviewed; initiatives=2
+[41/108] chunks reviewed; initiatives=2
+[42/108] chunks reviewed; initiatives=2
+[43/108] chunks reviewed; initiatives=2
+[44/108] chunks reviewed; initiatives=2
+[45/108] chunks reviewed; initiatives=2
+[46/108] chunks reviewed; initiatives=6
+[47/108] chunks reviewed; initiatives=6
+[48/108] chunks reviewed; initiatives=6
+[49/108] chunks reviewed; initiatives=7
+[50/108] chunks reviewed; initiatives=7
+[51/108] chunks reviewed; initiatives=8
+[52/108] chunks reviewed; initiatives=8
+[53/108] chunks reviewed; initiatives=8
+[54/108] chunks reviewed; initiatives=8
+[55/108] chunks reviewed; initiatives=8
+[56/108] chunks reviewed; initiatives=8
+[57/108] chunks reviewed; initiatives=8
+[58/108] chunks reviewed; initiatives=8
+[59/108] chunks reviewed; initiatives=10
+[60/108] chunks reviewed; initiatives=10
+[61/108] chunks reviewed; initiatives=10
+[62/108] chunks reviewed; initiatives=10
+[63/108] chunks reviewed; initiatives=10
+[64/108] chunks reviewed; initiatives=10
+[65/108] chunks reviewed; initiatives=10
+[66/108] chunks reviewed; initiatives=10
+[67/108] chunks reviewed; initiatives=10
+[68/108] chunks reviewed; initiatives=10
+[69/108] chunks reviewed; initiatives=10
+[70/108] chunks reviewed; initiatives=10
+[71/108] chunks reviewed; initiatives=10
+[72/108] chunks reviewed; initiatives=10
+[73/108] chunks reviewed; initiatives=10
+[74/108] chunks reviewed; initiatives=10
+[75/108] chunks reviewed; initiatives=10
+[76/108] chunks reviewed; initiatives=10
+[77/108] chunks reviewed; initiatives=10
+[78/108] chunks reviewed; initiatives=10
+[79/108] chunks reviewed; initiatives=10
+[80/108] chunks reviewed; initiatives=10
+[81/108] chunks reviewed; initiatives=10
+[82/108] chunks reviewed; initiatives=10
+[83/108] chunks reviewed; initiatives=10
+[84/108] chunks reviewed; initiatives=10
+[85/108] chunks reviewed; initiatives=10
+[86/108] chunks reviewed; initiatives=10
+[87/108] chunks reviewed; initiatives=10
+[88/108] chunks reviewed; initiatives=10
+[89/108] chunks reviewed; initiatives=10
+[90/108] chunks reviewed; initiatives=10
+[91/108] chunks reviewed; initiatives=10
+[92/108] chunks reviewed; initiatives=10
+[93/108] chunks reviewed; initiatives=10
+[94/108] chunks reviewed; initiatives=10
+[95/108] chunks reviewed; initiatives=10
+[96/108] chunks reviewed; initiatives=10
+[97/108] chunks reviewed; initiatives=10
+[98/108] chunks reviewed; initiatives=10
+[99/108] chunks reviewed; initiatives=10
+[100/108] chunks reviewed; initiatives=10
+[101/108] chunks reviewed; initiatives=10
+[102/108] chunks reviewed; initiatives=10
+[103/108] chunks reviewed; initiatives=10
+[104/108] chunks reviewed; initiatives=10
+[105/108] chunks reviewed; initiatives=10
+[106/108] chunks reviewed; initiatives=10
+[107/108] chunks reviewed; initiatives=10
+[108/108] chunks reviewed; initiatives=10
+Saved /home/ashok/Desktop/cis-fin/artifacts/healthcare_offline_results/aurobindo_pharma_limited_ai_initiatives.xlsx (8 merged topics)
+DONE  BATCH 3 [2/33] 02:39:03: Aurobindo Pharma Limited
+START BATCH 3 [3/33] 02:39:03: Cohance
+Expanded RAG candidates: 84/289
+Cohance: 84 chunks; strict + lenient; model=qwen3.5:9b
+[1/84] chunks reviewed; initiatives=0
+[2/84] chunks reviewed; initiatives=0
+[3/84] chunks reviewed; initiatives=0
+[4/84] chunks reviewed; initiatives=0
+[5/84] chunks reviewed; initiatives=0
+[6/84] chunks reviewed; initiatives=0
+[7/84] chunks reviewed; initiatives=0
+[8/84] chunks reviewed; initiatives=0
+[9/84] chunks reviewed; initiatives=0
+[10/84] chunks reviewed; initiatives=0
+[11/84] chunks reviewed; initiatives=0
+[12/84] chunks reviewed; initiatives=0
+[13/84] chunks reviewed; initiatives=0
+[14/84] chunks reviewed; initiatives=0
+[15/84] chunks reviewed; initiatives=0
+[16/84] chunks reviewed; initiatives=0
+[17/84] chunks reviewed; initiatives=0
+[18/84] chunks reviewed; initiatives=0
+[19/84] chunks reviewed; initiatives=0
+[20/84] chunks reviewed; initiatives=0
+[21/84] chunks reviewed; initiatives=0
+[22/84] chunks reviewed; initiatives=0
+[23/84] chunks reviewed; initiatives=0
+[24/84] chunks reviewed; initiatives=0
+[25/84] chunks reviewed; initiatives=0
+[26/84] chunks reviewed; initiatives=0
+[27/84] chunks reviewed; initiatives=0
+[28/84] chunks reviewed; initiatives=0
+[29/84] chunks reviewed; initiatives=0
+[30/84] chunks reviewed; initiatives=0
+[31/84] chunks reviewed; initiatives=0
+[32/84] chunks reviewed; initiatives=0
+[33/84] chunks reviewed; initiatives=0
+[34/84] chunks reviewed; initiatives=0
+[35/84] chunks reviewed; initiatives=0
+[36/84] chunks reviewed; initiatives=0
+[37/84] chunks reviewed; initiatives=0
+[38/84] chunks reviewed; initiatives=0
+[39/84] chunks reviewed; initiatives=0
+[40/84] chunks reviewed; initiatives=0
+[41/84] chunks reviewed; initiatives=0
+[42/84] chunks reviewed; initiatives=0
+[43/84] chunks reviewed; initiatives=0
+[44/84] chunks reviewed; initiatives=0
+[45/84] chunks reviewed; initiatives=0
+[46/84] chunks reviewed; initiatives=0
+[47/84] chunks reviewed; initiatives=0
+[48/84] chunks reviewed; initiatives=0
+[49/84] chunks reviewed; initiatives=0
+[50/84] chunks reviewed; initiatives=0
+[51/84] chunks reviewed; initiatives=0
+[52/84] chunks reviewed; initiatives=0
+[53/84] chunks reviewed; initiatives=0
+[54/84] chunks reviewed; initiatives=0
+[55/84] chunks reviewed; initiatives=0
+[56/84] chunks reviewed; initiatives=0
+[57/84] chunks reviewed; initiatives=0
+[58/84] chunks reviewed; initiatives=0
+[59/84] chunks reviewed; initiatives=0
+[60/84] chunks reviewed; initiatives=0
+[61/84] chunks reviewed; initiatives=0
+[62/84] chunks reviewed; initiatives=0
+[63/84] chunks reviewed; initiatives=0
+[64/84] chunks reviewed; initiatives=0
+[65/84] chunks reviewed; initiatives=0
+[66/84] chunks reviewed; initiatives=0
+[67/84] chunks reviewed; initiatives=0
+[68/84] chunks reviewed; initiatives=0
+[69/84] chunks reviewed; initiatives=0
+[70/84] chunks reviewed; initiatives=0
+[71/84] chunks reviewed; initiatives=0
+[72/84] chunks reviewed; initiatives=0
+[73/84] chunks reviewed; initiatives=0
+[74/84] chunks reviewed; initiatives=0
+[75/84] chunks reviewed; initiatives=0
+[76/84] chunks reviewed; initiatives=0
+[77/84] chunks reviewed; initiatives=0
+[78/84] chunks reviewed; initiatives=0
+[79/84] chunks reviewed; initiatives=0
+[80/84] chunks reviewed; initiatives=0
+[81/84] chunks reviewed; initiatives=0
+[82/84] chunks reviewed; initiatives=0
+[83/84] chunks reviewed; initiatives=0
+[84/84] chunks reviewed; initiatives=0
+Saved /home/ashok/Desktop/cis-fin/artifacts/healthcare_offline_results/cohance_ai_initiatives.xlsx (0 merged topics)
+DONE  BATCH 3 [3/33] 04:29:30: Cohance
+START BATCH 3 [4/33] 04:29:30: Alembic Limited
+Expanded RAG candidates: 76/218
+Alembic Limited: 76 chunks; strict + lenient; model=qwen3.5:9b
+[1/76] chunks reviewed; initiatives=0
+[2/76] chunks reviewed; initiatives=0
+[3/76] chunks reviewed; initiatives=0
+[4/76] chunks reviewed; initiatives=0
+[5/76] chunks reviewed; initiatives=0
+[6/76] chunks reviewed; initiatives=0
+[7/76] chunks reviewed; initiatives=0
+[8/76] chunks reviewed; initiatives=0
+[9/76] chunks reviewed; initiatives=0
+[10/76] chunks reviewed; initiatives=0
+[11/76] chunks reviewed; initiatives=0
+[12/76] chunks reviewed; initiatives=0
+[13/76] chunks reviewed; initiatives=0
+[14/76] chunks reviewed; initiatives=0
+[15/76] chunks reviewed; initiatives=0
+[16/76] chunks reviewed; initiatives=0
+[17/76] chunks reviewed; initiatives=0
+[18/76] chunks reviewed; initiatives=0
+[19/76] chunks reviewed; initiatives=0
+[20/76] chunks reviewed; initiatives=0
+[21/76] chunks reviewed; initiatives=0
+[22/76] chunks reviewed; initiatives=0
+[23/76] chunks reviewed; initiatives=0
+[24/76] chunks reviewed; initiatives=0
+[25/76] chunks reviewed; initiatives=0
+[26/76] chunks reviewed; initiatives=0
+[27/76] chunks reviewed; initiatives=0
+[28/76] chunks reviewed; initiatives=0
+[29/76] chunks reviewed; initiatives=0
+[30/76] chunks reviewed; initiatives=0
+[31/76] chunks reviewed; initiatives=0
+[32/76] chunks reviewed; initiatives=0
+[33/76] chunks reviewed; initiatives=0
+[34/76] chunks reviewed; initiatives=0
+[35/76] chunks reviewed; initiatives=0
+[36/76] chunks reviewed; initiatives=0
+[37/76] chunks reviewed; initiatives=7
+[38/76] chunks reviewed; initiatives=11
+[39/76] chunks reviewed; initiatives=11
+[40/76] chunks reviewed; initiatives=11
+[41/76] chunks reviewed; initiatives=15
+[42/76] chunks reviewed; initiatives=15
+[43/76] chunks reviewed; initiatives=15
+[44/76] chunks reviewed; initiatives=15
+[45/76] chunks reviewed; initiatives=15
+[46/76] chunks reviewed; initiatives=15
+[47/76] chunks reviewed; initiatives=15
+[48/76] chunks reviewed; initiatives=15
+[49/76] chunks reviewed; initiatives=15
+[50/76] chunks reviewed; initiatives=15
+[51/76] chunks reviewed; initiatives=15
+[52/76] chunks reviewed; initiatives=15
+[53/76] chunks reviewed; initiatives=15
+[54/76] chunks reviewed; initiatives=15
+[55/76] chunks reviewed; initiatives=15
+[56/76] chunks reviewed; initiatives=15
+[57/76] chunks reviewed; initiatives=15
+[58/76] chunks reviewed; initiatives=15
+[59/76] chunks reviewed; initiatives=15
+[60/76] chunks reviewed; initiatives=15
+[61/76] chunks reviewed; initiatives=15
+[62/76] chunks reviewed; initiatives=15
+[63/76] chunks reviewed; initiatives=15
+[64/76] chunks reviewed; initiatives=15
+[65/76] chunks reviewed; initiatives=15
+[66/76] chunks reviewed; initiatives=15
+[67/76] chunks reviewed; initiatives=15
+[68/76] chunks reviewed; initiatives=15
+[69/76] chunks reviewed; initiatives=15
+[70/76] chunks reviewed; initiatives=15
+[71/76] chunks reviewed; initiatives=15
+[72/76] chunks reviewed; initiatives=15
+[73/76] chunks reviewed; initiatives=15
+[74/76] chunks reviewed; initiatives=15
+[75/76] chunks reviewed; initiatives=15
+[76/76] chunks reviewed; initiatives=15
+Saved /home/ashok/Desktop/cis-fin/artifacts/healthcare_offline_results/alembic_limited_ai_initiatives.xlsx (5 merged topics)
+DONE  BATCH 3 [4/33] 06:33:44: Alembic Limited
+START BATCH 3 [5/33] 06:33:44: Metropolis Healthcare Limited
+Expanded RAG candidates: 74/219
+Metropolis Healthcare Limited: 74 chunks; strict + lenient; model=qwen3.5:9b
+[1/74] chunks reviewed; initiatives=0
+[2/74] chunks reviewed; initiatives=0
+[3/74] chunks reviewed; initiatives=0
+[4/74] chunks reviewed; initiatives=0
+[5/74] chunks reviewed; initiatives=0
+[6/74] chunks reviewed; initiatives=0
+[7/74] chunks reviewed; initiatives=0
+[8/74] chunks reviewed; initiatives=0
+[9/74] chunks reviewed; initiatives=0
+[10/74] chunks reviewed; initiatives=0
+[11/74] chunks reviewed; initiatives=0
+[12/74] chunks reviewed; initiatives=4
+[13/74] chunks reviewed; initiatives=4
+[14/74] chunks reviewed; initiatives=8
+[15/74] chunks reviewed; initiatives=11
+[16/74] chunks reviewed; initiatives=12
+[17/74] chunks reviewed; initiatives=14
+[18/74] chunks reviewed; initiatives=14
+[19/74] chunks reviewed; initiatives=14
+[20/74] chunks reviewed; initiatives=14
+[21/74] chunks reviewed; initiatives=14
+[22/74] chunks reviewed; initiatives=14
+[23/74] chunks reviewed; initiatives=14
+[24/74] chunks reviewed; initiatives=22
+[25/74] chunks reviewed; initiatives=24
+[26/74] chunks reviewed; initiatives=24
+[27/74] chunks reviewed; initiatives=24
+[28/74] chunks reviewed; initiatives=24
+[29/74] chunks reviewed; initiatives=24
+[30/74] chunks reviewed; initiatives=24
+[31/74] chunks reviewed; initiatives=24
+[32/74] chunks reviewed; initiatives=24
+[33/74] chunks reviewed; initiatives=24
+[34/74] chunks reviewed; initiatives=24
+[35/74] chunks reviewed; initiatives=24
+[36/74] chunks reviewed; initiatives=24
+[37/74] chunks reviewed; initiatives=24
+[38/74] chunks reviewed; initiatives=24
+[39/74] chunks reviewed; initiatives=24
+[40/74] chunks reviewed; initiatives=24
+[41/74] chunks reviewed; initiatives=24
+[42/74] chunks reviewed; initiatives=24
+[43/74] chunks reviewed; initiatives=24
+[44/74] chunks reviewed; initiatives=25
+[45/74] chunks reviewed; initiatives=26
+[46/74] chunks reviewed; initiatives=28
+[47/74] chunks reviewed; initiatives=28
+[48/74] chunks reviewed; initiatives=28
+[49/74] chunks reviewed; initiatives=28
+[50/74] chunks reviewed; initiatives=28
+[51/74] chunks reviewed; initiatives=28
+[52/74] chunks reviewed; initiatives=28
+[53/74] chunks reviewed; initiatives=28
+[54/74] chunks reviewed; initiatives=34
+[55/74] chunks reviewed; initiatives=34
+[56/74] chunks reviewed; initiatives=34
+[57/74] chunks reviewed; initiatives=34
+[58/74] chunks reviewed; initiatives=34
+[59/74] chunks reviewed; initiatives=34
+[60/74] chunks reviewed; initiatives=34
+[61/74] chunks reviewed; initiatives=34
+[62/74] chunks reviewed; initiatives=34
+[63/74] chunks reviewed; initiatives=34
+[64/74] chunks reviewed; initiatives=34
+[65/74] chunks reviewed; initiatives=34
+[66/74] chunks reviewed; initiatives=34
+[67/74] chunks reviewed; initiatives=34
+[68/74] chunks reviewed; initiatives=34
+[69/74] chunks reviewed; initiatives=34
+[70/74] chunks reviewed; initiatives=34
+[71/74] chunks reviewed; initiatives=34
+[72/74] chunks reviewed; initiatives=34
+[73/74] chunks reviewed; initiatives=34
+[74/74] chunks reviewed; initiatives=34
+Traceback (most recent call last):
+  File "/home/ashok/Desktop/cis-fin/scripts/run_company_ai_initiatives_workflow.py", line 192, in <module>
+    if __name__=='__main__': main()
+                             ~~~~^^
+  File "/home/ashok/Desktop/cis-fin/scripts/run_company_ai_initiatives_workflow.py", line 153, in main
+    stage1.append([args.company_name,settings.ollama_model,x['mode'],x['chunk_id'],f"{x['page_start']}-{x['page_end']}",x['chunk_index'],x.get('topic'),x.get('initiative'),x.get('activity'),x.get('stage'),x.get('score'),x.get('confidence'),x.get('evidence_quote'),x.get('rationale'),x.get('elapsed_seconds'),' '+x['chunk_text']])
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ashok/Desktop/cis-fin/.venv/lib/python3.13/site-packages/openpyxl/worksheet/worksheet.py", line 673, in append
+    cell = Cell(self, row=row_idx, column=col_idx, value=content)
+  File "/home/ashok/Desktop/cis-fin/.venv/lib/python3.13/site-packages/openpyxl/cell/cell.py", line 119, in __init__
+    self.value = value
+    ^^^^^^^^^^
+  File "/home/ashok/Desktop/cis-fin/.venv/lib/python3.13/site-packages/openpyxl/cell/cell.py", line 218, in value
+    self._bind_value(value)
+    ~~~~~~~~~~~~~~~~^^^^^^^
+  File "/home/ashok/Desktop/cis-fin/.venv/lib/python3.13/site-packages/openpyxl/cell/cell.py", line 197, in _bind_value
+    value = self.check_string(value)
+  File "/home/ashok/Desktop/cis-fin/.venv/lib/python3.13/site-packages/openpyxl/cell/cell.py", line 165, in check_string
+    raise IllegalCharacterError(f"{value} cannot be used in worksheets.")
+openpyxl.utils.exceptions.IllegalCharacterError:  Supported by a trusted brand, strong scientific expertise, an extensive diagnostics network and a differentiated specialty diagnostics portfolio, Metropolis remains well positioned to capitalise on the long-term structural growth opportunities in the Indian diagnostics industry. The Company's continued focus on quality, innovation, operational excellence and disciplined expansion is expected to strengthen its leadership in high-value diagnostics and create sustainable long-term value for all stakeholders.
+KEY STRATEGIC PRIORITIES
+1. Expand Market Leadership through Network & Profitable Growth
+Scale the business through disciplined network expansion, deeper penetration into Tier II, III and IV markets, and continued strengthening of the hub-and-spoke model. The Company will focus on improving asset utilisation, accelerating organic growth, integrating acquisitions, and expanding specialty diagnostics and preventive healthcare to deliver sustainable, profitable growth and long-term shareholder value.
+2. Lead the Future of Diagnostics through Technology & Digital Innovation
+Accelerate digital transformation by leveraging Artificial Intelligence, automation, advanced analytics and connected digital platforms to enhance diagnostic accuracy, improve operational productivity and deliver a seamless omnichannel experience. Technology will continue to serve as a strategic growth engine, enabling scalability, efficiency and superior customer engagement.
+3. Differentiate through Science, Innovation & Clinical Excellence
+Strengthen leadership in specialised diagnostics by expanding genomics, molecular diagnostics, precision medicine and high-end pathology capabilities. Continued investment in scientific innovation, quality systems, clinician engagement and advanced laboratory technologies will reinforce Metropolis' position as India's most trusted scienceled diagnostics company.
+4. Build a Trusted Consumer-Centric Healthcare Ecosystem cannot be used in worksheets.
+FAILED BATCH 3 [5/33] 08:35:22: Metropolis Healthcare Limited (continuing)
+START BATCH 3 [6/33] 08:35:22: STRIDES PHARMA SCIENCE LIMITED
+Expanded RAG candidates: 69/228
+STRIDES PHARMA SCIENCE LIMITED: 69 chunks; strict + lenient; model=qwen3.5:9b
+[1/69] chunks reviewed; initiatives=0
+[2/69] chunks reviewed; initiatives=0
+[3/69] chunks reviewed; initiatives=0
+[4/69] chunks reviewed; initiatives=0
+[5/69] chunks reviewed; initiatives=0
+[6/69] chunks reviewed; initiatives=0
+[7/69] chunks reviewed; initiatives=0
+[8/69] chunks reviewed; initiatives=0
+[9/69] chunks reviewed; initiatives=0
+[10/69] chunks reviewed; initiatives=7
+[11/69] chunks reviewed; initiatives=8
+[12/69] chunks reviewed; initiatives=8
+[13/69] chunks reviewed; initiatives=8
+[14/69] chunks reviewed; initiatives=8
+[15/69] chunks reviewed; initiatives=8
+[16/69] chunks reviewed; initiatives=10
+[17/69] chunks reviewed; initiatives=10
+[18/69] chunks reviewed; initiatives=10
+[19/69] chunks reviewed; initiatives=10
+[20/69] chunks reviewed; initiatives=14
+[21/69] chunks reviewed; initiatives=14
+[22/69] chunks reviewed; initiatives=15
+[23/69] chunks reviewed; initiatives=15
+[24/69] chunks reviewed; initiatives=15
+[25/69] chunks reviewed; initiatives=15
+[26/69] chunks reviewed; initiatives=15
+[27/69] chunks reviewed; initiatives=15
+[28/69] chunks reviewed; initiatives=15
+[29/69] chunks reviewed; initiatives=15
+[30/69] chunks reviewed; initiatives=15
+[31/69] chunks reviewed; initiatives=15
+[32/69] chunks reviewed; initiatives=15
+[33/69] chunks reviewed; initiatives=15
+[34/69] chunks reviewed; initiatives=17
+[35/69] chunks reviewed; initiatives=17
+[36/69] chunks reviewed; initiatives=17
+[37/69] chunks reviewed; initiatives=17
+[38/69] chunks reviewed; initiatives=17
+[39/69] chunks reviewed; initiatives=17
+[40/69] chunks reviewed; initiatives=17
+[41/69] chunks reviewed; initiatives=17
+[42/69] chunks reviewed; initiatives=17
+[43/69] chunks reviewed; initiatives=17
+[44/69] chunks reviewed; initiatives=17
+[45/69] chunks reviewed; initiatives=17
+[46/69] chunks reviewed; initiatives=17
+[47/69] chunks reviewed; initiatives=17
+[48/69] chunks reviewed; initiatives=17
+[49/69] chunks reviewed; initiatives=17
+[50/69] chunks reviewed; initiatives=17
+[51/69] chunks reviewed; initiatives=17
+[52/69] chunks reviewed; initiatives=17
+[53/69] chunks reviewed; initiatives=17
+[54/69] chunks reviewed; initiatives=17
+[55/69] chunks reviewed; initiatives=17
+[56/69] chunks reviewed; initiatives=17
+[57/69] chunks reviewed; initiatives=17
+[58/69] chunks reviewed; initiatives=17
+[59/69] chunks reviewed; initiatives=17
+[60/69] chunks reviewed; initiatives=17
+[61/69] chunks reviewed; initiatives=17
+[62/69] chunks reviewed; initiatives=17
+[63/69] chunks reviewed; initiatives=17
+[64/69] chunks reviewed; initiatives=17
+[65/69] chunks reviewed; initiatives=17
+[66/69] chunks reviewed; initiatives=17
+[67/69] chunks reviewed; initiatives=17
+[68/69] chunks reviewed; initiatives=17
+[69/69] chunks reviewed; initiatives=17
+Saved /home/ashok/Desktop/cis-fin/artifacts/healthcare_offline_results/strides_pharma_science_limited_ai_initiatives.xlsx (11 merged topics)
+DONE  BATCH 3 [6/33] 10:28:00: STRIDES PHARMA SCIENCE LIMITED
+START BATCH 3 [7/33] 10:28:00: Narayana Hrudayalaya Ltd.
+Expanded RAG candidates: 63/250
+Narayana Hrudayalaya Ltd.: 63 chunks; strict + lenient; model=qwen3.5:9b
+[1/63] chunks reviewed; initiatives=0
+[2/63] chunks reviewed; initiatives=0
+[3/63] chunks reviewed; initiatives=0
+[4/63] chunks reviewed; initiatives=0
+[5/63] chunks reviewed; initiatives=0
+[6/63] chunks reviewed; initiatives=8
+[7/63] chunks reviewed; initiatives=8
+[8/63] chunks reviewed; initiatives=9
+[9/63] chunks reviewed; initiatives=9
+[10/63] chunks reviewed; initiatives=9
+[11/63] chunks reviewed; initiatives=9
+[12/63] chunks reviewed; initiatives=9
+[13/63] chunks reviewed; initiatives=9
+[14/63] chunks reviewed; initiatives=9
+[15/63] chunks reviewed; initiatives=9
+[16/63] chunks reviewed; initiatives=9
+[17/63] chunks reviewed; initiatives=9
+[18/63] chunks reviewed; initiatives=9
+[19/63] chunks reviewed; initiatives=9
+[20/63] chunks reviewed; initiatives=9
+[21/63] chunks reviewed; initiatives=9
+[22/63] chunks reviewed; initiatives=9
+[23/63] chunks reviewed; initiatives=9
+[24/63] chunks reviewed; initiatives=9
+[25/63] chunks reviewed; initiatives=9
+[26/63] chunks reviewed; initiatives=9
+[27/63] chunks reviewed; initiatives=9
+[28/63] chunks reviewed; initiatives=9
+[29/63] chunks reviewed; initiatives=9
+[30/63] chunks reviewed; initiatives=9
+[31/63] chunks reviewed; initiatives=9
+[32/63] chunks reviewed; initiatives=11
+[33/63] chunks reviewed; initiatives=11
+[34/63] chunks reviewed; initiatives=12
+[35/63] chunks reviewed; initiatives=12
+[36/63] chunks reviewed; initiatives=12
+[37/63] chunks reviewed; initiatives=12
+[38/63] chunks reviewed; initiatives=12
+[39/63] chunks reviewed; initiatives=12
+[40/63] chunks reviewed; initiatives=12
+[41/63] chunks reviewed; initiatives=12
+[42/63] chunks reviewed; initiatives=12
+[43/63] chunks reviewed; initiatives=12
+[44/63] chunks reviewed; initiatives=14
+[45/63] chunks reviewed; initiatives=14
+[46/63] chunks reviewed; initiatives=19
+[47/63] chunks reviewed; initiatives=20
+[48/63] chunks reviewed; initiatives=20
+[49/63] chunks reviewed; initiatives=20
+[50/63] chunks reviewed; initiatives=20
+[51/63] chunks reviewed; initiatives=20
+[52/63] chunks reviewed; initiatives=20
+[53/63] chunks reviewed; initiatives=21
+[54/63] chunks reviewed; initiatives=21
+[55/63] chunks reviewed; initiatives=21
+[56/63] chunks reviewed; initiatives=21
+[57/63] chunks reviewed; initiatives=29
+[58/63] chunks reviewed; initiatives=29
+[59/63] chunks reviewed; initiatives=29
+[60/63] chunks reviewed; initiatives=29
+[61/63] chunks reviewed; initiatives=29
+[62/63] chunks reviewed; initiatives=29
+[63/63] chunks reviewed; initiatives=29
+Saved /home/ashok/Desktop/cis-fin/artifacts/healthcare_offline_results/narayana_hrudayalaya_ltd_ai_initiatives.xlsx (23 merged topics)
+DONE  BATCH 3 [7/33] 12:31:10: Narayana Hrudayalaya Ltd.
+START BATCH 3 [8/33] 12:31:10: Morepen Laboratories Limited
+Expanded RAG candidates: 62/318
+Morepen Laboratories Limited: 62 chunks; strict + lenient; model=qwen3.5:9b
+[1/62] chunks reviewed; initiatives=0
+[2/62] chunks reviewed; initiatives=0
+[3/62] chunks reviewed; initiatives=0
+[4/62] chunks reviewed; initiatives=0
+[5/62] chunks reviewed; initiatives=0
+[6/62] chunks reviewed; initiatives=0
+[7/62] chunks reviewed; initiatives=0
+[8/62] chunks reviewed; initiatives=0
+[9/62] chunks reviewed; initiatives=0
+[10/62] chunks reviewed; initiatives=0
+[11/62] chunks reviewed; initiatives=0
+[12/62] chunks reviewed; initiatives=0
+[13/62] chunks reviewed; initiatives=0
+[14/62] chunks reviewed; initiatives=0
+[15/62] chunks reviewed; initiatives=0
+[16/62] chunks reviewed; initiatives=0
+[17/62] chunks reviewed; initiatives=0
+[18/62] chunks reviewed; initiatives=0
+[19/62] chunks reviewed; initiatives=0
+[20/62] chunks reviewed; initiatives=0
+[21/62] chunks reviewed; initiatives=0
+[22/62] chunks reviewed; initiatives=0
+[23/62] chunks reviewed; initiatives=0
+[24/62] chunks reviewed; initiatives=0
+[25/62] chunks reviewed; initiatives=0
+[26/62] chunks reviewed; initiatives=0
+[27/62] chunks reviewed; initiatives=0
+[28/62] chunks reviewed; initiatives=0
+[29/62] chunks reviewed; initiatives=0
+[30/62] chunks reviewed; initiatives=0
+[31/62] chunks reviewed; initiatives=0
+[32/62] chunks reviewed; initiatives=0
+[33/62] chunks reviewed; initiatives=0
+[34/62] chunks reviewed; initiatives=0
+[35/62] chunks reviewed; initiatives=0
+[36/62] chunks reviewed; initiatives=0
+[37/62] chunks reviewed; initiatives=0
+[38/62] chunks reviewed; initiatives=0
+[39/62] chunks reviewed; initiatives=0
+[40/62] chunks reviewed; initiatives=0
+[41/62] chunks reviewed; initiatives=0
+[42/62] chunks reviewed; initiatives=0
+[43/62] chunks reviewed; initiatives=0
+[44/62] chunks reviewed; initiatives=0
+[45/62] chunks reviewed; initiatives=0
+[46/62] chunks reviewed; initiatives=0
+[47/62] chunks reviewed; initiatives=0
+[48/62] chunks reviewed; initiatives=0
+[49/62] chunks reviewed; initiatives=0
+[50/62] chunks reviewed; initiatives=0
+[51/62] chunks reviewed; initiatives=0
+[52/62] chunks reviewed; initiatives=0
+[53/62] chunks reviewed; initiatives=0
+[54/62] chunks reviewed; initiatives=0
+[55/62] chunks reviewed; initiatives=0
+[56/62] chunks reviewed; initiatives=0
+[57/62] chunks reviewed; initiatives=0
+[58/62] chunks reviewed; initiatives=0
+[59/62] chunks reviewed; initiatives=0
+[60/62] chunks reviewed; initiatives=0
+[61/62] chunks reviewed; initiatives=0
+[62/62] chunks reviewed; initiatives=0
+Saved /home/ashok/Desktop/cis-fin/artifacts/healthcare_offline_results/morepen_laboratories_limited_ai_initiatives.xlsx (0 merged topics)
+DONE  BATCH 3 [8/33] 13:58:51: Morepen Laboratories Limited
+START BATCH 3 [9/33] 13:58:51: PIRAMAL PHARMA LIMITED
+Expanded RAG candidates: 56/421
+PIRAMAL PHARMA LIMITED: 56 chunks; strict + lenient; model=qwen3.5:9b
+[1/56] chunks reviewed; initiatives=0
+[2/56] chunks reviewed; initiatives=0
+[3/56] chunks reviewed; initiatives=0
+[4/56] chunks reviewed; initiatives=0
+[5/56] chunks reviewed; initiatives=0
+[6/56] chunks reviewed; initiatives=0
+[7/56] chunks reviewed; initiatives=0
+[8/56] chunks reviewed; initiatives=0
+[9/56] chunks reviewed; initiatives=3
+[10/56] chunks reviewed; initiatives=3
+[11/56] chunks reviewed; initiatives=3
+[12/56] chunks reviewed; initiatives=3
+[13/56] chunks reviewed; initiatives=3
+[14/56] chunks reviewed; initiatives=3
+[15/56] chunks reviewed; initiatives=3
+[16/56] chunks reviewed; initiatives=3
+[17/56] chunks reviewed; initiatives=3
+[18/56] chunks reviewed; initiatives=3
+[19/56] chunks reviewed; initiatives=3
+[20/56] chunks reviewed; initiatives=3
+[21/56] chunks reviewed; initiatives=4
+[22/56] chunks reviewed; initiatives=4
+[23/56] chunks reviewed; initiatives=4
+[24/56] chunks reviewed; initiatives=4
+[25/56] chunks reviewed; initiatives=6
+[26/56] chunks reviewed; initiatives=6
+[27/56] chunks reviewed; initiatives=6
+[28/56] chunks reviewed; initiatives=9
+[29/56] chunks reviewed; initiatives=16
+[30/56] chunks reviewed; initiatives=16
+[31/56] chunks reviewed; initiatives=16
+[32/56] chunks reviewed; initiatives=16
+[33/56] chunks reviewed; initiatives=16
+[34/56] chunks reviewed; initiatives=17
+[35/56] chunks reviewed; initiatives=17
+[36/56] chunks reviewed; initiatives=17
+[37/56] chunks reviewed; initiatives=17
+[38/56] chunks reviewed; initiatives=17
+[39/56] chunks reviewed; initiatives=17
+[40/56] chunks reviewed; initiatives=17
+[41/56] chunks reviewed; initiatives=17
+[42/56] chunks reviewed; initiatives=17
+[43/56] chunks reviewed; initiatives=17
+[44/56] chunks reviewed; initiatives=17
+[45/56] chunks reviewed; initiatives=17
+[46/56] chunks reviewed; initiatives=17
+[47/56] chunks reviewed; initiatives=17
+[48/56] chunks reviewed; initiatives=17
+[49/56] chunks reviewed; initiatives=17
+[50/56] chunks reviewed; initiatives=17
+[51/56] chunks reviewed; initiatives=17
+[52/56] chunks reviewed; initiatives=17
+[53/56] chunks reviewed; initiatives=17
+[54/56] chunks reviewed; initiatives=17
+[55/56] chunks reviewed; initiatives=17
+[56/56] chunks reviewed; initiatives=17
+Traceback (most recent call last):
+  File "/home/ashok/Desktop/cis-fin/scripts/run_company_ai_initiatives_workflow.py", line 192, in <module>
+    if __name__=='__main__': main()
+                             ~~~~^^
+  File "/home/ashok/Desktop/cis-fin/scripts/run_company_ai_initiatives_workflow.py", line 153, in main
+    stage1.append([args.company_name,settings.ollama_model,x['mode'],x['chunk_id'],f"{x['page_start']}-{x['page_end']}",x['chunk_index'],x.get('topic'),x.get('initiative'),x.get('activity'),x.get('stage'),x.get('score'),x.get('confidence'),x.get('evidence_quote'),x.get('rationale'),x.get('elapsed_seconds'),' '+x['chunk_text']])
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ashok/Desktop/cis-fin/.venv/lib/python3.13/site-packages/openpyxl/worksheet/worksheet.py", line 673, in append
+    cell = Cell(self, row=row_idx, column=col_idx, value=content)
+  File "/home/ashok/Desktop/cis-fin/.venv/lib/python3.13/site-packages/openpyxl/cell/cell.py", line 119, in __init__
+    self.value = value
+    ^^^^^^^^^^
+  File "/home/ashok/Desktop/cis-fin/.venv/lib/python3.13/site-packages/openpyxl/cell/cell.py", line 218, in value
+    self._bind_value(value)
+    ~~~~~~~~~~~~~~~~^^^^^^^
+  File "/home/ashok/Desktop/cis-fin/.venv/lib/python3.13/site-packages/openpyxl/cell/cell.py", line 197, in _bind_value
+    value = self.check_string(value)
+  File "/home/ashok/Desktop/cis-fin/.venv/lib/python3.13/site-packages/openpyxl/cell/cell.py", line 165, in check_string
+    raise IllegalCharacterError(f"{value} cannot be used in worksheets.")
+openpyxl.utils.exceptions.IllegalCharacterError:  Global data security and compliance with various laws and regulations
+Role-based security access with audit trails
+Ability to work with shared service centers across the globe with secured access
+This transformation was delivered in a record six months, driven by strong participation from cross-functional teams across the globe. The consistent support and collaboration throughout all key phases- discovery, design, configuration, UAT, and go-live - as well as during numerous biweekly governance, workstream cadence, and project update calls, were instrumental in making this a true organization-wide success.
+The benefits of the new HRMS and Workday, are multifaceted, with significant impact across the following key domains:
+Enhanced user experience:
+Intuitive web and mobile interface enabled users to quickly adopt and efficiently navigate Workday. K
+Personalized employee journeys like Day 1 joining journeys played a crucial role in delivering an interactive, self-paced learning experience. K
+The 24x7 Workday AI Assistant, along with the case management tool, simplified and accelerated query resolution. K
+Advanced reporting and integrations:
+Inbuilt reports and dashboards ensured data was readily accessible at our fingertips. K
+Additionally, strong integration with peripheral systems such as the Enterprise Data Lake, dashboarding platforms, finance, and IT tools enabled seamless and automated data flow from the source system-Workday. K
+Future ready AI capabilities:
+Advanced AI capabilities embedded within recruitment, performance management and other life cycle processes enabled more intelligent data extraction and actionable recommendations.
+This significantly improved process efficiency across areas such as candidate shortlisting, skill matching during job applications, drafting performance feedback, leveraging advanced search functionalities, and generating job descriptions using AI. 7
+Occupational Health and Safety cannot be used in worksheets.
+FAILED BATCH 3 [9/33] 15:18:04: PIRAMAL PHARMA LIMITED (continuing)
+START BATCH 3 [10/33] 15:18:04: FISCHER MEDICAL VENTURES LIMITED
+Expanded RAG candidates: 51/190
+FISCHER MEDICAL VENTURES LIMITED: 51 chunks; strict + lenient; model=qwen3.5:9b
+[1/51] chunks reviewed; initiatives=0
+[2/51] chunks reviewed; initiatives=0
+[3/51] chunks reviewed; initiatives=0
+[4/51] chunks reviewed; initiatives=0
+[5/51] chunks reviewed; initiatives=0
+[6/51] chunks reviewed; initiatives=0
+[7/51] chunks reviewed; initiatives=0
+[8/51] chunks reviewed; initiatives=0
+[9/51] chunks reviewed; initiatives=2
+[10/51] chunks reviewed; initiatives=7
+[11/51] chunks reviewed; initiatives=7
+[12/51] chunks reviewed; initiatives=7
+[13/51] chunks reviewed; initiatives=7
+[14/51] chunks reviewed; initiatives=7
+[15/51] chunks reviewed; initiatives=7
+[16/51] chunks reviewed; initiatives=8
+[17/51] chunks reviewed; initiatives=8
+[18/51] chunks reviewed; initiatives=15
+[19/51] chunks reviewed; initiatives=15
+[20/51] chunks reviewed; initiatives=15
+[21/51] chunks reviewed; initiatives=15
+[22/51] chunks reviewed; initiatives=15
+[23/51] chunks reviewed; initiatives=15
+[24/51] chunks reviewed; initiatives=15
+[25/51] chunks reviewed; initiatives=15
+[26/51] chunks reviewed; initiatives=15
+[27/51] chunks reviewed; initiatives=15
+[28/51] chunks reviewed; initiatives=17
+[29/51] chunks reviewed; initiatives=19
+[30/51] chunks reviewed; initiatives=19
+[31/51] chunks reviewed; initiatives=19
+[32/51] chunks reviewed; initiatives=19
+[33/51] chunks reviewed; initiatives=19
+[34/51] chunks reviewed; initiatives=19
+[35/51] chunks reviewed; initiatives=19
+[36/51] chunks reviewed; initiatives=19
+[37/51] chunks reviewed; initiatives=19
+[38/51] chunks reviewed; initiatives=19
+[39/51] chunks reviewed; initiatives=19
+[40/51] chunks reviewed; initiatives=19
+[41/51] chunks reviewed; initiatives=19
+[42/51] chunks reviewed; initiatives=19
+[43/51] chunks reviewed; initiatives=19
+[44/51] chunks reviewed; initiatives=21
+[45/51] chunks reviewed; initiatives=22
+[46/51] chunks reviewed; initiatives=22
+[47/51] chunks reviewed; initiatives=22
+[48/51] chunks reviewed; initiatives=22
+[49/51] chunks reviewed; initiatives=22
+[50/51] chunks reviewed; initiatives=22
+[51/51] chunks reviewed; initiatives=22
+Saved /home/ashok/Desktop/cis-fin/artifacts/healthcare_offline_results/fischer_medical_ventures_limited_ai_initiatives.xlsx (16 merged topics)
+DONE  BATCH 3 [10/33] 16:34:24: FISCHER MEDICAL VENTURES LIMITED
+SKIP [11/33] SOLARA ACTIVE PHARMA SCIENCES LIMITED (already have artifacts/healthcare_offline_results/solara_active_pharma_sciences_limited_ai_initiatives.xlsx)
+START BATCH 3 [12/33] 16:34:24: Amrutanjan Health Care Limited
+Expanded RAG candidates: 47/519
+Amrutanjan Health Care Limited: 47 chunks; strict + lenient; model=qwen3.5:9b
+[1/47] chunks reviewed; initiatives=0
+[2/47] chunks reviewed; initiatives=0
+[3/47] chunks reviewed; initiatives=0
+[4/47] chunks reviewed; initiatives=0
+[5/47] chunks reviewed; initiatives=0
+[6/47] chunks reviewed; initiatives=0
+[7/47] chunks reviewed; initiatives=0
+[8/47] chunks reviewed; initiatives=0
+[9/47] chunks reviewed; initiatives=0
+[10/47] chunks reviewed; initiatives=0
+[11/47] chunks reviewed; initiatives=0
+[12/47] chunks reviewed; initiatives=0
+[13/47] chunks reviewed; initiatives=0
+[14/47] chunks reviewed; initiatives=0
+[15/47] chunks reviewed; initiatives=0
+[16/47] chunks reviewed; initiatives=0
+[17/47] chunks reviewed; initiatives=0
+[18/47] chunks reviewed; initiatives=0
+[19/47] chunks reviewed; initiatives=0
+[20/47] chunks reviewed; initiatives=0
+[21/47] chunks reviewed; initiatives=0
+[22/47] chunks reviewed; initiatives=0
+[23/47] chunks reviewed; initiatives=0
+[24/47] chunks reviewed; initiatives=0
+[25/47] chunks reviewed; initiatives=0
+[26/47] chunks reviewed; initiatives=0
+[27/47] chunks reviewed; initiatives=0
+[28/47] chunks reviewed; initiatives=0
+[29/47] chunks reviewed; initiatives=0
+[30/47] chunks reviewed; initiatives=0
+[31/47] chunks reviewed; initiatives=0
+[32/47] chunks reviewed; initiatives=0
+[33/47] chunks reviewed; initiatives=0
+[34/47] chunks reviewed; initiatives=0
+[35/47] chunks reviewed; initiatives=0
+[36/47] chunks reviewed; initiatives=0
+[37/47] chunks reviewed; initiatives=0
+[38/47] chunks reviewed; initiatives=0
+[39/47] chunks reviewed; initiatives=0
+[40/47] chunks reviewed; initiatives=0
+[41/47] chunks reviewed; initiatives=0
+[42/47] chunks reviewed; initiatives=0
+[43/47] chunks reviewed; initiatives=0
+[44/47] chunks reviewed; initiatives=0
+[45/47] chunks reviewed; initiatives=0
+[46/47] chunks reviewed; initiatives=0
+[47/47] chunks reviewed; initiatives=0
+Saved /home/ashok/Desktop/cis-fin/artifacts/healthcare_offline_results/amrutanjan_health_care_limited_ai_initiatives.xlsx (0 merged topics)
+DONE  BATCH 3 [12/33] 17:30:59: Amrutanjan Health Care Limited
+SKIP [13/33] Bajaj Healthcare Limited (already have artifacts/healthcare_offline_results/bajaj_healthcare_limited_ai_initiatives.xlsx)
+START BATCH 3 [14/33] 17:30:59: Shalby Limited
+Expanded RAG candidates: 43/129
+Shalby Limited: 43 chunks; strict + lenient; model=qwen3.5:9b
+[1/43] chunks reviewed; initiatives=0
+[2/43] chunks reviewed; initiatives=0
+[3/43] chunks reviewed; initiatives=0
+[4/43] chunks reviewed; initiatives=0
+[5/43] chunks reviewed; initiatives=0
+[6/43] chunks reviewed; initiatives=0
+[7/43] chunks reviewed; initiatives=0
+[8/43] chunks reviewed; initiatives=0
+[9/43] chunks reviewed; initiatives=0
+[10/43] chunks reviewed; initiatives=0
+[11/43] chunks reviewed; initiatives=0
+[12/43] chunks reviewed; initiatives=0
+[13/43] chunks reviewed; initiatives=0
+[14/43] chunks reviewed; initiatives=0
+[15/43] chunks reviewed; initiatives=0
+[16/43] chunks reviewed; initiatives=0
+[17/43] chunks reviewed; initiatives=0
+[18/43] chunks reviewed; initiatives=0
+[19/43] chunks reviewed; initiatives=0
+[20/43] chunks reviewed; initiatives=0
+[21/43] chunks reviewed; initiatives=0
+[22/43] chunks reviewed; initiatives=0
+[23/43] chunks reviewed; initiatives=0
+[24/43] chunks reviewed; initiatives=0
+[25/43] chunks reviewed; initiatives=0
+[26/43] chunks reviewed; initiatives=0
+[27/43] chunks reviewed; initiatives=0
+[28/43] chunks reviewed; initiatives=0
+[29/43] chunks reviewed; initiatives=0
+[30/43] chunks reviewed; initiatives=0
+[31/43] chunks reviewed; initiatives=0
+[32/43] chunks reviewed; initiatives=0
+[33/43] chunks reviewed; initiatives=0
+[34/43] chunks reviewed; initiatives=0
+[35/43] chunks reviewed; initiatives=0
+[36/43] chunks reviewed; initiatives=0
+[37/43] chunks reviewed; initiatives=0
+[38/43] chunks reviewed; initiatives=0
+[39/43] chunks reviewed; initiatives=0
+[40/43] chunks reviewed; initiatives=0
+[41/43] chunks reviewed; initiatives=0
+[42/43] chunks reviewed; initiatives=0
+[43/43] chunks reviewed; initiatives=0
+Saved /home/ashok/Desktop/cis-fin/artifacts/healthcare_offline_results/shalby_limited_ai_initiatives.xlsx (0 merged topics)
+DONE  BATCH 3 [14/33] 18:19:25: Shalby Limited
+START BATCH 3 [15/33] 18:19:25: Park Medi World Ltd.
+Expanded RAG candidates: 40/258
+Park Medi World Ltd.: 40 chunks; strict + lenient; model=qwen3.5:9b
+[1/40] chunks reviewed; initiatives=0
+[2/40] chunks reviewed; initiatives=0
+[3/40] chunks reviewed; initiatives=0
+[4/40] chunks reviewed; initiatives=0
+[5/40] chunks reviewed; initiatives=0
+[6/40] chunks reviewed; initiatives=0
+[7/40] chunks reviewed; initiatives=0
+[8/40] chunks reviewed; initiatives=0
+[9/40] chunks reviewed; initiatives=0
+[10/40] chunks reviewed; initiatives=0
+[11/40] chunks reviewed; initiatives=0
+[12/40] chunks reviewed; initiatives=0
+[13/40] chunks reviewed; initiatives=0
+[14/40] chunks reviewed; initiatives=0
+[15/40] chunks reviewed; initiatives=0
+[16/40] chunks reviewed; initiatives=0
+[17/40] chunks reviewed; initiatives=0
+[18/40] chunks reviewed; initiatives=0
+[19/40] chunks reviewed; initiatives=0
+[20/40] chunks reviewed; initiatives=0
+[21/40] chunks reviewed; initiatives=0
+[22/40] chunks reviewed; initiatives=0
+[23/40] chunks reviewed; initiatives=0
+[24/40] chunks reviewed; initiatives=0
+[25/40] chunks reviewed; initiatives=0
+[26/40] chunks reviewed; initiatives=0
+[27/40] chunks reviewed; initiatives=0
+[28/40] chunks reviewed; initiatives=0
+[29/40] chunks reviewed; initiatives=0
+[30/40] chunks reviewed; initiatives=0
+[31/40] chunks reviewed; initiatives=0
+[32/40] chunks reviewed; initiatives=0
+[33/40] chunks reviewed; initiatives=0
+[34/40] chunks reviewed; initiatives=0
+[35/40] chunks reviewed; initiatives=0
+[36/40] chunks reviewed; initiatives=0
+[37/40] chunks reviewed; initiatives=0
+[38/40] chunks reviewed; initiatives=0
+[39/40] chunks reviewed; initiatives=0
+[40/40] chunks reviewed; initiatives=0
+Saved /home/ashok/Desktop/cis-fin/artifacts/healthcare_offline_results/park_medi_world_ltd_ai_initiatives.xlsx (0 merged topics)
+DONE  BATCH 3 [15/33] 19:03:17: Park Medi World Ltd.
+SKIP [16/33] Ind-Swift Limited (already have artifacts/healthcare_offline_results/ind_swift_limited_ai_initiatives.xlsx)
+SKIP [17/33] YATHARTH HOSPITAL & TRAUMA CARE SERVICES LIMITED (already have artifacts/healthcare_offline_results/yatharth_hospital_trauma_care_services_limited_ai_initiatives.xlsx)
+SKIP [18/33] Poly Medicure Limited (already have artifacts/healthcare_offline_results/poly_medicure_limited_ai_initiatives.xlsx)
+SKIP [19/33] Apollo Hospitals Enterprise Limited (already have artifacts/healthcare_offline_results/apollo_hospitals_enterprise_limited_ai_initiatives.xlsx)
+SKIP [20/33] Divi's Laboratories Limited (already have artifacts/healthcare_offline_results/divi_s_laboratories_limited_ai_initiatives.xlsx)
+START BATCH 3 [21/33] 19:03:17: Gufic Biosciences Limited
+Expanded RAG candidates: 31/226
+Gufic Biosciences Limited: 31 chunks; strict + lenient; model=qwen3.5:9b
+[1/31] chunks reviewed; initiatives=0
+[2/31] chunks reviewed; initiatives=0
+[3/31] chunks reviewed; initiatives=0
+[4/31] chunks reviewed; initiatives=0
+[5/31] chunks reviewed; initiatives=0
+[6/31] chunks reviewed; initiatives=0
+[7/31] chunks reviewed; initiatives=0
+[8/31] chunks reviewed; initiatives=0
+[9/31] chunks reviewed; initiatives=0
+[10/31] chunks reviewed; initiatives=0
+[11/31] chunks reviewed; initiatives=0
+[12/31] chunks reviewed; initiatives=0
+[13/31] chunks reviewed; initiatives=0
+[14/31] chunks reviewed; initiatives=0
+[15/31] chunks reviewed; initiatives=0
+[16/31] chunks reviewed; initiatives=0
+[17/31] chunks reviewed; initiatives=0
+[18/31] chunks reviewed; initiatives=0
+[19/31] chunks reviewed; initiatives=0
+[20/31] chunks reviewed; initiatives=0
+[21/31] chunks reviewed; initiatives=0
+[22/31] chunks reviewed; initiatives=0
+[23/31] chunks reviewed; initiatives=0
+[24/31] chunks reviewed; initiatives=0
+[25/31] chunks reviewed; initiatives=0
+[26/31] chunks reviewed; initiatives=0
+[27/31] chunks reviewed; initiatives=0
+[28/31] chunks reviewed; initiatives=0
+[29/31] chunks reviewed; initiatives=0
+[30/31] chunks reviewed; initiatives=0
+[31/31] chunks reviewed; initiatives=0
+Saved /home/ashok/Desktop/cis-fin/artifacts/healthcare_offline_results/gufic_biosciences_limited_ai_initiatives.xlsx (0 merged topics)
+DONE  BATCH 3 [21/33] 19:36:23: Gufic Biosciences Limited
+START BATCH 3 [22/33] 19:36:23: SMS Pharmaceuticals Ltd.
+Expanded RAG candidates: 30/165
+SMS Pharmaceuticals Ltd.: 30 chunks; strict + lenient; model=qwen3.5:9b
+[1/30] chunks reviewed; initiatives=0
+[2/30] chunks reviewed; initiatives=0
+[3/30] chunks reviewed; initiatives=0
+[4/30] chunks reviewed; initiatives=0
+[5/30] chunks reviewed; initiatives=0
+[6/30] chunks reviewed; initiatives=0
+[7/30] chunks reviewed; initiatives=0
+[8/30] chunks reviewed; initiatives=0
+[9/30] chunks reviewed; initiatives=0
+[10/30] chunks reviewed; initiatives=0
+[11/30] chunks reviewed; initiatives=0
+[12/30] chunks reviewed; initiatives=0
+[13/30] chunks reviewed; initiatives=0
+[14/30] chunks reviewed; initiatives=0
+[15/30] chunks reviewed; initiatives=0
+[16/30] chunks reviewed; initiatives=0
+[17/30] chunks reviewed; initiatives=0
+[18/30] chunks reviewed; initiatives=0
+[19/30] chunks reviewed; initiatives=0
+[20/30] chunks reviewed; initiatives=0
+[21/30] chunks reviewed; initiatives=0
+[22/30] chunks reviewed; initiatives=0
+[23/30] chunks reviewed; initiatives=0
+[24/30] chunks reviewed; initiatives=0
+[25/30] chunks reviewed; initiatives=0
+[26/30] chunks reviewed; initiatives=0
+[27/30] chunks reviewed; initiatives=0
+[28/30] chunks reviewed; initiatives=0
+[29/30] chunks reviewed; initiatives=0
+[30/30] chunks reviewed; initiatives=0
+Saved /home/ashok/Desktop/cis-fin/artifacts/healthcare_offline_results/sms_pharmaceuticals_ltd_ai_initiatives.xlsx (0 merged topics)
+DONE  BATCH 3 [22/33] 20:07:06: SMS Pharmaceuticals Ltd.
+SKIP [23/33] Kwality Pharmaceuticals Limited (already have artifacts/healthcare_offline_results/kwality_pharmaceuticals_limited_ai_initiatives.xlsx)
+START BATCH 3 [24/33] 20:07:06: Jupiter Life Line Hospitals Limited
+Expanded RAG candidates: 26/205
+Jupiter Life Line Hospitals Limited: 26 chunks; strict + lenient; model=qwen3.5:9b
+[1/26] chunks reviewed; initiatives=0
+[2/26] chunks reviewed; initiatives=0
+[3/26] chunks reviewed; initiatives=0
+[4/26] chunks reviewed; initiatives=0
+[5/26] chunks reviewed; initiatives=2
+[6/26] chunks reviewed; initiatives=2
+[7/26] chunks reviewed; initiatives=2
+[8/26] chunks reviewed; initiatives=3
+[9/26] chunks reviewed; initiatives=3
+[10/26] chunks reviewed; initiatives=3
+[11/26] chunks reviewed; initiatives=3
+[12/26] chunks reviewed; initiatives=3
+[13/26] chunks reviewed; initiatives=3
+[14/26] chunks reviewed; initiatives=3
+[15/26] chunks reviewed; initiatives=3
+[16/26] chunks reviewed; initiatives=3
+[17/26] chunks reviewed; initiatives=3
+[18/26] chunks reviewed; initiatives=3
+[19/26] chunks reviewed; initiatives=3
+[20/26] chunks reviewed; initiatives=3
+[21/26] chunks reviewed; initiatives=3
+[22/26] chunks reviewed; initiatives=3
+[23/26] chunks reviewed; initiatives=3
+[24/26] chunks reviewed; initiatives=3
+[25/26] chunks reviewed; initiatives=3
+[26/26] chunks reviewed; initiatives=3
+Saved /home/ashok/Desktop/cis-fin/artifacts/healthcare_offline_results/jupiter_life_line_hospitals_limited_ai_initiatives.xlsx (3 merged topics)
+DONE  BATCH 3 [24/33] 20:37:48: Jupiter Life Line Hospitals Limited
+START BATCH 3 [25/33] 20:37:48: Gujarat Themis Biosyn Limited
+Expanded RAG candidates: 25/168
+Gujarat Themis Biosyn Limited: 25 chunks; strict + lenient; model=qwen3.5:9b
+[1/25] chunks reviewed; initiatives=0
+[2/25] chunks reviewed; initiatives=0
+[3/25] chunks reviewed; initiatives=0
+[4/25] chunks reviewed; initiatives=0
+[5/25] chunks reviewed; initiatives=0
+[6/25] chunks reviewed; initiatives=0
+[7/25] chunks reviewed; initiatives=0
+[8/25] chunks reviewed; initiatives=0
+[9/25] chunks reviewed; initiatives=0
+[10/25] chunks reviewed; initiatives=0
+[11/25] chunks reviewed; initiatives=0
+[12/25] chunks reviewed; initiatives=0
+[13/25] chunks reviewed; initiatives=0
+[14/25] chunks reviewed; initiatives=0
+[15/25] chunks reviewed; initiatives=0
+[16/25] chunks reviewed; initiatives=0
+[17/25] chunks reviewed; initiatives=0
+[18/25] chunks reviewed; initiatives=0
+[19/25] chunks reviewed; initiatives=0
+[20/25] chunks reviewed; initiatives=0
+[21/25] chunks reviewed; initiatives=0
+[22/25] chunks reviewed; initiatives=0
+[23/25] chunks reviewed; initiatives=0
+[24/25] chunks reviewed; initiatives=0
+[25/25] chunks reviewed; initiatives=0
+Saved /home/ashok/Desktop/cis-fin/artifacts/healthcare_offline_results/gujarat_themis_biosyn_limited_ai_initiatives.xlsx (0 merged topics)
+DONE  BATCH 3 [25/33] 21:07:22: Gujarat Themis Biosyn Limited
+SKIP [26/33] Advanced Enzyme Technologies Limited (already have artifacts/healthcare_offline_results/advanced_enzyme_technologies_limited_ai_initiatives.xlsx)
+SKIP [27/33] Suven Life Sciences Limited (already have artifacts/healthcare_offline_results/suven_life_sciences_limited_ai_initiatives.xlsx)
+START BATCH 3 [28/33] 21:07:22: Wockhardt Limited
+Expanded RAG candidates: 19/65
+Wockhardt Limited: 19 chunks; strict + lenient; model=qwen3.5:9b
+[1/19] chunks reviewed; initiatives=0
+[2/19] chunks reviewed; initiatives=0
+[3/19] chunks reviewed; initiatives=0
+[4/19] chunks reviewed; initiatives=0
+[5/19] chunks reviewed; initiatives=0
+[6/19] chunks reviewed; initiatives=0
+[7/19] chunks reviewed; initiatives=0
+[8/19] chunks reviewed; initiatives=0
+[9/19] chunks reviewed; initiatives=0
+[10/19] chunks reviewed; initiatives=0
+[11/19] chunks reviewed; initiatives=0
+[12/19] chunks reviewed; initiatives=0
+[13/19] chunks reviewed; initiatives=0
+[14/19] chunks reviewed; initiatives=0
+[15/19] chunks reviewed; initiatives=0
+[16/19] chunks reviewed; initiatives=0
+[17/19] chunks reviewed; initiatives=0
+[18/19] chunks reviewed; initiatives=0
+[19/19] chunks reviewed; initiatives=0
+Saved /home/ashok/Desktop/cis-fin/artifacts/healthcare_offline_results/wockhardt_limited_ai_initiatives.xlsx (0 merged topics)
+DONE  BATCH 3 [28/33] 21:31:41: Wockhardt Limited
+START BATCH 3 [29/33] 21:31:41: Windlas Biotech Limited
+Expanded RAG candidates: 15/130
+Windlas Biotech Limited: 15 chunks; strict + lenient; model=qwen3.5:9b
+[1/15] chunks reviewed; initiatives=1
+[2/15] chunks reviewed; initiatives=1
+[3/15] chunks reviewed; initiatives=1
+[4/15] chunks reviewed; initiatives=1
+[5/15] chunks reviewed; initiatives=1
+[6/15] chunks reviewed; initiatives=1
+[7/15] chunks reviewed; initiatives=1
+[8/15] chunks reviewed; initiatives=1
+[9/15] chunks reviewed; initiatives=1
+[10/15] chunks reviewed; initiatives=1
+[11/15] chunks reviewed; initiatives=1
+[12/15] chunks reviewed; initiatives=1
+[13/15] chunks reviewed; initiatives=1
+[14/15] chunks reviewed; initiatives=1
+[15/15] chunks reviewed; initiatives=1
+Saved /home/ashok/Desktop/cis-fin/artifacts/healthcare_offline_results/windlas_biotech_limited_ai_initiatives.xlsx (1 merged topics)
+DONE  BATCH 3 [29/33] 21:48:22: Windlas Biotech Limited
+START BATCH 3 [30/33] 21:48:22: Anuh Pharma Limited
+Expanded RAG candidates: 13/130
+Anuh Pharma Limited: 13 chunks; strict + lenient; model=qwen3.5:9b
+[1/13] chunks reviewed; initiatives=0
+[2/13] chunks reviewed; initiatives=0
+[3/13] chunks reviewed; initiatives=0
+[4/13] chunks reviewed; initiatives=0
+[5/13] chunks reviewed; initiatives=0
+[6/13] chunks reviewed; initiatives=0
+[7/13] chunks reviewed; initiatives=0
+[8/13] chunks reviewed; initiatives=0
+[9/13] chunks reviewed; initiatives=0
+[10/13] chunks reviewed; initiatives=0
+[11/13] chunks reviewed; initiatives=0
+[12/13] chunks reviewed; initiatives=0
+[13/13] chunks reviewed; initiatives=0
+Saved /home/ashok/Desktop/cis-fin/artifacts/healthcare_offline_results/anuh_pharma_limited_ai_initiatives.xlsx (0 merged topics)
+DONE  BATCH 3 [30/33] 22:01:37: Anuh Pharma Limited
+SKIP [31/33] Fredun Pharmaceuticals Limited (already have artifacts/healthcare_offline_results/fredun_pharmaceuticals_limited_ai_initiatives.xlsx)
+START BATCH 3 [32/33] 22:01:37: Biocon Limited
+Expanded RAG candidates: 7/111
+Biocon Limited: 7 chunks; strict + lenient; model=qwen3.5:9b
+[1/7] chunks reviewed; initiatives=0
+[2/7] chunks reviewed; initiatives=0
+[3/7] chunks reviewed; initiatives=0
+[4/7] chunks reviewed; initiatives=0
+[5/7] chunks reviewed; initiatives=0
+[6/7] chunks reviewed; initiatives=0
+[7/7] chunks reviewed; initiatives=2
+Saved /home/ashok/Desktop/cis-fin/artifacts/healthcare_offline_results/biocon_limited_ai_initiatives.xlsx (1 merged topics)
+DONE  BATCH 3 [32/33] 22:10:19: Biocon Limited
+SKIP [33/33] Manipal Health Enterprises Ltd. (already have artifacts/healthcare_offline_results/manipal_health_enterprises_ltd_ai_initiatives.xlsx)

@@ -1,0 +1,27 @@
+[
+  {
+    "company_id": "65997b70-e66f-4a15-a47c-6bd10445ad28",
+    "company_name": "IOL Chemicals and Pharmaceuticals Limited",
+    "rag_chunks": 72
+  },
+  {
+    "company_id": "ae4de4c4-ba84-4ed9-bb7b-4d3c7b9a2c4e",
+    "company_name": "Aster DM Healthcare Limited",
+    "rag_chunks": 52
+  },
+  {
+    "company_id": "1b263457-0c44-43be-be3e-e4186d016499",
+    "company_name": "Aarti Pharmalabs Limited",
+    "rag_chunks": 43
+  },
+  {
+    "company_id": "7b740614-a53a-4386-99da-45e2535f1c33",
+    "company_name": "Bliss GVS Pharma Limited",
+    "rag_chunks": 25
+  },
+  {
+    "company_id": "6a82e34d-07d5-4261-990b-caec99fb7e59",
+    "company_name": "Corona Remedies Ltd.",
+    "rag_chunks": 4
+  }
+]

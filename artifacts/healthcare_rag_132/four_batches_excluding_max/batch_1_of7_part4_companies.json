@@ -1,0 +1,27 @@
+[
+  {
+    "company_id": "d8ccf2e4-495e-4350-82e1-44379bbc314d",
+    "company_name": "Gland Pharma Limited",
+    "rag_chunks": 77
+  },
+  {
+    "company_id": "c878b985-c030-4da5-9ee3-104248d2bb6e",
+    "company_name": "Sai Life Sciences Ltd",
+    "rag_chunks": 50
+  },
+  {
+    "company_id": "5935d237-ee90-48a9-b20b-afd44f6fa5e1",
+    "company_name": "GlaxoSmithKline Pharmaceuticals Limited",
+    "rag_chunks": 34
+  },
+  {
+    "company_id": "41d3b90d-72ab-423a-aad1-608432ad1304",
+    "company_name": "Vijaya Diagnostic Centre Limited",
+    "rag_chunks": 31
+  },
+  {
+    "company_id": "bf7c9864-ae08-4156-b479-5c89a59c518e",
+    "company_name": "Kilitch Drugs (India) Limited",
+    "rag_chunks": 8
+  }
+]

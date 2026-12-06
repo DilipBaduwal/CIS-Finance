@@ -1,0 +1,22 @@
+[
+  {
+    "company_id": "58a9bb10-cc1e-44a2-adf0-ecb343693c16",
+    "company_name": "Glenmark Pharmaceuticals Limited",
+    "rag_chunks": 79
+  },
+  {
+    "company_id": "0e14816e-446a-4313-9434-608d1af7bbdc",
+    "company_name": "SURAKSHA DIAGNOSTIC LIMITED",
+    "rag_chunks": 48
+  },
+  {
+    "company_id": "9738dbc9-03f0-4705-8504-8d9ce27d3ae2",
+    "company_name": "INNOVA CAPTAB LIMITED",
+    "rag_chunks": 37
+  },
+  {
+    "company_id": "007dacea-45dd-4362-adac-2d62bdee97af",
+    "company_name": "Vimta Labs Limited",
+    "rag_chunks": 29
+  }
+]

@@ -1,0 +1,32 @@
+START BATCH 1_of7_part1 [1/4] 15:55:25: Neuland Laboratories Limited
+Expanded RAG candidates: 128/421
+Neuland Laboratories Limited: 128 chunks; strict + lenient; model=qwen3.5:9b
+START BATCH 1_of7_part1 [1/4] 15:57:03: Neuland Laboratories Limited
+Expanded RAG candidates: 128/421
+Neuland Laboratories Limited: 128 chunks; strict + lenient; model=qwen3.5:9b
+[1/128] chunks reviewed; initiatives=0
+[2/128] chunks reviewed; initiatives=0
+[3/128] chunks reviewed; initiatives=0
+[4/128] chunks reviewed; initiatives=0
+[5/128] chunks reviewed; initiatives=0
+[6/128] chunks reviewed; initiatives=0
+[7/128] chunks reviewed; initiatives=4
+[8/128] chunks reviewed; initiatives=10
+[9/128] chunks reviewed; initiatives=10
+[10/128] chunks reviewed; initiatives=10
+[11/128] chunks reviewed; initiatives=10
+[12/128] chunks reviewed; initiatives=10
+[13/128] chunks reviewed; initiatives=10
+[14/128] chunks reviewed; initiatives=10
+[15/128] chunks reviewed; initiatives=10
+[16/128] chunks reviewed; initiatives=10
+[17/128] chunks reviewed; initiatives=10
+[18/128] chunks reviewed; initiatives=10
+[19/128] chunks reviewed; initiatives=10
+[20/128] chunks reviewed; initiatives=10
+[21/128] chunks reviewed; initiatives=10
+[22/128] chunks reviewed; initiatives=10
+[23/128] chunks reviewed; initiatives=10
+[24/128] chunks reviewed; initiatives=10
+[25/128] chunks reviewed; initiatives=10
+[26/128] chunks reviewed; initiatives=10

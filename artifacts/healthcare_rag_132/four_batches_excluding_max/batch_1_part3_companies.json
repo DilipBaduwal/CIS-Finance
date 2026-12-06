@@ -1,0 +1,57 @@
+[
+  {
+    "company_id": "58a9bb10-cc1e-44a2-adf0-ecb343693c16",
+    "company_name": "Glenmark Pharmaceuticals Limited",
+    "rag_chunks": 79
+  },
+  {
+    "company_id": "d8ccf2e4-495e-4350-82e1-44379bbc314d",
+    "company_name": "Gland Pharma Limited",
+    "rag_chunks": 77
+  },
+  {
+    "company_id": "f38ea61a-1cac-4a2a-ae4f-a5d75a1336d3",
+    "company_name": "ALIVUS LIFE SCIENCES LIMITED",
+    "rag_chunks": 66
+  },
+  {
+    "company_id": "ae4de4c4-ba84-4ed9-bb7b-4d3c7b9a2c4e",
+    "company_name": "Aster DM Healthcare Limited",
+    "rag_chunks": 52
+  },
+  {
+    "company_id": "b8b2053b-d15b-4d11-8b4a-8fdb972b769f",
+    "company_name": "Sanofi India Limited",
+    "rag_chunks": 44
+  },
+  {
+    "company_id": "819eda5c-d1d1-4d17-b820-c24cb9f62ee1",
+    "company_name": "Pfizer Limited",
+    "rag_chunks": 38
+  },
+  {
+    "company_id": "b592655b-4838-40fc-8450-651af7f417a2",
+    "company_name": "Syncom Formulations (India) Limited",
+    "rag_chunks": 34
+  },
+  {
+    "company_id": "007dacea-45dd-4362-adac-2d62bdee97af",
+    "company_name": "Vimta Labs Limited",
+    "rag_chunks": 29
+  },
+  {
+    "company_id": "a3e0e21f-28b9-4a33-a73d-350a7a3d4beb",
+    "company_name": "GPT Healthcare Limited",
+    "rag_chunks": 24
+  },
+  {
+    "company_id": "0ba71ce4-b513-471e-954e-9ef65d14ee79",
+    "company_name": "Marksans Pharma Limited",
+    "rag_chunks": 16
+  },
+  {
+    "company_id": "e3d63dbf-9161-49bb-bdd9-9034b21c4561",
+    "company_name": "Hester Biosciences Limited",
+    "rag_chunks": 10
+  }
+]

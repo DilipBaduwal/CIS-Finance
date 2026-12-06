@@ -1,0 +1,57 @@
+[
+  {
+    "company_id": "76fcdc57-fa7e-4049-9008-4fe188678223",
+    "company_name": "Neuland Laboratories Limited",
+    "rag_chunks": 128
+  },
+  {
+    "company_id": "b8e80ec8-7834-4c92-a7a7-16995917eff8",
+    "company_name": "Laurus Labs Limited",
+    "rag_chunks": 70
+  },
+  {
+    "company_id": "f265cf5b-2571-48b6-a275-a57a87244c62",
+    "company_name": "Krishna Institute of Medical Sciences Limited",
+    "rag_chunks": 56
+  },
+  {
+    "company_id": "0e14816e-446a-4313-9434-608d1af7bbdc",
+    "company_name": "SURAKSHA DIAGNOSTIC LIMITED",
+    "rag_chunks": 48
+  },
+  {
+    "company_id": "9035640b-841c-405c-b63f-3d2021e2be2e",
+    "company_name": "Syngene International Limited",
+    "rag_chunks": 42
+  },
+  {
+    "company_id": "5935d237-ee90-48a9-b20b-afd44f6fa5e1",
+    "company_name": "GlaxoSmithKline Pharmaceuticals Limited",
+    "rag_chunks": 34
+  },
+  {
+    "company_id": "41d3b90d-72ab-423a-aad1-608432ad1304",
+    "company_name": "Vijaya Diagnostic Centre Limited",
+    "rag_chunks": 31
+  },
+  {
+    "company_id": "502b474d-2794-451f-8783-861b39be0a7c",
+    "company_name": "Artemis Medicare Services Limited",
+    "rag_chunks": 25
+  },
+  {
+    "company_id": "436f4bfc-cb18-4e68-8e80-c4be889fd535",
+    "company_name": "Gaudium I V F & Women Health Ltd",
+    "rag_chunks": 20
+  },
+  {
+    "company_id": "fb80821b-133d-4064-b7ba-484964b06260",
+    "company_name": "ONE GLOBAL SERVICE PROVIDER LIMITED",
+    "rag_chunks": 13
+  },
+  {
+    "company_id": "6a82e34d-07d5-4261-990b-caec99fb7e59",
+    "company_name": "Corona Remedies Ltd.",
+    "rag_chunks": 4
+  }
+]

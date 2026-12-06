@@ -1,0 +1,27 @@
+[
+  {
+    "company_id": "f38ea61a-1cac-4a2a-ae4f-a5d75a1336d3",
+    "company_name": "ALIVUS LIFE SCIENCES LIMITED",
+    "rag_chunks": 66
+  },
+  {
+    "company_id": "9f058cfa-ce35-4aad-a816-a8dafad385b5",
+    "company_name": "Lupin Limited",
+    "rag_chunks": 59
+  },
+  {
+    "company_id": "9035640b-841c-405c-b63f-3d2021e2be2e",
+    "company_name": "Syngene International Limited",
+    "rag_chunks": 42
+  },
+  {
+    "company_id": "a3e0e21f-28b9-4a33-a73d-350a7a3d4beb",
+    "company_name": "GPT Healthcare Limited",
+    "rag_chunks": 24
+  },
+  {
+    "company_id": "fb80821b-133d-4064-b7ba-484964b06260",
+    "company_name": "ONE GLOBAL SERVICE PROVIDER LIMITED",
+    "rag_chunks": 13
+  }
+]

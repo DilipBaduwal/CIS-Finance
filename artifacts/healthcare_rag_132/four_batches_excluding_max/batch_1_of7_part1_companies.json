@@ -1,0 +1,22 @@
+[
+  {
+    "company_id": "76fcdc57-fa7e-4049-9008-4fe188678223",
+    "company_name": "Neuland Laboratories Limited",
+    "rag_chunks": 128
+  },
+  {
+    "company_id": "b592655b-4838-40fc-8450-651af7f417a2",
+    "company_name": "Syncom Formulations (India) Limited",
+    "rag_chunks": 34
+  },
+  {
+    "company_id": "2925d629-df52-46c4-bde6-c71630dafc29",
+    "company_name": "IPCA Laboratories Limited",
+    "rag_chunks": 29
+  },
+  {
+    "company_id": "0ba71ce4-b513-471e-954e-9ef65d14ee79",
+    "company_name": "Marksans Pharma Limited",
+    "rag_chunks": 16
+  }
+]

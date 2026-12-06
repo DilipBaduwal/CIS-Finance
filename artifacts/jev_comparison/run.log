@@ -1,0 +1,2155 @@
+
+Part A Jev: 837 chunks, model jev-1.14.0
+[A jev 6/837] model in use: jev-1.14.0
+[A jev 6/837] noul=0.020 maturity=0 0.41s
+[A jev 7/837] noul=0.010 maturity=0 0.29s
+[A jev 8/837] noul=0.010 maturity=0 0.29s
+[A jev 9/837] noul=0.010 maturity=0 0.31s
+[A jev 10/837] noul=0.010 maturity=0 0.34s
+[A jev 11/837] noul=0.020 maturity=0 0.28s
+[A jev 12/837] noul=0.010 maturity=0 0.28s
+[A jev 13/837] noul=0.010 maturity=0 0.30s
+[A jev 14/837] noul=0.010 maturity=0 0.30s
+[A jev 15/837] noul=0.010 maturity=0 0.29s
+[A jev 16/837] noul=0.010 maturity=0 0.28s
+[A jev 17/837] noul=0.010 maturity=0 0.31s
+[A jev 18/837] noul=0.010 maturity=0 0.31s
+[A jev 19/837] noul=0.040 maturity=0 0.29s
+[A jev 20/837] noul=0.010 maturity=0 0.30s
+[A jev 21/837] noul=0.010 maturity=0 0.30s
+[A jev 22/837] noul=0.010 maturity=0 0.29s
+[A jev 23/837] noul=0.010 maturity=0 0.30s
+[A jev 24/837] noul=0.010 maturity=0 0.31s
+[A jev 25/837] noul=0.010 maturity=0 0.30s
+[A jev 26/837] noul=0.010 maturity=0 0.29s
+[A jev 27/837] noul=0.010 maturity=0 0.29s
+[A jev 28/837] noul=0.010 maturity=0 0.29s
+[A jev 29/837] noul=0.010 maturity=0 0.27s
+[A jev 30/837] noul=0.010 maturity=0 0.29s
+[A jev 31/837] noul=0.010 maturity=0 0.31s
+[A jev 32/837] noul=0.010 maturity=0 0.52s
+[A jev 33/837] noul=0.010 maturity=0 0.31s
+[A jev 34/837] noul=0.010 maturity=0 0.28s
+[A jev 35/837] noul=0.010 maturity=0 0.29s
+[A jev 36/837] noul=0.010 maturity=0 0.32s
+[A jev 37/837] noul=0.010 maturity=0 0.28s
+[A jev 38/837] noul=0.010 maturity=0 0.30s
+[A jev 39/837] noul=0.010 maturity=0 0.27s
+[A jev 40/837] noul=0.010 maturity=0 0.28s
+[A jev 41/837] noul=0.010 maturity=0 0.32s
+[A jev 42/837] noul=0.010 maturity=0 0.29s
+[A jev 43/837] noul=0.010 maturity=0 0.30s
+[A jev 44/837] noul=0.030 maturity=0 0.44s
+[A jev 45/837] noul=0.010 maturity=0 0.31s
+[A jev 46/837] noul=0.020 maturity=0 0.28s
+[A jev 47/837] noul=0.010 maturity=0 0.29s
+[A jev 48/837] noul=0.010 maturity=0 0.32s
+[A jev 49/837] noul=0.010 maturity=0 0.29s
+[A jev 50/837] noul=0.010 maturity=0 0.31s
+[A jev 51/837] noul=0.010 maturity=0 0.27s
+[A jev 52/837] noul=0.010 maturity=0 0.28s
+[A jev 53/837] noul=0.010 maturity=0 0.31s
+[A jev 54/837] noul=0.010 maturity=0 0.30s
+[A jev 55/837] noul=0.010 maturity=0 0.30s
+[A jev 56/837] noul=0.900 maturity=3 0.30s
+[A jev 57/837] noul=0.970 maturity=3 0.30s
+[A jev 58/837] noul=0.630 maturity=2 0.30s
+[A jev 59/837] noul=0.050 maturity=0 0.30s
+[A jev 60/837] noul=0.010 maturity=0 0.28s
+[A jev 61/837] noul=0.010 maturity=0 0.30s
+[A jev 62/837] noul=0.020 maturity=0 0.29s
+[A jev 63/837] noul=0.030 maturity=0 0.29s
+[A jev 64/837] noul=0.020 maturity=0 0.29s
+[A jev 65/837] noul=0.010 maturity=0 0.30s
+[A jev 66/837] noul=0.010 maturity=0 0.28s
+[A jev 67/837] noul=0.740 maturity=3 0.28s
+[A jev 68/837] noul=0.010 maturity=0 0.27s
+[A jev 69/837] noul=0.020 maturity=0 0.30s
+[A jev 70/837] noul=0.010 maturity=0 0.28s
+[A jev 71/837] noul=0.010 maturity=0 0.30s
+[A jev 72/837] noul=0.010 maturity=0 0.28s
+[A jev 73/837] noul=0.020 maturity=0 0.29s
+[A jev 74/837] noul=0.020 maturity=0 0.31s
+[A jev 75/837] noul=0.020 maturity=0 0.29s
+[A jev 76/837] noul=0.010 maturity=0 0.29s
+[A jev 77/837] noul=0.010 maturity=0 0.28s
+[A jev 78/837] noul=0.010 maturity=0 0.28s
+[A jev 79/837] noul=0.010 maturity=0 0.31s
+[A jev 80/837] noul=0.010 maturity=0 0.27s
+[A jev 81/837] noul=0.010 maturity=0 0.29s
+[A jev 82/837] noul=0.010 maturity=0 0.28s
+[A jev 83/837] noul=0.010 maturity=0 0.29s
+[A jev 84/837] noul=0.010 maturity=0 0.30s
+[A jev 85/837] noul=0.010 maturity=0 0.28s
+[A jev 86/837] noul=0.010 maturity=0 0.29s
+[A jev 87/837] noul=0.070 maturity=1 0.36s
+[A jev 88/837] noul=0.060 maturity=0 0.29s
+[A jev 89/837] noul=0.010 maturity=0 0.28s
+[A jev 90/837] noul=0.010 maturity=0 0.30s
+[A jev 91/837] noul=0.010 maturity=0 0.31s
+[A jev 92/837] noul=0.010 maturity=0 0.28s
+[A jev 93/837] noul=0.730 maturity=3 0.32s
+[A jev 94/837] noul=0.020 maturity=0 0.29s
+[A jev 95/837] noul=0.970 maturity=3 0.28s
+[A jev 96/837] noul=0.960 maturity=5 0.29s
+[A jev 97/837] noul=0.470 maturity=0 0.33s
+[A jev 98/837] noul=0.980 maturity=3 0.31s
+[A jev 99/837] noul=0.110 maturity=1 0.30s
+[A jev 100/837] noul=0.020 maturity=0 0.27s
+[A jev 101/837] noul=0.020 maturity=0 0.29s
+[A jev 102/837] noul=0.010 maturity=0 0.29s
+[A jev 103/837] noul=0.020 maturity=0 0.29s
+[A jev 104/837] noul=0.030 maturity=0 0.28s
+[A jev 105/837] noul=0.040 maturity=0 0.31s
+[A jev 106/837] noul=0.030 maturity=0 0.30s
+[A jev 107/837] noul=0.010 maturity=0 0.34s
+[A jev 108/837] noul=0.010 maturity=0 0.30s
+[A jev 109/837] noul=0.110 maturity=0 0.28s
+[A jev 110/837] noul=0.020 maturity=0 0.29s
+[A jev 111/837] noul=0.020 maturity=0 0.27s
+[A jev 112/837] noul=0.020 maturity=0 0.29s
+[A jev 113/837] noul=0.020 maturity=0 0.31s
+[A jev 114/837] noul=0.030 maturity=0 0.31s
+[A jev 115/837] noul=0.020 maturity=0 0.28s
+[A jev 116/837] noul=0.020 maturity=0 0.30s
+[A jev 117/837] noul=0.020 maturity=0 0.29s
+[A jev 118/837] noul=0.020 maturity=0 0.28s
+[A jev 119/837] noul=0.020 maturity=0 0.29s
+[A jev 120/837] noul=0.020 maturity=0 0.29s
+[A jev 121/837] noul=0.020 maturity=0 0.30s
+[A jev 122/837] noul=0.010 maturity=0 0.29s
+[A jev 123/837] noul=0.020 maturity=0 0.29s
+[A jev 124/837] noul=0.020 maturity=0 0.31s
+[A jev 125/837] noul=0.020 maturity=0 0.30s
+[A jev 126/837] noul=0.010 maturity=0 0.30s
+[A jev 127/837] noul=0.010 maturity=0 0.28s
+[A jev 128/837] noul=0.010 maturity=0 0.30s
+[A jev 129/837] noul=0.020 maturity=0 0.28s
+[A jev 130/837] noul=0.010 maturity=0 0.28s
+[A jev 131/837] noul=0.010 maturity=0 0.29s
+[A jev 132/837] noul=0.010 maturity=0 0.27s
+[A jev 133/837] noul=0.010 maturity=0 0.29s
+[A jev 134/837] noul=0.010 maturity=0 0.27s
+[A jev 135/837] noul=0.010 maturity=0 0.32s
+[A jev 136/837] noul=0.020 maturity=0 0.32s
+[A jev 137/837] noul=0.020 maturity=0 0.33s
+[A jev 138/837] noul=0.010 maturity=0 0.29s
+[A jev 139/837] noul=0.020 maturity=0 0.30s
+[A jev 140/837] noul=0.010 maturity=0 0.29s
+[A jev 141/837] noul=0.020 maturity=0 0.30s
+[A jev 142/837] noul=0.010 maturity=0 0.33s
+[A jev 143/837] noul=0.010 maturity=0 0.30s
+[A jev 144/837] noul=0.010 maturity=0 0.27s
+[A jev 145/837] noul=0.010 maturity=0 0.31s
+[A jev 146/837] noul=0.020 maturity=0 0.29s
+[A jev 147/837] noul=0.020 maturity=0 0.29s
+[A jev 148/837] noul=0.030 maturity=0 0.30s
+[A jev 149/837] noul=0.020 maturity=0 0.28s
+[A jev 150/837] noul=0.630 maturity=3 0.29s
+[A jev 151/837] noul=0.030 maturity=0 0.27s
+[A jev 152/837] noul=0.020 maturity=0 0.32s
+[A jev 153/837] noul=0.020 maturity=0 0.33s
+[A jev 154/837] noul=0.020 maturity=0 0.29s
+[A jev 155/837] noul=0.020 maturity=0 0.28s
+[A jev 156/837] noul=0.010 maturity=0 0.30s
+[A jev 157/837] noul=0.010 maturity=0 0.28s
+[A jev 158/837] noul=0.950 maturity=2 0.28s
+[A jev 159/837] noul=0.840 maturity=5 0.29s
+[A jev 160/837] noul=0.010 maturity=0 0.29s
+[A jev 161/837] noul=0.870 maturity=1 0.30s
+[A jev 162/837] noul=0.790 maturity=2 0.29s
+[A jev 163/837] noul=0.020 maturity=0 0.30s
+[A jev 164/837] noul=0.030 maturity=0 0.28s
+[A jev 165/837] noul=0.520 maturity=1 0.28s
+[A jev 166/837] noul=0.890 maturity=3 0.29s
+[A jev 167/837] noul=0.830 maturity=3 0.30s
+[A jev 168/837] noul=0.020 maturity=0 0.30s
+[A jev 169/837] noul=0.970 maturity=3 0.30s
+[A jev 170/837] noul=0.620 maturity=3 0.30s
+[A jev 171/837] noul=0.030 maturity=0 0.28s
+[A jev 172/837] noul=0.020 maturity=0 0.28s
+[A jev 173/837] noul=0.020 maturity=0 0.28s
+[A jev 174/837] noul=0.440 maturity=0 0.30s
+[A jev 175/837] noul=0.970 maturity=5 0.27s
+[A jev 176/837] noul=0.980 maturity=3 0.29s
+[A jev 177/837] noul=0.980 maturity=3 0.30s
+[A jev 178/837] noul=0.020 maturity=0 0.29s
+[A jev 179/837] noul=0.020 maturity=0 0.32s
+[A jev 180/837] noul=0.020 maturity=0 0.28s
+[A jev 181/837] noul=0.710 maturity=4 0.29s
+[A jev 182/837] noul=0.850 maturity=3 0.30s
+[A jev 183/837] noul=0.650 maturity=5 0.30s
+[A jev 184/837] noul=0.030 maturity=0 0.29s
+[A jev 185/837] noul=0.020 maturity=0 0.27s
+[A jev 186/837] noul=0.960 maturity=3 0.29s
+[A jev 187/837] noul=0.960 maturity=3 0.29s
+[A jev 188/837] noul=0.070 maturity=0 0.29s
+[A jev 189/837] noul=0.020 maturity=0 0.28s
+[A jev 190/837] noul=0.190 maturity=0 0.29s
+[A jev 191/837] noul=0.010 maturity=0 0.30s
+[A jev 192/837] noul=0.010 maturity=0 0.32s
+[A jev 193/837] noul=0.020 maturity=0 0.30s
+[A jev 194/837] noul=0.020 maturity=0 0.28s
+[A jev 195/837] noul=0.120 maturity=0 0.28s
+[A jev 196/837] noul=0.100 maturity=0 0.32s
+[A jev 197/837] noul=0.130 maturity=0 0.31s
+[A jev 198/837] noul=0.300 maturity=0 0.29s
+[A jev 199/837] noul=0.150 maturity=0 0.29s
+[A jev 200/837] noul=0.020 maturity=0 0.27s
+[A jev 201/837] noul=0.010 maturity=0 0.29s
+[A jev 202/837] noul=0.020 maturity=0 0.29s
+[A jev 203/837] noul=0.810 maturity=3 0.29s
+[A jev 204/837] noul=0.080 maturity=0 0.28s
+[A jev 205/837] noul=0.020 maturity=0 0.28s
+[A jev 206/837] noul=0.010 maturity=0 0.29s
+[A jev 207/837] noul=0.070 maturity=0 0.28s
+[A jev 208/837] noul=0.020 maturity=0 0.29s
+[A jev 209/837] noul=0.010 maturity=0 0.32s
+[A jev 210/837] noul=0.010 maturity=0 0.33s
+[A jev 211/837] noul=0.010 maturity=0 0.28s
+[A jev 212/837] noul=0.020 maturity=0 0.32s
+[A jev 213/837] noul=0.020 maturity=0 0.30s
+[A jev 214/837] noul=0.040 maturity=0 0.28s
+[A jev 215/837] noul=0.020 maturity=0 0.29s
+[A jev 216/837] noul=0.010 maturity=0 0.27s
+[A jev 217/837] noul=0.010 maturity=0 0.32s
+[A jev 218/837] noul=0.010 maturity=0 0.27s
+[A jev 219/837] noul=0.010 maturity=0 0.30s
+[A jev 220/837] noul=0.020 maturity=0 0.31s
+[A jev 221/837] noul=0.020 maturity=0 0.30s
+[A jev 222/837] noul=0.020 maturity=0 0.30s
+[A jev 223/837] noul=0.970 maturity=4 0.62s
+[A jev 224/837] noul=0.040 maturity=0 0.29s
+[A jev 225/837] noul=0.030 maturity=0 0.29s
+[A jev 226/837] noul=0.030 maturity=0 0.28s
+[A jev 227/837] noul=0.030 maturity=0 0.29s
+[A jev 228/837] noul=0.010 maturity=0 0.30s
+[A jev 229/837] noul=0.010 maturity=0 0.31s
+[A jev 230/837] noul=0.010 maturity=0 0.31s
+[A jev 231/837] noul=0.010 maturity=0 0.27s
+[A jev 232/837] noul=0.010 maturity=0 0.28s
+[A jev 233/837] noul=0.010 maturity=0 0.28s
+[A jev 234/837] noul=0.010 maturity=0 0.29s
+[A jev 235/837] noul=0.010 maturity=0 0.29s
+[A jev 236/837] noul=0.010 maturity=0 0.30s
+[A jev 237/837] noul=0.030 maturity=0 0.29s
+[A jev 238/837] noul=0.030 maturity=0 0.30s
+[A jev 239/837] noul=0.030 maturity=0 0.31s
+[A jev 240/837] noul=0.010 maturity=0 0.29s
+[A jev 241/837] noul=0.010 maturity=0 0.29s
+[A jev 242/837] noul=0.010 maturity=0 0.31s
+[A jev 243/837] noul=0.010 maturity=0 0.30s
+[A jev 244/837] noul=0.010 maturity=0 0.31s
+[A jev 245/837] noul=0.010 maturity=0 0.31s
+[A jev 246/837] noul=0.010 maturity=0 0.30s
+[A jev 247/837] noul=0.030 maturity=0 0.30s
+[A jev 248/837] noul=0.010 maturity=0 0.27s
+[A jev 249/837] noul=0.010 maturity=0 0.29s
+[A jev 250/837] noul=0.010 maturity=0 0.28s
+[A jev 251/837] noul=0.010 maturity=0 0.29s
+[A jev 252/837] noul=0.010 maturity=0 0.29s
+[A jev 253/837] noul=0.010 maturity=0 0.29s
+[A jev 254/837] noul=0.010 maturity=0 0.31s
+[A jev 255/837] noul=0.010 maturity=0 0.30s
+[A jev 256/837] noul=0.010 maturity=0 0.29s
+[A jev 257/837] noul=0.010 maturity=0 0.33s
+[A jev 258/837] noul=0.040 maturity=0 0.31s
+[A jev 259/837] noul=0.020 maturity=0 0.32s
+[A jev 260/837] noul=0.020 maturity=0 0.30s
+[A jev 261/837] noul=0.020 maturity=0 0.31s
+[A jev 262/837] noul=0.010 maturity=0 0.29s
+[A jev 263/837] noul=0.010 maturity=0 0.30s
+[A jev 264/837] noul=0.010 maturity=0 0.31s
+[A jev 265/837] noul=0.010 maturity=0 0.33s
+[A jev 266/837] noul=0.010 maturity=0 0.31s
+[A jev 267/837] noul=0.010 maturity=0 0.30s
+[A jev 268/837] noul=0.020 maturity=0 0.31s
+[A jev 269/837] noul=0.010 maturity=0 0.31s
+[A jev 270/837] noul=0.020 maturity=0 0.29s
+[A jev 271/837] noul=0.010 maturity=0 0.29s
+[A jev 272/837] noul=0.010 maturity=0 0.28s
+[A jev 273/837] noul=0.010 maturity=0 0.29s
+[A jev 274/837] noul=0.010 maturity=0 0.29s
+[A jev 275/837] noul=0.010 maturity=0 0.27s
+[A jev 276/837] noul=0.010 maturity=0 0.29s
+[A jev 277/837] noul=0.020 maturity=0 0.28s
+[A jev 278/837] noul=0.020 maturity=0 0.33s
+[A jev 279/837] noul=0.010 maturity=0 0.30s
+[A jev 280/837] noul=0.010 maturity=0 0.35s
+[A jev 281/837] noul=0.010 maturity=0 0.31s
+[A jev 282/837] noul=0.010 maturity=0 0.31s
+[A jev 283/837] noul=0.010 maturity=0 0.31s
+[A jev 284/837] noul=0.010 maturity=0 0.31s
+[A jev 285/837] noul=0.010 maturity=0 0.31s
+[A jev 286/837] noul=0.010 maturity=0 0.29s
+[A jev 287/837] noul=0.010 maturity=0 0.32s
+[A jev 288/837] noul=0.010 maturity=0 0.41s
+[A jev 289/837] noul=0.030 maturity=0 0.28s
+[A jev 290/837] noul=0.010 maturity=0 0.27s
+[A jev 291/837] noul=0.010 maturity=0 0.30s
+[A jev 292/837] noul=0.010 maturity=0 0.30s
+[A jev 293/837] noul=0.010 maturity=0 0.27s
+[A jev 294/837] noul=0.010 maturity=0 0.30s
+[A jev 295/837] noul=0.010 maturity=0 0.30s
+[A jev 296/837] noul=0.020 maturity=0 0.29s
+[A jev 297/837] noul=0.010 maturity=0 0.29s
+[A jev 298/837] noul=0.020 maturity=0 0.29s
+[A jev 299/837] noul=0.010 maturity=0 0.27s
+[A jev 300/837] noul=0.010 maturity=0 0.32s
+[A jev 301/837] noul=0.010 maturity=0 0.31s
+[A jev 302/837] noul=0.010 maturity=0 0.30s
+[A jev 303/837] noul=0.010 maturity=0 0.28s
+[A jev 304/837] noul=0.010 maturity=0 0.29s
+[A jev 305/837] noul=0.010 maturity=0 0.30s
+[A jev 306/837] noul=0.010 maturity=0 0.30s
+[A jev 307/837] noul=0.010 maturity=0 0.30s
+[A jev 308/837] noul=0.010 maturity=0 0.30s
+[A jev 309/837] noul=0.010 maturity=0 0.30s
+[A jev 310/837] noul=0.010 maturity=0 0.30s
+[A jev 311/837] noul=0.010 maturity=0 0.31s
+[A jev 312/837] noul=0.010 maturity=0 0.29s
+[A jev 313/837] noul=0.010 maturity=0 0.28s
+[A jev 314/837] noul=0.010 maturity=0 0.32s
+[A jev 315/837] noul=0.020 maturity=0 0.31s
+[A jev 316/837] noul=0.020 maturity=0 0.28s
+[A jev 317/837] noul=0.020 maturity=0 0.29s
+[A jev 318/837] noul=0.010 maturity=0 0.26s
+[A jev 319/837] noul=0.010 maturity=0 0.29s
+[A jev 320/837] noul=0.010 maturity=0 0.27s
+[A jev 321/837] noul=0.010 maturity=0 0.30s
+[A jev 322/837] noul=0.020 maturity=0 0.28s
+[A jev 323/837] noul=0.030 maturity=0 0.27s
+[A jev 324/837] noul=0.020 maturity=0 0.26s
+[A jev 325/837] noul=0.020 maturity=0 0.30s
+[A jev 326/837] noul=0.010 maturity=0 0.34s
+[A jev 327/837] noul=0.010 maturity=0 0.32s
+[A jev 328/837] noul=0.010 maturity=0 0.28s
+[A jev 329/837] noul=0.010 maturity=0 0.30s
+[A jev 330/837] noul=0.010 maturity=0 0.31s
+[A jev 331/837] noul=0.030 maturity=0 0.30s
+[A jev 332/837] noul=0.010 maturity=0 0.29s
+[A jev 333/837] noul=0.020 maturity=0 0.33s
+[A jev 334/837] noul=0.010 maturity=0 0.27s
+[A jev 335/837] noul=0.010 maturity=0 0.28s
+[A jev 336/837] noul=0.020 maturity=0 0.29s
+[A jev 337/837] noul=0.730 maturity=3 0.29s
+[A jev 338/837] noul=0.010 maturity=0 0.28s
+[A jev 339/837] noul=0.010 maturity=0 0.27s
+[A jev 340/837] noul=0.020 maturity=0 0.30s
+[A jev 341/837] noul=0.010 maturity=0 0.28s
+[A jev 342/837] noul=0.020 maturity=0 0.32s
+[A jev 343/837] noul=0.010 maturity=0 0.27s
+[A jev 344/837] noul=0.010 maturity=0 0.30s
+[A jev 345/837] noul=0.020 maturity=0 0.33s
+[A jev 346/837] noul=0.010 maturity=0 0.28s
+[A jev 347/837] noul=0.020 maturity=0 0.27s
+[A jev 348/837] noul=0.010 maturity=0 0.28s
+[A jev 349/837] noul=0.480 maturity=3 0.28s
+[A jev 350/837] noul=0.020 maturity=0 0.31s
+[A jev 351/837] noul=0.540 maturity=3 0.29s
+[A jev 352/837] noul=0.060 maturity=0 0.32s
+[A jev 353/837] noul=0.020 maturity=0 0.32s
+[A jev 354/837] noul=0.970 maturity=3 0.30s
+[A jev 355/837] noul=0.980 maturity=4 0.29s
+[A jev 356/837] noul=0.940 maturity=3 0.30s
+[A jev 357/837] noul=0.010 maturity=0 0.29s
+[A jev 358/837] noul=0.010 maturity=0 0.28s
+[A jev 359/837] noul=0.010 maturity=0 0.30s
+[A jev 360/837] noul=0.020 maturity=0 0.29s
+[A jev 361/837] noul=0.010 maturity=0 0.28s
+[A jev 362/837] noul=0.010 maturity=0 0.40s
+[A jev 363/837] noul=0.040 maturity=0 0.32s
+[A jev 364/837] noul=0.030 maturity=0 0.30s
+[A jev 365/837] noul=0.020 maturity=0 0.31s
+[A jev 366/837] noul=0.010 maturity=0 0.28s
+[A jev 367/837] noul=0.010 maturity=0 0.28s
+[A jev 368/837] noul=0.010 maturity=0 0.30s
+[A jev 369/837] noul=0.010 maturity=0 0.30s
+[A jev 370/837] noul=0.010 maturity=0 0.28s
+[A jev 371/837] noul=0.010 maturity=0 0.49s
+[A jev 372/837] noul=0.010 maturity=0 0.28s
+[A jev 373/837] noul=0.010 maturity=0 0.30s
+[A jev 374/837] noul=0.010 maturity=0 0.32s
+[A jev 375/837] noul=0.010 maturity=0 0.28s
+[A jev 376/837] noul=0.010 maturity=0 0.29s
+[A jev 377/837] noul=0.010 maturity=0 0.30s
+[A jev 378/837] noul=0.010 maturity=0 0.29s
+[A jev 379/837] noul=0.010 maturity=0 0.30s
+[A jev 380/837] noul=0.010 maturity=0 0.29s
+[A jev 381/837] noul=0.020 maturity=0 0.27s
+[A jev 382/837] noul=0.010 maturity=0 0.27s
+[A jev 383/837] noul=0.010 maturity=0 0.27s
+[A jev 384/837] noul=0.010 maturity=0 0.31s
+[A jev 385/837] noul=0.010 maturity=0 0.31s
+[A jev 386/837] noul=0.010 maturity=0 0.30s
+[A jev 387/837] noul=0.010 maturity=0 0.31s
+[A jev 388/837] noul=0.010 maturity=0 0.29s
+[A jev 389/837] noul=0.010 maturity=0 0.28s
+[A jev 390/837] noul=0.020 maturity=0 0.30s
+[A jev 391/837] noul=0.010 maturity=0 0.31s
+[A jev 392/837] noul=0.010 maturity=0 0.30s
+[A jev 393/837] noul=0.010 maturity=0 0.32s
+[A jev 394/837] noul=0.010 maturity=0 0.31s
+[A jev 395/837] noul=0.010 maturity=0 0.30s
+[A jev 396/837] noul=0.010 maturity=0 0.30s
+[A jev 397/837] noul=0.010 maturity=0 0.31s
+[A jev 398/837] noul=0.010 maturity=0 0.30s
+[A jev 399/837] noul=0.010 maturity=0 0.29s
+[A jev 400/837] noul=0.010 maturity=0 0.30s
+[A jev 401/837] noul=0.010 maturity=0 0.32s
+[A jev 402/837] noul=0.010 maturity=0 0.27s
+[A jev 403/837] noul=0.010 maturity=0 0.31s
+[A jev 404/837] noul=0.010 maturity=0 0.29s
+[A jev 405/837] noul=0.010 maturity=0 0.29s
+[A jev 406/837] noul=0.010 maturity=0 0.28s
+[A jev 407/837] noul=0.010 maturity=0 0.28s
+[A jev 408/837] noul=0.010 maturity=0 0.29s
+[A jev 409/837] noul=0.010 maturity=0 0.29s
+[A jev 410/837] noul=0.010 maturity=0 0.30s
+[A jev 411/837] noul=0.010 maturity=0 0.31s
+[A jev 412/837] noul=0.010 maturity=0 0.28s
+[A jev 413/837] noul=0.010 maturity=0 0.27s
+[A jev 414/837] noul=0.010 maturity=0 0.29s
+[A jev 415/837] noul=0.010 maturity=0 0.28s
+[A jev 416/837] noul=0.010 maturity=0 0.31s
+[A jev 417/837] noul=0.010 maturity=0 0.30s
+[A jev 418/837] noul=0.010 maturity=0 0.29s
+[A jev 419/837] noul=0.010 maturity=0 0.29s
+[A jev 420/837] noul=0.010 maturity=0 0.29s
+[A jev 421/837] noul=0.010 maturity=0 0.29s
+[A jev 422/837] noul=0.010 maturity=0 0.28s
+[A jev 423/837] noul=0.010 maturity=0 0.29s
+[A jev 424/837] noul=0.020 maturity=0 0.30s
+[A jev 425/837] noul=0.030 maturity=0 0.28s
+[A jev 426/837] noul=0.020 maturity=0 0.31s
+[A jev 427/837] noul=0.010 maturity=0 0.28s
+[A jev 428/837] noul=0.020 maturity=0 0.30s
+[A jev 429/837] noul=0.020 maturity=0 0.31s
+[A jev 430/837] noul=0.010 maturity=0 0.27s
+[A jev 431/837] noul=0.010 maturity=0 0.27s
+[A jev 432/837] noul=0.010 maturity=0 0.31s
+[A jev 433/837] noul=0.010 maturity=0 0.30s
+[A jev 434/837] noul=0.010 maturity=0 0.29s
+[A jev 435/837] noul=0.030 maturity=0 0.29s
+[A jev 436/837] noul=0.010 maturity=0 0.30s
+[A jev 437/837] noul=0.010 maturity=0 0.28s
+[A jev 438/837] noul=0.010 maturity=0 0.28s
+[A jev 439/837] noul=0.010 maturity=0 0.31s
+[A jev 440/837] noul=0.010 maturity=0 0.30s
+[A jev 441/837] noul=0.010 maturity=0 0.30s
+[A jev 442/837] noul=0.010 maturity=0 0.31s
+[A jev 443/837] noul=0.010 maturity=0 0.27s
+[A jev 444/837] noul=0.000 maturity=0 0.29s
+[A jev 445/837] noul=0.010 maturity=0 0.29s
+[A jev 446/837] noul=0.010 maturity=0 0.30s
+[A jev 447/837] noul=0.010 maturity=0 0.34s
+[A jev 448/837] noul=0.010 maturity=0 0.27s
+[A jev 449/837] noul=0.010 maturity=0 0.28s
+[A jev 450/837] noul=0.670 maturity=1 0.29s
+[A jev 451/837] noul=0.590 maturity=3 0.27s
+[A jev 452/837] noul=0.010 maturity=0 0.33s
+[A jev 453/837] noul=0.010 maturity=0 0.30s
+[A jev 454/837] noul=0.010 maturity=0 0.27s
+[A jev 455/837] noul=0.010 maturity=0 0.28s
+[A jev 456/837] noul=0.010 maturity=0 0.29s
+[A jev 457/837] noul=0.010 maturity=0 0.28s
+[A jev 458/837] noul=0.010 maturity=0 0.30s
+[A jev 459/837] noul=0.010 maturity=0 0.27s
+[A jev 460/837] noul=0.010 maturity=0 0.28s
+[A jev 461/837] noul=0.010 maturity=0 0.30s
+[A jev 462/837] noul=0.010 maturity=0 0.30s
+[A jev 463/837] noul=0.010 maturity=0 0.29s
+[A jev 464/837] noul=0.010 maturity=0 0.28s
+[A jev 465/837] noul=0.010 maturity=0 0.28s
+[A jev 466/837] noul=0.010 maturity=0 0.30s
+[A jev 467/837] noul=0.010 maturity=0 0.27s
+[A jev 468/837] noul=0.010 maturity=0 0.29s
+[A jev 469/837] noul=0.010 maturity=0 0.28s
+[A jev 470/837] noul=0.010 maturity=0 0.32s
+[A jev 471/837] noul=0.010 maturity=0 0.27s
+[A jev 472/837] noul=0.010 maturity=0 0.32s
+[A jev 473/837] noul=0.010 maturity=0 0.31s
+[A jev 474/837] noul=0.010 maturity=0 0.28s
+[A jev 475/837] noul=0.010 maturity=0 0.29s
+[A jev 476/837] noul=0.040 maturity=0 0.28s
+[A jev 477/837] noul=0.580 maturity=3 0.30s
+[A jev 478/837] noul=0.010 maturity=0 0.29s
+[A jev 479/837] noul=0.010 maturity=0 0.31s
+[A jev 480/837] noul=0.010 maturity=0 0.30s
+[A jev 481/837] noul=0.010 maturity=0 0.29s
+[A jev 482/837] noul=0.010 maturity=0 0.32s
+[A jev 483/837] noul=0.010 maturity=0 0.29s
+[A jev 484/837] noul=0.010 maturity=0 0.28s
+[A jev 485/837] noul=0.010 maturity=0 0.30s
+[A jev 486/837] noul=0.010 maturity=0 0.31s
+[A jev 487/837] noul=0.010 maturity=0 0.29s
+[A jev 488/837] noul=0.010 maturity=0 0.31s
+[A jev 489/837] noul=0.020 maturity=0 0.30s
+[A jev 490/837] noul=0.020 maturity=0 0.31s
+[A jev 491/837] noul=0.010 maturity=0 0.30s
+[A jev 492/837] noul=0.010 maturity=0 0.28s
+[A jev 493/837] noul=0.010 maturity=0 0.27s
+[A jev 494/837] noul=0.010 maturity=0 0.28s
+[A jev 495/837] noul=0.010 maturity=0 0.31s
+[A jev 496/837] noul=0.010 maturity=0 0.28s
+[A jev 497/837] noul=0.010 maturity=0 0.30s
+[A jev 498/837] noul=0.010 maturity=0 0.30s
+[A jev 499/837] noul=0.010 maturity=0 0.31s
+[A jev 500/837] noul=0.010 maturity=0 0.30s
+[A jev 501/837] noul=0.010 maturity=0 0.30s
+[A jev 502/837] noul=0.010 maturity=0 0.30s
+[A jev 503/837] noul=0.010 maturity=0 0.29s
+[A jev 504/837] noul=0.010 maturity=0 0.30s
+[A jev 505/837] noul=0.010 maturity=0 0.28s
+[A jev 506/837] noul=0.010 maturity=0 0.28s
+[A jev 507/837] noul=0.010 maturity=0 0.28s
+[A jev 508/837] noul=0.010 maturity=0 0.29s
+[A jev 509/837] noul=0.010 maturity=0 0.29s
+[A jev 510/837] noul=0.010 maturity=0 0.30s
+[A jev 511/837] noul=0.010 maturity=0 0.29s
+[A jev 512/837] noul=0.010 maturity=0 0.28s
+[A jev 513/837] noul=0.010 maturity=0 0.41s
+[A jev 514/837] noul=0.010 maturity=0 0.30s
+[A jev 515/837] noul=0.010 maturity=0 0.32s
+[A jev 516/837] noul=0.010 maturity=0 0.29s
+[A jev 517/837] noul=0.010 maturity=0 0.27s
+[A jev 518/837] noul=0.010 maturity=0 0.30s
+[A jev 519/837] noul=0.010 maturity=0 0.38s
+[A jev 520/837] noul=0.010 maturity=0 0.27s
+[A jev 521/837] noul=0.010 maturity=0 0.28s
+[A jev 522/837] noul=0.010 maturity=0 0.29s
+[A jev 523/837] noul=0.010 maturity=0 0.29s
+[A jev 524/837] noul=0.010 maturity=0 0.29s
+[A jev 525/837] noul=0.010 maturity=0 0.27s
+[A jev 526/837] noul=0.010 maturity=0 0.29s
+[A jev 527/837] noul=0.010 maturity=0 0.28s
+[A jev 528/837] noul=0.010 maturity=0 0.29s
+[A jev 529/837] noul=0.010 maturity=0 0.28s
+[A jev 530/837] noul=0.010 maturity=0 0.28s
+[A jev 531/837] noul=0.010 maturity=0 0.27s
+[A jev 532/837] noul=0.010 maturity=0 0.30s
+[A jev 533/837] noul=0.010 maturity=0 0.28s
+[A jev 534/837] noul=0.010 maturity=0 0.31s
+[A jev 535/837] noul=0.010 maturity=0 0.28s
+[A jev 536/837] noul=0.020 maturity=0 0.32s
+[A jev 537/837] noul=0.010 maturity=0 0.29s
+[A jev 538/837] noul=0.010 maturity=0 0.27s
+[A jev 539/837] noul=0.010 maturity=0 0.29s
+[A jev 540/837] noul=0.010 maturity=0 0.30s
+[A jev 541/837] noul=0.010 maturity=0 0.29s
+[A jev 542/837] noul=0.010 maturity=0 0.29s
+[A jev 543/837] noul=0.010 maturity=0 0.28s
+[A jev 544/837] noul=0.010 maturity=0 0.30s
+[A jev 545/837] noul=0.010 maturity=0 0.30s
+[A jev 546/837] noul=0.810 maturity=3 0.30s
+[A jev 547/837] noul=0.010 maturity=0 0.29s
+[A jev 548/837] noul=0.010 maturity=0 0.28s
+[A jev 549/837] noul=0.020 maturity=0 0.29s
+[A jev 550/837] noul=0.010 maturity=0 0.28s
+[A jev 551/837] noul=0.010 maturity=0 0.28s
+[A jev 552/837] noul=0.010 maturity=0 0.28s
+[A jev 553/837] noul=0.010 maturity=0 0.29s
+[A jev 554/837] noul=0.020 maturity=0 0.29s
+[A jev 555/837] noul=0.010 maturity=0 0.32s
+[A jev 556/837] noul=0.010 maturity=0 0.30s
+[A jev 557/837] noul=0.010 maturity=0 0.28s
+[A jev 558/837] noul=0.010 maturity=0 0.31s
+[A jev 559/837] noul=0.010 maturity=0 0.29s
+[A jev 560/837] noul=0.010 maturity=0 0.30s
+[A jev 561/837] noul=0.010 maturity=0 0.31s
+[A jev 562/837] noul=0.010 maturity=0 0.31s
+[A jev 563/837] noul=0.010 maturity=0 0.32s
+[A jev 564/837] noul=0.010 maturity=0 0.28s
+[A jev 565/837] noul=0.010 maturity=0 0.28s
+[A jev 566/837] noul=0.010 maturity=0 0.30s
+[A jev 567/837] noul=0.010 maturity=0 0.29s
+[A jev 568/837] noul=0.010 maturity=0 0.27s
+[A jev 569/837] noul=0.010 maturity=0 0.32s
+[A jev 570/837] noul=0.010 maturity=0 0.30s
+[A jev 571/837] noul=0.010 maturity=0 0.30s
+[A jev 572/837] noul=0.020 maturity=0 0.29s
+[A jev 573/837] noul=0.010 maturity=0 0.32s
+[A jev 574/837] noul=0.020 maturity=0 0.29s
+[A jev 575/837] noul=0.020 maturity=0 0.29s
+[A jev 576/837] noul=0.130 maturity=0 0.31s
+[A jev 577/837] noul=0.010 maturity=0 0.27s
+[A jev 578/837] noul=0.010 maturity=0 0.30s
+[A jev 579/837] noul=0.010 maturity=0 0.29s
+[A jev 580/837] noul=0.010 maturity=0 0.29s
+[A jev 581/837] noul=0.010 maturity=0 0.28s
+[A jev 582/837] noul=0.010 maturity=0 0.30s
+[A jev 583/837] noul=0.010 maturity=0 0.29s
+[A jev 584/837] noul=0.010 maturity=0 0.32s
+[A jev 585/837] noul=0.010 maturity=0 0.31s
+[A jev 586/837] noul=0.010 maturity=0 0.40s
+[A jev 587/837] noul=0.010 maturity=0 0.30s
+[A jev 588/837] noul=0.010 maturity=0 0.32s
+[A jev 589/837] noul=0.010 maturity=0 0.30s
+[A jev 590/837] noul=0.010 maturity=0 0.28s
+[A jev 591/837] noul=0.010 maturity=0 0.29s
+[A jev 592/837] noul=0.010 maturity=0 0.26s
+[A jev 593/837] noul=0.010 maturity=0 0.30s
+[A jev 594/837] noul=0.010 maturity=0 0.29s
+[A jev 595/837] noul=0.010 maturity=0 0.27s
+[A jev 596/837] noul=0.010 maturity=0 0.28s
+[A jev 597/837] noul=0.010 maturity=0 0.28s
+[A jev 598/837] noul=0.010 maturity=0 0.30s
+[A jev 599/837] noul=0.010 maturity=0 0.29s
+[A jev 600/837] noul=0.010 maturity=0 0.30s
+[A jev 601/837] noul=0.010 maturity=0 0.28s
+[A jev 602/837] noul=0.010 maturity=0 0.28s
+[A jev 603/837] noul=0.010 maturity=0 0.29s
+[A jev 604/837] noul=0.010 maturity=0 0.28s
+[A jev 605/837] noul=0.010 maturity=0 0.29s
+[A jev 606/837] noul=0.010 maturity=0 0.29s
+[A jev 607/837] noul=0.010 maturity=0 0.30s
+[A jev 608/837] noul=0.010 maturity=0 0.30s
+[A jev 609/837] noul=0.010 maturity=0 0.32s
+[A jev 610/837] noul=0.010 maturity=0 0.27s
+[A jev 611/837] noul=0.010 maturity=0 0.32s
+[A jev 612/837] noul=0.010 maturity=0 0.29s
+[A jev 613/837] noul=0.010 maturity=0 0.29s
+[A jev 614/837] noul=0.010 maturity=0 0.28s
+[A jev 615/837] noul=0.010 maturity=0 0.29s
+[A jev 616/837] noul=0.010 maturity=0 0.30s
+[A jev 617/837] noul=0.010 maturity=0 0.39s
+[A jev 618/837] noul=0.010 maturity=0 0.29s
+[A jev 619/837] noul=0.010 maturity=0 0.27s
+[A jev 620/837] noul=0.010 maturity=0 0.31s
+[A jev 621/837] noul=0.010 maturity=0 0.31s
+[A jev 622/837] noul=0.010 maturity=0 0.29s
+[A jev 623/837] noul=0.010 maturity=0 0.29s
+[A jev 624/837] noul=0.010 maturity=0 0.28s
+[A jev 625/837] noul=0.010 maturity=0 0.27s
+[A jev 626/837] noul=0.010 maturity=0 0.27s
+[A jev 627/837] noul=0.010 maturity=0 0.32s
+[A jev 628/837] noul=0.010 maturity=0 0.31s
+[A jev 629/837] noul=0.010 maturity=0 0.30s
+[A jev 630/837] noul=0.010 maturity=0 0.30s
+[A jev 631/837] noul=0.010 maturity=0 0.28s
+[A jev 632/837] noul=0.010 maturity=0 0.30s
+[A jev 633/837] noul=0.010 maturity=0 0.31s
+[A jev 634/837] noul=0.010 maturity=0 0.30s
+[A jev 635/837] noul=0.010 maturity=0 0.31s
+[A jev 636/837] noul=0.010 maturity=0 0.31s
+[A jev 637/837] noul=0.000 maturity=0 0.31s
+[A jev 638/837] noul=0.010 maturity=0 0.30s
+[A jev 639/837] noul=0.010 maturity=0 0.30s
+[A jev 640/837] noul=0.000 maturity=0 0.30s
+[A jev 641/837] noul=0.010 maturity=0 0.31s
+[A jev 642/837] noul=0.010 maturity=0 0.29s
+[A jev 643/837] noul=0.010 maturity=0 0.28s
+[A jev 644/837] noul=0.010 maturity=0 0.30s
+[A jev 645/837] noul=0.010 maturity=0 0.31s
+[A jev 646/837] noul=0.010 maturity=0 0.28s
+[A jev 647/837] noul=0.010 maturity=0 0.30s
+[A jev 648/837] noul=0.010 maturity=0 0.28s
+[A jev 649/837] noul=0.010 maturity=0 0.30s
+[A jev 650/837] noul=0.010 maturity=0 0.28s
+[A jev 651/837] noul=0.010 maturity=0 0.27s
+[A jev 652/837] noul=0.010 maturity=0 0.28s
+[A jev 653/837] noul=0.010 maturity=0 0.30s
+[A jev 654/837] noul=0.010 maturity=0 0.30s
+[A jev 655/837] noul=0.010 maturity=0 0.28s
+[A jev 656/837] noul=0.010 maturity=0 0.29s
+[A jev 657/837] noul=0.010 maturity=0 0.28s
+[A jev 658/837] noul=0.010 maturity=0 0.30s
+[A jev 659/837] noul=0.010 maturity=0 0.30s
+[A jev 660/837] noul=0.010 maturity=0 0.29s
+[A jev 661/837] noul=0.010 maturity=0 0.28s
+[A jev 662/837] noul=0.010 maturity=0 0.30s
+[A jev 663/837] noul=0.010 maturity=0 0.29s
+[A jev 664/837] noul=0.010 maturity=0 0.31s
+[A jev 665/837] noul=0.010 maturity=0 0.32s
+[A jev 666/837] noul=0.010 maturity=0 0.28s
+[A jev 667/837] noul=0.010 maturity=0 0.32s
+[A jev 668/837] noul=0.010 maturity=0 0.30s
+[A jev 669/837] noul=0.010 maturity=0 0.29s
+[A jev 670/837] noul=0.010 maturity=0 0.30s
+[A jev 671/837] noul=0.010 maturity=0 0.30s
+[A jev 672/837] noul=0.010 maturity=0 0.27s
+[A jev 673/837] noul=0.010 maturity=0 0.29s
+[A jev 674/837] noul=0.010 maturity=0 0.30s
+[A jev 675/837] noul=0.010 maturity=0 0.30s
+[A jev 676/837] noul=0.010 maturity=0 0.29s
+[A jev 677/837] noul=0.010 maturity=0 0.31s
+[A jev 678/837] noul=0.010 maturity=0 0.29s
+[A jev 679/837] noul=0.010 maturity=0 0.29s
+[A jev 680/837] noul=0.010 maturity=0 0.28s
+[A jev 681/837] noul=0.010 maturity=0 0.31s
+[A jev 682/837] noul=0.010 maturity=0 0.28s
+[A jev 683/837] noul=0.010 maturity=0 0.29s
+[A jev 684/837] noul=0.010 maturity=0 0.30s
+[A jev 685/837] noul=0.010 maturity=0 0.30s
+[A jev 686/837] noul=0.010 maturity=0 0.28s
+[A jev 687/837] noul=0.010 maturity=0 0.28s
+[A jev 688/837] noul=0.010 maturity=0 0.29s
+[A jev 689/837] noul=0.010 maturity=0 0.27s
+[A jev 690/837] noul=0.010 maturity=0 0.30s
+[A jev 691/837] noul=0.010 maturity=0 0.27s
+[A jev 692/837] noul=0.010 maturity=0 0.31s
+[A jev 693/837] noul=0.010 maturity=0 0.27s
+[A jev 694/837] noul=0.010 maturity=0 0.31s
+[A jev 695/837] noul=0.010 maturity=0 0.28s
+[A jev 696/837] noul=0.010 maturity=0 0.27s
+[A jev 697/837] noul=0.010 maturity=0 0.30s
+[A jev 698/837] noul=0.010 maturity=0 0.28s
+[A jev 699/837] noul=0.010 maturity=0 0.28s
+[A jev 700/837] noul=0.010 maturity=0 0.31s
+[A jev 701/837] noul=0.010 maturity=0 0.28s
+[A jev 702/837] noul=0.010 maturity=0 0.28s
+[A jev 703/837] noul=0.010 maturity=0 0.27s
+[A jev 704/837] noul=0.010 maturity=0 0.29s
+[A jev 705/837] noul=0.010 maturity=0 0.30s
+[A jev 706/837] noul=0.010 maturity=0 0.30s
+[A jev 707/837] noul=0.010 maturity=0 0.29s
+[A jev 708/837] noul=0.010 maturity=0 0.30s
+[A jev 709/837] noul=0.010 maturity=0 0.30s
+[A jev 710/837] noul=0.010 maturity=0 0.32s
+[A jev 711/837] noul=0.010 maturity=0 0.29s
+[A jev 712/837] noul=0.010 maturity=0 0.28s
+[A jev 713/837] noul=0.010 maturity=0 0.31s
+[A jev 714/837] noul=0.010 maturity=0 0.32s
+[A jev 715/837] noul=0.010 maturity=0 0.29s
+[A jev 716/837] noul=0.010 maturity=0 0.30s
+[A jev 717/837] noul=0.010 maturity=0 0.28s
+[A jev 718/837] noul=0.010 maturity=0 0.31s
+[A jev 719/837] noul=0.010 maturity=0 0.30s
+[A jev 720/837] noul=0.010 maturity=0 0.29s
+[A jev 721/837] noul=0.010 maturity=0 0.32s
+[A jev 722/837] noul=0.010 maturity=0 0.28s
+[A jev 723/837] noul=0.010 maturity=0 0.30s
+[A jev 724/837] noul=0.010 maturity=0 0.29s
+[A jev 725/837] noul=0.010 maturity=0 0.28s
+[A jev 726/837] noul=0.010 maturity=0 0.29s
+[A jev 727/837] noul=0.010 maturity=0 0.31s
+[A jev 728/837] noul=0.010 maturity=0 0.30s
+[A jev 729/837] noul=0.010 maturity=0 0.29s
+[A jev 730/837] noul=0.010 maturity=0 0.30s
+[A jev 731/837] noul=0.010 maturity=0 0.29s
+[A jev 732/837] noul=0.010 maturity=0 0.29s
+[A jev 733/837] noul=0.010 maturity=0 0.29s
+[A jev 734/837] noul=0.010 maturity=0 0.28s
+[A jev 735/837] noul=0.010 maturity=0 0.36s
+[A jev 736/837] noul=0.010 maturity=0 0.32s
+[A jev 737/837] noul=0.010 maturity=0 0.29s
+[A jev 738/837] noul=0.010 maturity=0 0.37s
+[A jev 739/837] noul=0.010 maturity=0 0.29s
+[A jev 740/837] noul=0.010 maturity=0 0.29s
+[A jev 741/837] noul=0.000 maturity=0 0.28s
+[A jev 742/837] noul=0.010 maturity=0 0.28s
+[A jev 743/837] noul=0.010 maturity=0 0.30s
+[A jev 744/837] noul=0.010 maturity=0 0.32s
+[A jev 745/837] noul=0.010 maturity=0 0.29s
+[A jev 746/837] noul=0.010 maturity=0 0.30s
+[A jev 747/837] noul=0.010 maturity=0 0.29s
+[A jev 748/837] noul=0.010 maturity=0 0.28s
+[A jev 749/837] noul=0.010 maturity=0 0.31s
+[A jev 750/837] noul=0.010 maturity=0 0.31s
+[A jev 751/837] noul=0.010 maturity=0 0.30s
+[A jev 752/837] noul=0.010 maturity=0 0.29s
+[A jev 753/837] noul=0.010 maturity=0 0.28s
+[A jev 754/837] noul=0.010 maturity=0 0.29s
+[A jev 755/837] noul=0.010 maturity=0 0.30s
+[A jev 756/837] noul=0.010 maturity=0 0.30s
+[A jev 757/837] noul=0.010 maturity=0 0.28s
+[A jev 758/837] noul=0.010 maturity=0 0.30s
+[A jev 759/837] noul=0.010 maturity=0 0.29s
+[A jev 760/837] noul=0.010 maturity=0 0.26s
+[A jev 761/837] noul=0.010 maturity=0 0.27s
+[A jev 762/837] noul=0.010 maturity=0 0.30s
+[A jev 763/837] noul=0.000 maturity=0 0.32s
+[A jev 764/837] noul=0.010 maturity=0 0.28s
+[A jev 765/837] noul=0.010 maturity=0 0.29s
+[A jev 766/837] noul=0.010 maturity=0 0.33s
+[A jev 767/837] noul=0.010 maturity=0 0.27s
+[A jev 768/837] noul=0.010 maturity=0 0.28s
+[A jev 769/837] noul=0.010 maturity=0 0.31s
+[A jev 770/837] noul=0.010 maturity=0 0.29s
+[A jev 771/837] noul=0.010 maturity=0 0.28s
+[A jev 772/837] noul=0.010 maturity=0 0.28s
+[A jev 773/837] noul=0.010 maturity=0 0.27s
+[A jev 774/837] noul=0.010 maturity=0 0.31s
+[A jev 775/837] noul=0.010 maturity=0 0.28s
+[A jev 776/837] noul=0.010 maturity=0 0.44s
+[A jev 777/837] noul=0.010 maturity=0 0.31s
+[A jev 778/837] noul=0.010 maturity=0 0.28s
+[A jev 779/837] noul=0.010 maturity=0 0.29s
+[A jev 780/837] noul=0.010 maturity=0 0.31s
+[A jev 781/837] noul=0.010 maturity=0 0.31s
+[A jev 782/837] noul=0.010 maturity=0 0.29s
+[A jev 783/837] noul=0.010 maturity=0 0.27s
+[A jev 784/837] noul=0.010 maturity=0 0.29s
+[A jev 785/837] noul=0.010 maturity=0 0.31s
+[A jev 786/837] noul=0.010 maturity=0 0.28s
+[A jev 787/837] noul=0.010 maturity=0 0.29s
+[A jev 788/837] noul=0.010 maturity=0 0.30s
+[A jev 789/837] noul=0.010 maturity=0 0.29s
+[A jev 790/837] noul=0.010 maturity=0 0.28s
+[A jev 791/837] noul=0.010 maturity=0 0.31s
+[A jev 792/837] noul=0.010 maturity=0 0.29s
+[A jev 793/837] noul=0.010 maturity=0 0.28s
+[A jev 794/837] noul=0.010 maturity=0 0.29s
+[A jev 795/837] noul=0.010 maturity=0 0.29s
+[A jev 796/837] noul=0.020 maturity=0 0.31s
+[A jev 797/837] noul=0.010 maturity=0 0.28s
+[A jev 798/837] noul=0.010 maturity=0 0.29s
+[A jev 799/837] noul=0.010 maturity=0 0.30s
+[A jev 800/837] noul=0.010 maturity=0 0.32s
+[A jev 801/837] noul=0.010 maturity=0 0.28s
+[A jev 802/837] noul=0.010 maturity=0 0.29s
+[A jev 803/837] noul=0.010 maturity=0 0.31s
+[A jev 804/837] noul=0.010 maturity=0 0.29s
+[A jev 805/837] noul=0.010 maturity=0 0.30s
+[A jev 806/837] noul=0.010 maturity=0 0.32s
+[A jev 807/837] noul=0.010 maturity=0 0.30s
+[A jev 808/837] noul=0.010 maturity=0 0.31s
+[A jev 809/837] noul=0.010 maturity=0 0.29s
+[A jev 810/837] noul=0.010 maturity=0 0.29s
+[A jev 811/837] noul=0.010 maturity=0 0.30s
+[A jev 812/837] noul=0.010 maturity=0 0.28s
+[A jev 813/837] noul=0.010 maturity=0 0.29s
+[A jev 814/837] noul=0.010 maturity=0 0.32s
+[A jev 815/837] noul=0.010 maturity=0 0.29s
+[A jev 816/837] noul=0.010 maturity=0 0.31s
+[A jev 817/837] noul=0.010 maturity=0 0.31s
+[A jev 818/837] noul=0.010 maturity=0 0.28s
+[A jev 819/837] noul=0.010 maturity=0 0.29s
+[A jev 820/837] noul=0.010 maturity=0 0.27s
+[A jev 821/837] noul=0.000 maturity=0 0.30s
+[A jev 822/837] noul=0.010 maturity=0 0.31s
+[A jev 823/837] noul=0.010 maturity=0 0.28s
+[A jev 824/837] noul=0.010 maturity=0 0.29s
+[A jev 825/837] noul=0.010 maturity=0 0.28s
+[A jev 826/837] noul=0.010 maturity=0 0.30s
+[A jev 827/837] noul=0.010 maturity=0 0.26s
+[A jev 828/837] noul=0.010 maturity=0 0.27s
+[A jev 829/837] noul=0.010 maturity=0 0.29s
+[A jev 830/837] noul=0.010 maturity=0 0.28s
+[A jev 831/837] noul=0.010 maturity=0 0.27s
+[A jev 832/837] noul=0.010 maturity=0 0.42s
+[A jev 833/837] noul=0.010 maturity=0 0.31s
+[A jev 834/837] noul=0.010 maturity=0 0.29s
+[A jev 835/837] noul=0.010 maturity=0 0.29s
+[A jev 836/837] noul=0.010 maturity=0 0.27s
+[A jev 837/837] noul=0.010 maturity=0 0.28s
+RunCounters(done=832, skipped=5, failed=0)
+
+Part A Qwen: 837 chunks, model qwen3.5:9b
+Ollama warm-up (qwen3.5:9b) took 4.1s; excluded from timing.
+[A qwen 6/837] model in use: qwen3.5:9b
+[A qwen 6/837] initiative=False score=0 quote_ok=None 15.57s
+[A qwen 7/837] initiative=False score=0 quote_ok=None 9.48s
+[A qwen 8/837] initiative=False score=0 quote_ok=None 11.13s
+[A qwen 9/837] initiative=False score=0 quote_ok=None 10.80s
+[A qwen 10/837] initiative=False score=0 quote_ok=None 12.12s
+[A qwen 11/837] initiative=False score=0 quote_ok=None 11.04s
+[A qwen 12/837] initiative=False score=0 quote_ok=None 10.80s
+[A qwen 13/837] initiative=False score=0 quote_ok=None 13.22s
+[A qwen 14/837] initiative=False score=0 quote_ok=None 11.61s
+[A qwen 15/837] initiative=False score=0 quote_ok=None 13.80s
+[A qwen 16/837] initiative=False score=0 quote_ok=None 11.86s
+[A qwen 17/837] initiative=False score=0 quote_ok=None 11.37s
+[A qwen 18/837] initiative=False score=0 quote_ok=None 13.13s
+[A qwen 19/837] initiative=False score=0 quote_ok=None 12.92s
+[A qwen 20/837] initiative=False score=0 quote_ok=None 11.03s
+[A qwen 21/837] initiative=False score=0 quote_ok=None 11.76s
+[A qwen 22/837] initiative=False score=0 quote_ok=None 11.64s
+[A qwen 23/837] initiative=False score=0 quote_ok=None 11.17s
+[A qwen 24/837] initiative=False score=0 quote_ok=None 12.01s
+[A qwen 25/837] initiative=False score=0 quote_ok=None 12.80s
+[A qwen 26/837] initiative=False score=0 quote_ok=None 13.01s
+[A qwen 27/837] initiative=False score=0 quote_ok=None 13.06s
+[A qwen 28/837] initiative=False score=0 quote_ok=None 12.71s
+[A qwen 29/837] initiative=False score=0 quote_ok=None 14.61s
+[A qwen 30/837] initiative=False score=0 quote_ok=None 12.70s
+[A qwen 31/837] initiative=False score=0 quote_ok=None 12.29s
+[A qwen 32/837] initiative=False score=0 quote_ok=None 11.43s
+[A qwen 33/837] initiative=False score=0 quote_ok=None 11.96s
+[A qwen 34/837] initiative=False score=0 quote_ok=None 12.09s
+[A qwen 35/837] initiative=False score=0 quote_ok=None 13.13s
+[A qwen 36/837] initiative=False score=0 quote_ok=None 11.24s
+[A qwen 37/837] initiative=False score=0 quote_ok=None 11.95s
+[A qwen 38/837] initiative=False score=0 quote_ok=None 12.64s
+[A qwen 39/837] initiative=False score=0 quote_ok=None 10.39s
+[A qwen 40/837] initiative=False score=0 quote_ok=None 10.48s
+[A qwen 41/837] initiative=False score=0 quote_ok=None 9.66s
+[A qwen 42/837] initiative=False score=0 quote_ok=None 12.68s
+[A qwen 43/837] initiative=False score=0 quote_ok=None 10.34s
+[A qwen 44/837] initiative=False score=0 quote_ok=None 10.56s
+[A qwen 45/837] initiative=False score=0 quote_ok=None 11.36s
+[A qwen 46/837] initiative=False score=0 quote_ok=None 9.65s
+[A qwen 47/837] initiative=False score=0 quote_ok=None 12.19s
+[A qwen 48/837] initiative=False score=0 quote_ok=None 9.63s
+[A qwen 49/837] initiative=False score=0 quote_ok=None 11.55s
+[A qwen 50/837] initiative=False score=0 quote_ok=None 10.81s
+[A qwen 51/837] initiative=False score=0 quote_ok=None 8.79s
+[A qwen 52/837] initiative=False score=0 quote_ok=None 8.94s
+[A qwen 53/837] initiative=False score=0 quote_ok=None 10.45s
+[A qwen 54/837] initiative=False score=0 quote_ok=None 10.26s
+[A qwen 55/837] initiative=False score=0 quote_ok=None 9.30s
+[A qwen 56/837] initiative=True score=2 quote_ok=True 11.84s
+[A qwen 57/837] initiative=True score=3 quote_ok=True 15.71s
+[A qwen 58/837] initiative=False score=0 quote_ok=None 10.20s
+[A qwen 59/837] initiative=False score=0 quote_ok=None 11.77s
+[A qwen 60/837] initiative=False score=0 quote_ok=None 9.62s
+[A qwen 61/837] initiative=False score=0 quote_ok=None 11.08s
+[A qwen 62/837] initiative=False score=0 quote_ok=None 11.78s
+[A qwen 63/837] initiative=False score=0 quote_ok=None 11.61s
+[A qwen 64/837] initiative=False score=0 quote_ok=None 12.99s
+[A qwen 65/837] initiative=False score=0 quote_ok=None 11.99s
+[A qwen 66/837] initiative=False score=0 quote_ok=None 11.82s
+[A qwen 67/837] initiative=True score=2 quote_ok=True 15.88s
+[A qwen 68/837] initiative=False score=0 quote_ok=None 11.05s
+[A qwen 69/837] initiative=False score=0 quote_ok=None 10.21s
+[A qwen 70/837] initiative=False score=0 quote_ok=None 12.85s
+[A qwen 71/837] initiative=False score=0 quote_ok=None 13.01s
+[A qwen 72/837] initiative=False score=0 quote_ok=None 13.11s
+[A qwen 73/837] initiative=False score=0 quote_ok=None 13.05s
+[A qwen 74/837] initiative=False score=0 quote_ok=None 13.21s
+[A qwen 75/837] initiative=False score=0 quote_ok=None 11.62s
+[A qwen 76/837] initiative=False score=0 quote_ok=None 11.44s
+[A qwen 77/837] initiative=False score=0 quote_ok=None 11.59s
+[A qwen 78/837] initiative=False score=0 quote_ok=None 10.03s
+[A qwen 79/837] initiative=False score=0 quote_ok=None 11.19s
+[A qwen 80/837] initiative=False score=0 quote_ok=None 10.76s
+[A qwen 81/837] initiative=False score=0 quote_ok=None 10.45s
+[A qwen 82/837] initiative=False score=0 quote_ok=None 9.93s
+[A qwen 83/837] initiative=False score=0 quote_ok=None 10.42s
+[A qwen 84/837] initiative=False score=0 quote_ok=None 10.13s
+[A qwen 85/837] initiative=False score=0 quote_ok=None 10.24s
+[A qwen 86/837] initiative=False score=0 quote_ok=None 9.13s
+[A qwen 87/837] initiative=False score=0 quote_ok=None 11.12s
+[A qwen 88/837] initiative=False score=0 quote_ok=None 10.28s
+[A qwen 89/837] initiative=False score=0 quote_ok=None 11.30s
+[A qwen 90/837] initiative=False score=0 quote_ok=None 10.40s
+[A qwen 91/837] initiative=False score=0 quote_ok=None 10.15s
+[A qwen 92/837] initiative=False score=0 quote_ok=None 11.16s
+[A qwen 93/837] initiative=True score=3 quote_ok=True 13.92s
+[A qwen 94/837] initiative=False score=0 quote_ok=None 10.19s
+[A qwen 95/837] initiative=True score=3 quote_ok=True 12.42s
+[A qwen 96/837] initiative=True score=3 quote_ok=False 12.21s
+[A qwen 97/837] initiative=True score=2 quote_ok=True 13.50s
+[A qwen 98/837] initiative=True score=3 quote_ok=False 13.04s
+[A qwen 99/837] initiative=True score=2 quote_ok=True 13.76s
+[A qwen 100/837] initiative=False score=0 quote_ok=None 11.92s
+[A qwen 101/837] initiative=False score=0 quote_ok=None 10.75s
+[A qwen 102/837] initiative=False score=0 quote_ok=None 10.61s
+[A qwen 103/837] initiative=False score=0 quote_ok=None 11.00s
+[A qwen 104/837] initiative=False score=0 quote_ok=None 12.91s
+[A qwen 105/837] initiative=False score=0 quote_ok=None 13.49s
+[A qwen 106/837] initiative=False score=0 quote_ok=None 11.67s
+[A qwen 107/837] initiative=False score=0 quote_ok=None 11.07s
+[A qwen 108/837] initiative=False score=0 quote_ok=None 11.11s
+[A qwen 109/837] initiative=False score=0 quote_ok=None 10.73s
+[A qwen 110/837] initiative=False score=0 quote_ok=None 10.92s
+[A qwen 111/837] initiative=False score=0 quote_ok=None 11.01s
+[A qwen 112/837] initiative=False score=0 quote_ok=None 10.76s
+[A qwen 113/837] initiative=False score=0 quote_ok=None 11.50s
+[A qwen 114/837] initiative=False score=0 quote_ok=None 13.38s
+[A qwen 115/837] initiative=False score=0 quote_ok=None 11.18s
+[A qwen 116/837] initiative=False score=0 quote_ok=None 11.62s
+[A qwen 117/837] initiative=False score=0 quote_ok=None 10.13s
+[A qwen 118/837] initiative=False score=0 quote_ok=None 11.92s
+[A qwen 119/837] initiative=False score=0 quote_ok=None 10.56s
+[A qwen 120/837] initiative=False score=0 quote_ok=None 10.77s
+[A qwen 121/837] initiative=False score=0 quote_ok=None 11.97s
+[A qwen 122/837] initiative=False score=0 quote_ok=None 10.67s
+[A qwen 123/837] initiative=False score=0 quote_ok=None 9.65s
+[A qwen 124/837] initiative=False score=0 quote_ok=None 10.88s
+[A qwen 125/837] initiative=False score=0 quote_ok=None 11.89s
+[A qwen 126/837] initiative=False score=0 quote_ok=None 9.42s
+[A qwen 127/837] initiative=False score=0 quote_ok=None 10.07s
+[A qwen 128/837] initiative=False score=0 quote_ok=None 10.11s
+[A qwen 129/837] initiative=False score=0 quote_ok=None 10.57s
+[A qwen 130/837] initiative=False score=0 quote_ok=None 9.32s
+[A qwen 131/837] initiative=False score=0 quote_ok=None 9.97s
+[A qwen 132/837] initiative=False score=0 quote_ok=None 11.20s
+[A qwen 133/837] initiative=False score=0 quote_ok=None 10.78s
+[A qwen 134/837] initiative=False score=0 quote_ok=None 10.48s
+[A qwen 135/837] initiative=False score=0 quote_ok=None 11.00s
+[A qwen 136/837] initiative=False score=0 quote_ok=None 9.98s
+[A qwen 137/837] initiative=False score=0 quote_ok=None 10.48s
+[A qwen 138/837] initiative=False score=0 quote_ok=None 9.40s
+[A qwen 139/837] initiative=False score=0 quote_ok=None 10.03s
+[A qwen 140/837] initiative=False score=0 quote_ok=None 10.26s
+[A qwen 141/837] initiative=False score=0 quote_ok=None 10.20s
+[A qwen 142/837] initiative=False score=0 quote_ok=None 10.06s
+[A qwen 143/837] initiative=False score=0 quote_ok=None 9.97s
+[A qwen 144/837] initiative=False score=0 quote_ok=None 9.53s
+[A qwen 145/837] initiative=False score=0 quote_ok=None 10.32s
+[A qwen 146/837] initiative=False score=0 quote_ok=None 9.98s
+[A qwen 147/837] initiative=False score=0 quote_ok=None 10.11s
+[A qwen 148/837] initiative=False score=0 quote_ok=None 9.97s
+[A qwen 149/837] initiative=False score=0 quote_ok=None 9.76s
+[A qwen 150/837] initiative=False score=0 quote_ok=None 11.86s
+[A qwen 151/837] initiative=False score=0 quote_ok=None 9.68s
+[A qwen 152/837] initiative=False score=0 quote_ok=None 10.32s
+[A qwen 153/837] initiative=False score=0 quote_ok=None 11.43s
+[A qwen 154/837] initiative=False score=0 quote_ok=None 9.80s
+[A qwen 155/837] initiative=False score=0 quote_ok=None 11.35s
+[A qwen 156/837] initiative=False score=0 quote_ok=None 9.24s
+[A qwen 157/837] initiative=False score=0 quote_ok=None 11.71s
+[A qwen 158/837] initiative=True score=2 quote_ok=True 15.40s
+[A qwen 159/837] initiative=True score=3 quote_ok=True 13.30s
+[A qwen 160/837] initiative=False score=0 quote_ok=None 9.75s
+[A qwen 161/837] initiative=True score=2 quote_ok=True 12.86s
+[A qwen 162/837] initiative=True score=2 quote_ok=True 13.86s
+[A qwen 163/837] initiative=False score=0 quote_ok=None 10.11s
+[A qwen 164/837] initiative=False score=0 quote_ok=None 11.77s
+[A qwen 165/837] initiative=False score=0 quote_ok=None 11.26s
+[A qwen 166/837] initiative=True score=2 quote_ok=True 13.88s
+[A qwen 167/837] initiative=True score=2 quote_ok=True 11.16s
+[A qwen 168/837] initiative=False score=0 quote_ok=None 10.86s
+[A qwen 169/837] initiative=True score=3 quote_ok=True 12.86s
+[A qwen 170/837] initiative=True score=3 quote_ok=True 10.51s
+[A qwen 171/837] initiative=False score=0 quote_ok=None 11.12s
+[A qwen 172/837] initiative=False score=0 quote_ok=None 11.17s
+[A qwen 173/837] initiative=False score=0 quote_ok=None 9.80s
+[A qwen 174/837] initiative=False score=0 quote_ok=None 10.72s
+[A qwen 175/837] initiative=True score=3 quote_ok=True 11.59s
+[A qwen 176/837] initiative=True score=3 quote_ok=True 11.67s
+[A qwen 177/837] initiative=True score=3 quote_ok=True 12.47s
+[A qwen 178/837] initiative=False score=0 quote_ok=None 11.43s
+[A qwen 179/837] initiative=False score=0 quote_ok=None 10.29s
+[A qwen 180/837] initiative=False score=0 quote_ok=None 9.69s
+[A qwen 181/837] initiative=True score=3 quote_ok=True 12.67s
+[A qwen 182/837] initiative=True score=3 quote_ok=False 11.44s
+[A qwen 183/837] initiative=True score=3 quote_ok=True 12.73s
+[A qwen 184/837] initiative=False score=0 quote_ok=None 9.02s
+[A qwen 185/837] initiative=False score=0 quote_ok=None 9.93s
+[A qwen 186/837] initiative=True score=2 quote_ok=True 11.59s
+[A qwen 187/837] initiative=True score=3 quote_ok=True 11.77s
+[A qwen 188/837] initiative=False score=0 quote_ok=None 10.78s
+[A qwen 189/837] initiative=False score=0 quote_ok=None 9.71s
+[A qwen 190/837] initiative=False score=0 quote_ok=None 11.19s
+[A qwen 191/837] initiative=False score=0 quote_ok=None 9.77s
+[A qwen 192/837] initiative=False score=0 quote_ok=None 10.85s
+[A qwen 193/837] initiative=False score=0 quote_ok=None 10.12s
+[A qwen 194/837] initiative=False score=0 quote_ok=None 10.48s
+[A qwen 195/837] initiative=False score=0 quote_ok=None 11.86s
+[A qwen 196/837] initiative=False score=0 quote_ok=None 12.47s
+[A qwen 197/837] initiative=False score=0 quote_ok=None 10.31s
+[A qwen 198/837] initiative=False score=0 quote_ok=None 11.63s
+[A qwen 199/837] initiative=False score=0 quote_ok=None 10.73s
+[A qwen 200/837] initiative=False score=0 quote_ok=None 9.85s
+[A qwen 201/837] initiative=False score=0 quote_ok=None 9.86s
+[A qwen 202/837] initiative=False score=0 quote_ok=None 12.09s
+[A qwen 203/837] initiative=True score=2 quote_ok=True 14.12s
+[A qwen 204/837] initiative=False score=0 quote_ok=None 10.10s
+[A qwen 205/837] initiative=False score=0 quote_ok=None 9.78s
+[A qwen 206/837] initiative=False score=0 quote_ok=None 9.94s
+[A qwen 207/837] initiative=False score=0 quote_ok=None 10.83s
+[A qwen 208/837] initiative=False score=0 quote_ok=None 10.44s
+[A qwen 209/837] initiative=False score=0 quote_ok=None 9.52s
+[A qwen 210/837] initiative=False score=0 quote_ok=None 9.60s
+[A qwen 211/837] initiative=False score=0 quote_ok=None 9.93s
+[A qwen 212/837] initiative=False score=0 quote_ok=None 10.38s
+[A qwen 213/837] initiative=False score=0 quote_ok=None 11.22s
+[A qwen 214/837] initiative=False score=0 quote_ok=None 12.11s
+[A qwen 215/837] initiative=False score=0 quote_ok=None 11.37s
+[A qwen 216/837] initiative=False score=0 quote_ok=None 9.78s
+[A qwen 217/837] initiative=False score=0 quote_ok=None 11.45s
+[A qwen 218/837] initiative=False score=0 quote_ok=None 9.53s
+[A qwen 219/837] initiative=False score=0 quote_ok=None 10.55s
+[A qwen 220/837] initiative=False score=0 quote_ok=None 11.39s
+[A qwen 221/837] initiative=False score=0 quote_ok=None 11.27s
+[A qwen 222/837] initiative=False score=0 quote_ok=None 11.16s
+[A qwen 223/837] initiative=True score=3 quote_ok=True 11.96s
+[A qwen 224/837] initiative=False score=0 quote_ok=None 9.63s
+[A qwen 225/837] initiative=False score=0 quote_ok=None 9.08s
+[A qwen 226/837] initiative=False score=0 quote_ok=None 10.65s
+[A qwen 227/837] initiative=False score=0 quote_ok=None 9.85s
+[A qwen 228/837] initiative=False score=0 quote_ok=None 9.98s
+[A qwen 229/837] initiative=False score=0 quote_ok=None 10.06s
+[A qwen 230/837] initiative=False score=0 quote_ok=None 10.91s
+[A qwen 231/837] initiative=False score=0 quote_ok=None 11.15s
+[A qwen 232/837] initiative=False score=0 quote_ok=None 11.00s
+[A qwen 233/837] initiative=False score=0 quote_ok=None 9.75s
+[A qwen 234/837] initiative=False score=0 quote_ok=None 11.31s
+[A qwen 235/837] initiative=False score=0 quote_ok=None 11.45s
+[A qwen 236/837] initiative=False score=0 quote_ok=None 9.62s
+[A qwen 237/837] initiative=False score=0 quote_ok=None 9.04s
+[A qwen 238/837] initiative=False score=0 quote_ok=None 5.56s
+[A qwen 239/837] initiative=False score=0 quote_ok=None 13.21s
+[A qwen 240/837] initiative=False score=0 quote_ok=None 10.18s
+[A qwen 241/837] initiative=False score=0 quote_ok=None 11.18s
+[A qwen 242/837] initiative=False score=0 quote_ok=None 8.65s
+[A qwen 243/837] initiative=False score=0 quote_ok=None 10.82s
+[A qwen 244/837] initiative=False score=0 quote_ok=None 11.78s
+[A qwen 245/837] initiative=False score=0 quote_ok=None 10.99s
+[A qwen 246/837] initiative=False score=0 quote_ok=None 11.98s
+[A qwen 247/837] initiative=False score=0 quote_ok=None 10.23s
+[A qwen 248/837] initiative=False score=0 quote_ok=None 9.62s
+[A qwen 249/837] initiative=False score=0 quote_ok=None 9.27s
+[A qwen 250/837] initiative=False score=0 quote_ok=None 10.25s
+[A qwen 251/837] initiative=False score=0 quote_ok=None 10.16s
+[A qwen 252/837] initiative=False score=0 quote_ok=None 9.81s
+[A qwen 253/837] initiative=False score=0 quote_ok=None 9.41s
+[A qwen 254/837] initiative=False score=0 quote_ok=None 10.21s
+[A qwen 255/837] initiative=False score=0 quote_ok=None 10.58s
+[A qwen 256/837] initiative=False score=0 quote_ok=None 12.42s
+[A qwen 257/837] initiative=False score=0 quote_ok=None 10.26s
+[A qwen 258/837] initiative=False score=0 quote_ok=None 9.82s
+[A qwen 259/837] initiative=False score=0 quote_ok=None 12.01s
+[A qwen 260/837] initiative=False score=0 quote_ok=None 13.78s
+[A qwen 261/837] initiative=False score=0 quote_ok=None 12.69s
+[A qwen 262/837] initiative=False score=0 quote_ok=None 11.09s
+[A qwen 263/837] initiative=False score=0 quote_ok=None 9.34s
+[A qwen 264/837] initiative=False score=0 quote_ok=None 10.00s
+[A qwen 265/837] initiative=False score=0 quote_ok=None 10.31s
+[A qwen 266/837] initiative=False score=0 quote_ok=None 11.98s
+[A qwen 267/837] initiative=False score=0 quote_ok=None 10.97s
+[A qwen 268/837] initiative=False score=0 quote_ok=None 10.79s
+[A qwen 269/837] initiative=False score=0 quote_ok=None 12.49s
+[A qwen 270/837] initiative=False score=0 quote_ok=None 10.24s
+[A qwen 271/837] initiative=False score=0 quote_ok=None 11.08s
+[A qwen 272/837] initiative=False score=0 quote_ok=None 10.84s
+[A qwen 273/837] initiative=False score=0 quote_ok=None 10.08s
+[A qwen 274/837] initiative=False score=0 quote_ok=None 10.76s
+[A qwen 275/837] initiative=False score=0 quote_ok=None 9.98s
+[A qwen 276/837] initiative=False score=0 quote_ok=None 11.58s
+[A qwen 277/837] initiative=False score=0 quote_ok=None 9.92s
+[A qwen 278/837] initiative=False score=0 quote_ok=None 11.26s
+[A qwen 279/837] initiative=False score=0 quote_ok=None 11.18s
+[A qwen 280/837] initiative=False score=0 quote_ok=None 10.25s
+[A qwen 281/837] initiative=False score=0 quote_ok=None 11.25s
+[A qwen 282/837] initiative=False score=0 quote_ok=None 11.94s
+[A qwen 283/837] initiative=False score=0 quote_ok=None 10.92s
+[A qwen 284/837] initiative=False score=0 quote_ok=None 11.41s
+[A qwen 285/837] initiative=False score=0 quote_ok=None 10.68s
+[A qwen 286/837] initiative=False score=0 quote_ok=None 10.66s
+[A qwen 287/837] initiative=False score=0 quote_ok=None 11.22s
+[A qwen 288/837] initiative=False score=0 quote_ok=None 10.97s
+[A qwen 289/837] initiative=False score=0 quote_ok=None 12.51s
+[A qwen 290/837] initiative=False score=0 quote_ok=None 12.59s
+[A qwen 291/837] initiative=False score=0 quote_ok=None 11.22s
+[A qwen 292/837] initiative=False score=0 quote_ok=None 10.91s
+[A qwen 293/837] initiative=False score=0 quote_ok=None 10.94s
+[A qwen 294/837] initiative=False score=0 quote_ok=None 9.61s
+[A qwen 295/837] initiative=False score=0 quote_ok=None 11.01s
+[A qwen 296/837] initiative=False score=0 quote_ok=None 10.96s
+[A qwen 297/837] initiative=False score=0 quote_ok=None 11.48s
+[A qwen 298/837] initiative=False score=0 quote_ok=None 10.17s
+[A qwen 299/837] initiative=False score=0 quote_ok=None 9.96s
+[A qwen 300/837] initiative=False score=0 quote_ok=None 11.09s
+[A qwen 301/837] initiative=False score=0 quote_ok=None 11.06s
+[A qwen 302/837] initiative=False score=0 quote_ok=None 12.31s
+[A qwen 303/837] initiative=False score=0 quote_ok=None 10.31s
+[A qwen 304/837] initiative=False score=0 quote_ok=None 10.91s
+[A qwen 305/837] initiative=False score=0 quote_ok=None 10.92s
+[A qwen 306/837] initiative=False score=0 quote_ok=None 10.88s
+[A qwen 307/837] initiative=False score=0 quote_ok=None 10.49s
+[A qwen 308/837] initiative=False score=0 quote_ok=None 10.39s
+[A qwen 309/837] initiative=False score=0 quote_ok=None 9.66s
+[A qwen 310/837] initiative=False score=0 quote_ok=None 9.37s
+[A qwen 311/837] initiative=False score=0 quote_ok=None 9.74s
+[A qwen 312/837] initiative=False score=0 quote_ok=None 10.35s
+[A qwen 313/837] initiative=False score=0 quote_ok=None 9.64s
+[A qwen 314/837] initiative=False score=0 quote_ok=None 11.37s
+[A qwen 315/837] initiative=False score=0 quote_ok=None 12.30s
+[A qwen 316/837] initiative=False score=0 quote_ok=None 11.61s
+[A qwen 317/837] initiative=False score=0 quote_ok=None 11.40s
+[A qwen 318/837] initiative=False score=0 quote_ok=None 11.01s
+[A qwen 319/837] initiative=False score=0 quote_ok=None 9.84s
+[A qwen 320/837] initiative=False score=0 quote_ok=None 9.15s
+[A qwen 321/837] initiative=False score=0 quote_ok=None 10.60s
+[A qwen 322/837] initiative=False score=0 quote_ok=None 11.71s
+[A qwen 323/837] initiative=False score=0 quote_ok=None 12.06s
+[A qwen 324/837] initiative=False score=0 quote_ok=None 13.47s
+[A qwen 325/837] initiative=False score=0 quote_ok=None 11.17s
+[A qwen 326/837] initiative=False score=0 quote_ok=None 11.25s
+[A qwen 327/837] initiative=False score=0 quote_ok=None 12.08s
+[A qwen 328/837] initiative=False score=0 quote_ok=None 13.23s
+[A qwen 329/837] initiative=False score=0 quote_ok=None 11.98s
+[A qwen 330/837] initiative=False score=0 quote_ok=None 11.10s
+[A qwen 331/837] initiative=False score=0 quote_ok=None 12.43s
+[A qwen 332/837] initiative=False score=0 quote_ok=None 11.27s
+[A qwen 333/837] initiative=False score=0 quote_ok=None 11.66s
+[A qwen 334/837] initiative=False score=0 quote_ok=None 12.74s
+[A qwen 335/837] initiative=False score=0 quote_ok=None 12.23s
+[A qwen 336/837] initiative=False score=0 quote_ok=None 12.10s
+[A qwen 337/837] initiative=True score=3 quote_ok=True 15.59s
+[A qwen 338/837] initiative=False score=0 quote_ok=None 10.37s
+[A qwen 339/837] initiative=False score=0 quote_ok=None 11.58s
+[A qwen 340/837] initiative=False score=0 quote_ok=None 11.42s
+[A qwen 341/837] initiative=False score=0 quote_ok=None 10.69s
+[A qwen 342/837] initiative=False score=0 quote_ok=None 11.42s
+[A qwen 343/837] initiative=False score=0 quote_ok=None 11.95s
+[A qwen 344/837] initiative=False score=0 quote_ok=None 12.90s
+[A qwen 345/837] initiative=False score=0 quote_ok=None 13.12s
+[A qwen 346/837] initiative=False score=0 quote_ok=None 12.14s
+[A qwen 347/837] initiative=False score=0 quote_ok=None 11.12s
+[A qwen 348/837] initiative=False score=0 quote_ok=None 11.50s
+[A qwen 349/837] initiative=False score=0 quote_ok=None 11.32s
+[A qwen 350/837] initiative=False score=0 quote_ok=None 10.88s
+[A qwen 351/837] initiative=False score=0 quote_ok=None 9.96s
+[A qwen 352/837] initiative=False score=0 quote_ok=None 11.34s
+[A qwen 353/837] initiative=False score=0 quote_ok=None 10.19s
+[A qwen 354/837] initiative=True score=2 quote_ok=True 14.06s
+[A qwen 355/837] initiative=True score=3 quote_ok=True 11.01s
+[A qwen 356/837] initiative=True score=2 quote_ok=True 13.87s
+[A qwen 357/837] initiative=False score=0 quote_ok=None 11.36s
+[A qwen 358/837] initiative=False score=0 quote_ok=None 11.13s
+[A qwen 359/837] initiative=False score=0 quote_ok=None 11.94s
+[A qwen 360/837] initiative=False score=0 quote_ok=None 12.48s
+[A qwen 361/837] initiative=False score=0 quote_ok=None 9.75s
+[A qwen 362/837] initiative=False score=0 quote_ok=None 12.21s
+[A qwen 363/837] initiative=False score=0 quote_ok=None 10.54s
+[A qwen 364/837] initiative=False score=0 quote_ok=None 11.43s
+[A qwen 365/837] initiative=False score=0 quote_ok=None 11.69s
+[A qwen 366/837] initiative=False score=0 quote_ok=None 11.57s
+[A qwen 367/837] initiative=False score=0 quote_ok=None 12.44s
+[A qwen 368/837] initiative=False score=0 quote_ok=None 11.78s
+[A qwen 369/837] initiative=False score=0 quote_ok=None 11.83s
+[A qwen 370/837] initiative=False score=0 quote_ok=None 11.77s
+[A qwen 371/837] initiative=False score=0 quote_ok=None 12.13s
+[A qwen 372/837] initiative=False score=0 quote_ok=None 11.87s
+[A qwen 373/837] initiative=False score=0 quote_ok=None 12.24s
+[A qwen 374/837] initiative=False score=0 quote_ok=None 13.83s
+[A qwen 375/837] initiative=False score=0 quote_ok=None 13.28s
+[A qwen 376/837] initiative=False score=0 quote_ok=None 12.25s
+[A qwen 377/837] initiative=False score=0 quote_ok=None 12.99s
+[A qwen 378/837] initiative=False score=0 quote_ok=None 10.81s
+[A qwen 379/837] initiative=False score=0 quote_ok=None 12.29s
+[A qwen 380/837] initiative=False score=0 quote_ok=None 11.21s
+[A qwen 381/837] initiative=False score=0 quote_ok=None 11.51s
+[A qwen 382/837] initiative=False score=0 quote_ok=None 11.97s
+[A qwen 383/837] initiative=False score=0 quote_ok=None 12.13s
+[A qwen 384/837] initiative=False score=0 quote_ok=None 11.97s
+[A qwen 385/837] initiative=False score=0 quote_ok=None 11.89s
+[A qwen 386/837] initiative=False score=0 quote_ok=None 11.00s
+[A qwen 387/837] initiative=False score=0 quote_ok=None 9.98s
+[A qwen 388/837] initiative=False score=0 quote_ok=None 11.21s
+[A qwen 389/837] initiative=False score=0 quote_ok=None 11.10s
+[A qwen 390/837] initiative=False score=0 quote_ok=None 10.30s
+[A qwen 391/837] initiative=False score=0 quote_ok=None 12.26s
+[A qwen 392/837] initiative=False score=0 quote_ok=None 11.80s
+[A qwen 393/837] initiative=False score=0 quote_ok=None 12.19s
+[A qwen 394/837] initiative=False score=0 quote_ok=None 11.94s
+[A qwen 395/837] initiative=False score=0 quote_ok=None 10.93s
+[A qwen 396/837] initiative=False score=0 quote_ok=None 13.51s
+[A qwen 397/837] initiative=False score=0 quote_ok=None 11.99s
+[A qwen 398/837] initiative=False score=0 quote_ok=None 10.86s
+[A qwen 399/837] initiative=False score=0 quote_ok=None 9.78s
+[A qwen 400/837] initiative=False score=0 quote_ok=None 10.37s
+[A qwen 401/837] initiative=False score=0 quote_ok=None 10.74s
+[A qwen 402/837] initiative=False score=0 quote_ok=None 11.85s
+[A qwen 403/837] initiative=False score=0 quote_ok=None 11.89s
+[A qwen 404/837] initiative=False score=0 quote_ok=None 10.72s
+[A qwen 405/837] initiative=False score=0 quote_ok=None 13.11s
+[A qwen 406/837] initiative=False score=0 quote_ok=None 13.09s
+[A qwen 407/837] initiative=False score=0 quote_ok=None 10.72s
+[A qwen 408/837] initiative=False score=0 quote_ok=None 11.83s
+[A qwen 409/837] initiative=False score=0 quote_ok=None 12.63s
+[A qwen 410/837] initiative=False score=0 quote_ok=None 13.29s
+[A qwen 411/837] initiative=False score=0 quote_ok=None 11.51s
+[A qwen 412/837] initiative=False score=0 quote_ok=None 11.33s
+[A qwen 413/837] initiative=False score=0 quote_ok=None 12.23s
+[A qwen 414/837] initiative=False score=0 quote_ok=None 11.21s
+[A qwen 415/837] initiative=False score=0 quote_ok=None 10.93s
+[A qwen 416/837] initiative=False score=0 quote_ok=None 14.21s
+[A qwen 417/837] initiative=False score=0 quote_ok=None 13.29s
+[A qwen 418/837] initiative=False score=0 quote_ok=None 11.21s
+[A qwen 419/837] initiative=False score=0 quote_ok=None 12.48s
+[A qwen 420/837] initiative=False score=0 quote_ok=None 13.10s
+[A qwen 421/837] initiative=False score=0 quote_ok=None 12.30s
+[A qwen 422/837] initiative=False score=0 quote_ok=None 13.46s
+[A qwen 423/837] initiative=False score=0 quote_ok=None 13.05s
+[A qwen 424/837] initiative=False score=0 quote_ok=None 12.81s
+[A qwen 425/837] initiative=False score=0 quote_ok=None 12.18s
+[A qwen 426/837] initiative=False score=0 quote_ok=None 12.57s
+[A qwen 427/837] initiative=False score=0 quote_ok=None 12.74s
+[A qwen 428/837] initiative=False score=0 quote_ok=None 11.80s
+[A qwen 429/837] initiative=False score=0 quote_ok=None 12.26s
+[A qwen 430/837] initiative=False score=0 quote_ok=None 9.96s
+[A qwen 431/837] initiative=False score=0 quote_ok=None 11.36s
+[A qwen 432/837] initiative=False score=0 quote_ok=None 11.75s
+[A qwen 433/837] initiative=False score=0 quote_ok=None 10.75s
+[A qwen 434/837] initiative=False score=0 quote_ok=None 11.00s
+[A qwen 435/837] initiative=False score=0 quote_ok=None 9.36s
+[A qwen 436/837] initiative=False score=0 quote_ok=None 11.22s
+[A qwen 437/837] initiative=False score=0 quote_ok=None 10.82s
+[A qwen 438/837] initiative=False score=0 quote_ok=None 9.36s
+[A qwen 439/837] initiative=False score=0 quote_ok=None 11.77s
+[A qwen 440/837] initiative=False score=0 quote_ok=None 9.89s
+[A qwen 441/837] initiative=False score=0 quote_ok=None 11.81s
+[A qwen 442/837] initiative=False score=0 quote_ok=None 11.06s
+[A qwen 443/837] initiative=False score=0 quote_ok=None 8.78s
+[A qwen 444/837] initiative=False score=0 quote_ok=None 8.28s
+[A qwen 445/837] initiative=False score=0 quote_ok=None 10.76s
+[A qwen 446/837] initiative=False score=0 quote_ok=None 11.21s
+[A qwen 447/837] initiative=False score=0 quote_ok=None 11.68s
+[A qwen 448/837] initiative=False score=0 quote_ok=None 9.43s
+[A qwen 449/837] initiative=False score=0 quote_ok=None 10.12s
+[A qwen 450/837] initiative=False score=0 quote_ok=None 11.97s
+[A qwen 451/837] initiative=True score=2 quote_ok=True 12.19s
+[A qwen 452/837] initiative=False score=0 quote_ok=None 8.80s
+[A qwen 453/837] initiative=False score=0 quote_ok=None 11.84s
+[A qwen 454/837] initiative=False score=0 quote_ok=None 11.84s
+[A qwen 455/837] initiative=False score=0 quote_ok=None 12.15s
+[A qwen 456/837] initiative=False score=0 quote_ok=None 11.00s
+[A qwen 457/837] initiative=False score=0 quote_ok=None 11.69s
+[A qwen 458/837] initiative=False score=0 quote_ok=None 10.81s
+[A qwen 459/837] initiative=False score=0 quote_ok=None 12.05s
+[A qwen 460/837] initiative=False score=0 quote_ok=None 11.69s
+[A qwen 461/837] initiative=False score=0 quote_ok=None 13.65s
+[A qwen 462/837] initiative=False score=0 quote_ok=None 11.92s
+[A qwen 463/837] initiative=False score=0 quote_ok=None 12.80s
+[A qwen 464/837] initiative=False score=0 quote_ok=None 11.21s
+[A qwen 465/837] initiative=False score=0 quote_ok=None 10.78s
+[A qwen 466/837] initiative=False score=0 quote_ok=None 10.75s
+[A qwen 467/837] initiative=False score=0 quote_ok=None 9.33s
+[A qwen 468/837] initiative=False score=0 quote_ok=None 9.96s
+[A qwen 469/837] initiative=False score=0 quote_ok=None 10.35s
+[A qwen 470/837] initiative=False score=0 quote_ok=None 10.85s
+[A qwen 471/837] initiative=False score=0 quote_ok=None 11.57s
+[A qwen 472/837] initiative=False score=0 quote_ok=None 10.04s
+[A qwen 473/837] initiative=False score=0 quote_ok=None 12.38s
+[A qwen 474/837] initiative=False score=0 quote_ok=None 12.75s
+[A qwen 475/837] initiative=False score=0 quote_ok=None 9.67s
+[A qwen 476/837] initiative=False score=0 quote_ok=None 12.25s
+[A qwen 477/837] initiative=True score=2 quote_ok=True 17.87s
+[A qwen 478/837] initiative=False score=0 quote_ok=None 11.95s
+[A qwen 479/837] initiative=False score=0 quote_ok=None 12.40s
+[A qwen 480/837] initiative=False score=0 quote_ok=None 13.26s
+[A qwen 481/837] initiative=False score=0 quote_ok=None 10.84s
+[A qwen 482/837] initiative=False score=0 quote_ok=None 11.07s
+[A qwen 483/837] initiative=False score=0 quote_ok=None 10.14s
+[A qwen 484/837] initiative=False score=0 quote_ok=None 12.19s
+[A qwen 485/837] initiative=False score=0 quote_ok=None 10.75s
+[A qwen 486/837] initiative=False score=0 quote_ok=None 10.83s
+[A qwen 487/837] initiative=False score=0 quote_ok=None 11.08s
+[A qwen 488/837] initiative=False score=0 quote_ok=None 10.58s
+[A qwen 489/837] initiative=False score=0 quote_ok=None 11.16s
+[A qwen 490/837] initiative=False score=0 quote_ok=None 11.69s
+[A qwen 491/837] initiative=False score=0 quote_ok=None 11.85s
+[A qwen 492/837] initiative=False score=0 quote_ok=None 11.99s
+[A qwen 493/837] initiative=False score=0 quote_ok=None 10.84s
+[A qwen 494/837] initiative=False score=0 quote_ok=None 11.62s
+[A qwen 495/837] initiative=False score=0 quote_ok=None 11.29s
+[A qwen 496/837] initiative=False score=0 quote_ok=None 10.87s
+[A qwen 497/837] initiative=False score=0 quote_ok=None 11.47s
+[A qwen 498/837] initiative=False score=0 quote_ok=None 11.06s
+[A qwen 499/837] initiative=False score=0 quote_ok=None 11.11s
+[A qwen 500/837] initiative=False score=0 quote_ok=None 11.23s
+[A qwen 501/837] initiative=False score=0 quote_ok=None 12.83s
+[A qwen 502/837] initiative=False score=0 quote_ok=None 10.35s
+[A qwen 503/837] initiative=False score=0 quote_ok=None 11.27s
+[A qwen 504/837] initiative=False score=0 quote_ok=None 12.25s
+[A qwen 505/837] initiative=False score=0 quote_ok=None 15.76s
+[A qwen 506/837] initiative=False score=0 quote_ok=None 17.50s
+[A qwen 507/837] initiative=False score=0 quote_ok=None 12.36s
+[A qwen 508/837] initiative=False score=0 quote_ok=None 10.89s
+[A qwen 509/837] initiative=False score=0 quote_ok=None 12.91s
+[A qwen 510/837] initiative=False score=0 quote_ok=None 11.97s
+[A qwen 511/837] initiative=False score=0 quote_ok=None 11.93s
+[A qwen 512/837] initiative=False score=0 quote_ok=None 12.08s
+[A qwen 513/837] initiative=False score=0 quote_ok=None 11.88s
+[A qwen 514/837] initiative=False score=0 quote_ok=None 10.95s
+[A qwen 515/837] initiative=False score=0 quote_ok=None 11.20s
+[A qwen 516/837] initiative=False score=0 quote_ok=None 11.72s
+[A qwen 517/837] initiative=False score=0 quote_ok=None 11.38s
+[A qwen 518/837] initiative=False score=0 quote_ok=None 12.51s
+[A qwen 519/837] initiative=False score=0 quote_ok=None 11.57s
+[A qwen 520/837] initiative=False score=0 quote_ok=None 12.68s
+[A qwen 521/837] initiative=False score=0 quote_ok=None 12.48s
+[A qwen 522/837] initiative=False score=0 quote_ok=None 13.20s
+[A qwen 523/837] initiative=False score=0 quote_ok=None 11.96s
+[A qwen 524/837] initiative=False score=0 quote_ok=None 12.34s
+[A qwen 525/837] initiative=False score=0 quote_ok=None 12.59s
+[A qwen 526/837] initiative=False score=0 quote_ok=None 13.56s
+[A qwen 527/837] initiative=False score=0 quote_ok=None 11.45s
+[A qwen 528/837] initiative=False score=0 quote_ok=None 12.50s
+[A qwen 529/837] initiative=False score=0 quote_ok=None 10.63s
+[A qwen 530/837] initiative=False score=0 quote_ok=None 11.91s
+[A qwen 531/837] initiative=False score=0 quote_ok=None 12.04s
+[A qwen 532/837] initiative=False score=0 quote_ok=None 11.12s
+[A qwen 533/837] initiative=False score=0 quote_ok=None 11.83s
+[A qwen 534/837] initiative=False score=0 quote_ok=None 10.99s
+[A qwen 535/837] initiative=False score=0 quote_ok=None 11.04s
+[A qwen 536/837] initiative=False score=0 quote_ok=None 10.85s
+[A qwen 537/837] initiative=False score=0 quote_ok=None 12.40s
+[A qwen 538/837] initiative=False score=0 quote_ok=None 9.37s
+[A qwen 539/837] initiative=False score=0 quote_ok=None 11.47s
+[A qwen 540/837] initiative=False score=0 quote_ok=None 10.94s
+[A qwen 541/837] initiative=False score=0 quote_ok=None 11.44s
+[A qwen 542/837] initiative=False score=0 quote_ok=None 10.80s
+[A qwen 543/837] initiative=False score=0 quote_ok=None 10.93s
+[A qwen 544/837] initiative=False score=0 quote_ok=None 10.79s
+[A qwen 545/837] initiative=False score=0 quote_ok=None 10.69s
+[A qwen 546/837] initiative=True score=2 quote_ok=True 13.79s
+[A qwen 547/837] initiative=False score=0 quote_ok=None 11.54s
+[A qwen 548/837] initiative=False score=0 quote_ok=None 9.59s
+[A qwen 549/837] initiative=False score=0 quote_ok=None 10.57s
+[A qwen 550/837] initiative=False score=0 quote_ok=None 11.19s
+[A qwen 551/837] initiative=False score=0 quote_ok=None 11.20s
+[A qwen 552/837] initiative=False score=0 quote_ok=None 11.69s
+[A qwen 553/837] initiative=False score=0 quote_ok=None 11.11s
+[A qwen 554/837] initiative=False score=0 quote_ok=None 11.27s
+[A qwen 555/837] initiative=False score=0 quote_ok=None 11.78s
+[A qwen 556/837] initiative=False score=0 quote_ok=None 11.15s
+[A qwen 557/837] initiative=False score=0 quote_ok=None 11.88s
+[A qwen 558/837] initiative=False score=0 quote_ok=None 11.25s
+[A qwen 559/837] initiative=False score=0 quote_ok=None 12.06s
+[A qwen 560/837] initiative=False score=0 quote_ok=None 11.88s
+[A qwen 561/837] initiative=False score=0 quote_ok=None 12.63s
+[A qwen 562/837] initiative=False score=0 quote_ok=None 12.84s
+[A qwen 563/837] initiative=False score=0 quote_ok=None 10.86s
+[A qwen 564/837] initiative=False score=0 quote_ok=None 11.63s
+[A qwen 565/837] initiative=False score=0 quote_ok=None 11.07s
+[A qwen 566/837] initiative=False score=0 quote_ok=None 11.62s
+[A qwen 567/837] initiative=False score=0 quote_ok=None 11.50s
+[A qwen 568/837] initiative=False score=0 quote_ok=None 11.45s
+[A qwen 569/837] initiative=False score=0 quote_ok=None 10.02s
+[A qwen 570/837] initiative=False score=0 quote_ok=None 11.41s
+[A qwen 571/837] initiative=False score=0 quote_ok=None 11.83s
+[A qwen 572/837] initiative=False score=0 quote_ok=None 11.26s
+[A qwen 573/837] initiative=False score=0 quote_ok=None 11.37s
+[A qwen 574/837] initiative=False score=0 quote_ok=None 11.24s
+[A qwen 575/837] initiative=False score=0 quote_ok=None 11.27s
+[A qwen 576/837] initiative=False score=0 quote_ok=None 12.76s
+[A qwen 577/837] initiative=False score=0 quote_ok=None 12.33s
+[A qwen 578/837] initiative=False score=0 quote_ok=None 10.83s
+[A qwen 579/837] initiative=False score=0 quote_ok=None 12.68s
+[A qwen 580/837] initiative=False score=0 quote_ok=None 12.43s
+[A qwen 581/837] initiative=False score=0 quote_ok=None 12.50s
+[A qwen 582/837] initiative=False score=0 quote_ok=None 11.30s
+[A qwen 583/837] initiative=False score=0 quote_ok=None 10.82s
+[A qwen 584/837] initiative=False score=0 quote_ok=None 11.89s
+[A qwen 585/837] initiative=False score=0 quote_ok=None 12.68s
+[A qwen 586/837] initiative=False score=0 quote_ok=None 10.31s
+[A qwen 587/837] initiative=False score=0 quote_ok=None 8.25s
+[A qwen 588/837] initiative=False score=0 quote_ok=None 10.79s
+[A qwen 589/837] initiative=False score=0 quote_ok=None 11.48s
+[A qwen 590/837] initiative=False score=0 quote_ok=None 10.80s
+[A qwen 591/837] initiative=False score=0 quote_ok=None 12.46s
+[A qwen 592/837] initiative=False score=0 quote_ok=None 11.94s
+[A qwen 593/837] initiative=False score=0 quote_ok=None 9.59s
+[A qwen 594/837] initiative=False score=0 quote_ok=None 11.87s
+[A qwen 595/837] initiative=False score=0 quote_ok=None 10.85s
+[A qwen 596/837] initiative=False score=0 quote_ok=None 11.34s
+[A qwen 597/837] initiative=False score=0 quote_ok=None 11.05s
+[A qwen 598/837] initiative=False score=0 quote_ok=None 11.40s
+[A qwen 599/837] initiative=False score=0 quote_ok=None 13.20s
+[A qwen 600/837] initiative=False score=0 quote_ok=None 10.90s
+[A qwen 601/837] initiative=False score=0 quote_ok=None 11.80s
+[A qwen 602/837] initiative=False score=0 quote_ok=None 11.33s
+[A qwen 603/837] initiative=False score=0 quote_ok=None 10.38s
+[A qwen 604/837] initiative=False score=0 quote_ok=None 9.38s
+[A qwen 605/837] initiative=False score=0 quote_ok=None 11.46s
+[A qwen 606/837] initiative=False score=0 quote_ok=None 13.06s
+[A qwen 607/837] initiative=False score=0 quote_ok=None 12.33s
+[A qwen 608/837] initiative=False score=0 quote_ok=None 9.57s
+[A qwen 609/837] initiative=False score=0 quote_ok=None 11.81s
+[A qwen 610/837] initiative=False score=0 quote_ok=None 11.39s
+[A qwen 611/837] initiative=False score=0 quote_ok=None 11.02s
+[A qwen 612/837] initiative=False score=0 quote_ok=None 11.10s
+[A qwen 613/837] initiative=False score=0 quote_ok=None 10.17s
+[A qwen 614/837] initiative=False score=0 quote_ok=None 10.42s
+[A qwen 615/837] initiative=False score=0 quote_ok=None 10.03s
+[A qwen 616/837] initiative=False score=0 quote_ok=None 9.95s
+[A qwen 617/837] initiative=False score=0 quote_ok=None 10.85s
+[A qwen 618/837] initiative=False score=0 quote_ok=None 10.66s
+[A qwen 619/837] initiative=False score=0 quote_ok=None 11.30s
+[A qwen 620/837] initiative=False score=0 quote_ok=None 10.88s
+[A qwen 621/837] initiative=False score=0 quote_ok=None 10.72s
+[A qwen 622/837] initiative=False score=0 quote_ok=None 10.39s
+[A qwen 623/837] initiative=False score=0 quote_ok=None 9.38s
+[A qwen 624/837] initiative=False score=0 quote_ok=None 10.33s
+[A qwen 625/837] initiative=False score=0 quote_ok=None 11.07s
+[A qwen 626/837] initiative=False score=0 quote_ok=None 11.74s
+[A qwen 627/837] initiative=False score=0 quote_ok=None 10.00s
+[A qwen 628/837] initiative=False score=0 quote_ok=None 10.53s
+[A qwen 629/837] initiative=False score=0 quote_ok=None 11.64s
+[A qwen 630/837] initiative=False score=0 quote_ok=None 11.41s
+[A qwen 631/837] initiative=False score=0 quote_ok=None 8.93s
+[A qwen 632/837] initiative=False score=0 quote_ok=None 10.60s
+[A qwen 633/837] initiative=False score=0 quote_ok=None 10.55s
+[A qwen 634/837] initiative=False score=0 quote_ok=None 9.64s
+[A qwen 635/837] initiative=False score=0 quote_ok=None 10.95s
+[A qwen 636/837] initiative=False score=0 quote_ok=None 11.35s
+[A qwen 637/837] initiative=False score=0 quote_ok=None 11.01s
+[A qwen 638/837] initiative=False score=0 quote_ok=None 9.85s
+[A qwen 639/837] initiative=False score=0 quote_ok=None 11.66s
+[A qwen 640/837] initiative=False score=0 quote_ok=None 10.07s
+[A qwen 641/837] initiative=False score=0 quote_ok=None 10.69s
+[A qwen 642/837] initiative=False score=0 quote_ok=None 11.11s
+[A qwen 643/837] initiative=False score=0 quote_ok=None 11.26s
+[A qwen 644/837] initiative=False score=0 quote_ok=None 11.89s
+[A qwen 645/837] initiative=False score=0 quote_ok=None 11.85s
+[A qwen 646/837] initiative=False score=0 quote_ok=None 11.12s
+[A qwen 647/837] initiative=False score=0 quote_ok=None 11.47s
+[A qwen 648/837] initiative=False score=0 quote_ok=None 11.29s
+[A qwen 649/837] initiative=False score=0 quote_ok=None 11.74s
+[A qwen 650/837] initiative=False score=0 quote_ok=None 8.90s
+[A qwen 651/837] initiative=False score=0 quote_ok=None 12.77s
+[A qwen 652/837] initiative=False score=0 quote_ok=None 12.19s
+[A qwen 653/837] initiative=False score=0 quote_ok=None 12.39s
+[A qwen 654/837] initiative=False score=0 quote_ok=None 11.82s
+[A qwen 655/837] initiative=False score=0 quote_ok=None 12.98s
+[A qwen 656/837] initiative=False score=0 quote_ok=None 10.81s
+[A qwen 657/837] initiative=False score=0 quote_ok=None 12.76s
+[A qwen 658/837] initiative=False score=0 quote_ok=None 12.41s
+[A qwen 659/837] initiative=False score=0 quote_ok=None 13.20s
+[A qwen 660/837] initiative=False score=0 quote_ok=None 14.31s
+[A qwen 661/837] initiative=False score=0 quote_ok=None 12.80s
+[A qwen 662/837] initiative=False score=0 quote_ok=None 13.15s
+[A qwen 663/837] initiative=False score=0 quote_ok=None 13.63s
+[A qwen 664/837] initiative=False score=0 quote_ok=None 13.31s
+[A qwen 665/837] initiative=False score=0 quote_ok=None 12.91s
+[A qwen 666/837] initiative=False score=0 quote_ok=None 11.90s
+[A qwen 667/837] initiative=False score=0 quote_ok=None 13.09s
+[A qwen 668/837] initiative=False score=0 quote_ok=None 13.51s
+[A qwen 669/837] initiative=False score=0 quote_ok=None 13.53s
+[A qwen 670/837] initiative=False score=0 quote_ok=None 14.24s
+[A qwen 671/837] initiative=False score=0 quote_ok=None 13.34s
+[A qwen 672/837] initiative=False score=0 quote_ok=None 14.15s
+[A qwen 673/837] initiative=False score=0 quote_ok=None 11.85s
+[A qwen 674/837] initiative=False score=0 quote_ok=None 10.90s
+[A qwen 675/837] initiative=False score=0 quote_ok=None 12.31s
+[A qwen 676/837] initiative=False score=0 quote_ok=None 11.83s
+[A qwen 677/837] initiative=False score=0 quote_ok=None 12.16s
+[A qwen 678/837] initiative=False score=0 quote_ok=None 13.06s
+[A qwen 679/837] initiative=False score=0 quote_ok=None 12.43s
+[A qwen 680/837] initiative=False score=0 quote_ok=None 12.19s
+[A qwen 681/837] initiative=False score=0 quote_ok=None 9.10s
+[A qwen 682/837] initiative=False score=0 quote_ok=None 11.84s
+[A qwen 683/837] initiative=False score=0 quote_ok=None 8.82s
+[A qwen 684/837] initiative=False score=0 quote_ok=None 8.48s
+[A qwen 685/837] initiative=False score=0 quote_ok=None 11.15s
+[A qwen 686/837] initiative=False score=0 quote_ok=None 9.72s
+[A qwen 687/837] initiative=False score=0 quote_ok=None 11.44s
+[A qwen 688/837] initiative=False score=0 quote_ok=None 12.11s
+[A qwen 689/837] initiative=False score=0 quote_ok=None 12.84s
+[A qwen 690/837] initiative=False score=0 quote_ok=None 13.25s
+[A qwen 691/837] initiative=False score=0 quote_ok=None 12.94s
+[A qwen 692/837] initiative=False score=0 quote_ok=None 11.17s
+[A qwen 693/837] initiative=False score=0 quote_ok=None 11.49s
+[A qwen 694/837] initiative=False score=0 quote_ok=None 12.11s
+[A qwen 695/837] initiative=False score=0 quote_ok=None 12.63s
+[A qwen 696/837] initiative=False score=0 quote_ok=None 13.16s
+[A qwen 697/837] initiative=False score=0 quote_ok=None 11.92s
+[A qwen 698/837] initiative=False score=0 quote_ok=None 12.76s
+[A qwen 699/837] initiative=False score=0 quote_ok=None 12.87s
+[A qwen 700/837] initiative=False score=0 quote_ok=None 13.00s
+[A qwen 701/837] initiative=False score=0 quote_ok=None 10.99s
+[A qwen 702/837] initiative=False score=0 quote_ok=None 10.89s
+[A qwen 703/837] initiative=False score=0 quote_ok=None 10.11s
+[A qwen 704/837] initiative=False score=0 quote_ok=None 11.74s
+[A qwen 705/837] initiative=False score=0 quote_ok=None 11.27s
+[A qwen 706/837] initiative=False score=0 quote_ok=None 9.92s
+[A qwen 707/837] initiative=False score=0 quote_ok=None 9.88s
+[A qwen 708/837] initiative=False score=0 quote_ok=None 10.89s
+[A qwen 709/837] initiative=False score=0 quote_ok=None 9.92s
+[A qwen 710/837] initiative=False score=0 quote_ok=None 11.25s
+[A qwen 711/837] initiative=False score=0 quote_ok=None 10.36s
+[A qwen 712/837] initiative=False score=0 quote_ok=None 11.71s
+[A qwen 713/837] initiative=False score=0 quote_ok=None 11.26s
+[A qwen 714/837] initiative=False score=0 quote_ok=None 12.35s
+[A qwen 715/837] initiative=False score=0 quote_ok=None 9.37s
+[A qwen 716/837] initiative=False score=0 quote_ok=None 10.55s
+[A qwen 717/837] initiative=False score=0 quote_ok=None 11.54s
+[A qwen 718/837] initiative=False score=0 quote_ok=None 13.14s
+[A qwen 719/837] initiative=False score=0 quote_ok=None 11.80s
+[A qwen 720/837] initiative=False score=0 quote_ok=None 11.19s
+[A qwen 721/837] initiative=False score=0 quote_ok=None 8.98s
+[A qwen 722/837] initiative=False score=0 quote_ok=None 9.80s
+[A qwen 723/837] initiative=False score=0 quote_ok=None 11.41s
+[A qwen 724/837] initiative=False score=0 quote_ok=None 14.41s
+[A qwen 725/837] initiative=False score=0 quote_ok=None 12.15s
+[A qwen 726/837] initiative=False score=0 quote_ok=None 10.22s
+[A qwen 727/837] initiative=False score=0 quote_ok=None 11.15s
+[A qwen 728/837] initiative=False score=0 quote_ok=None 12.22s
+[A qwen 729/837] initiative=False score=0 quote_ok=None 9.44s
+[A qwen 730/837] initiative=False score=0 quote_ok=None 10.38s
+[A qwen 731/837] initiative=False score=0 quote_ok=None 11.28s
+[A qwen 732/837] initiative=False score=0 quote_ok=None 11.30s
+[A qwen 733/837] initiative=False score=0 quote_ok=None 11.51s
+[A qwen 734/837] initiative=False score=0 quote_ok=None 9.15s
+[A qwen 735/837] initiative=False score=0 quote_ok=None 10.52s
+[A qwen 736/837] initiative=False score=0 quote_ok=None 10.49s
+[A qwen 737/837] initiative=False score=0 quote_ok=None 11.21s
+[A qwen 738/837] initiative=False score=0 quote_ok=None 10.82s
+[A qwen 739/837] initiative=False score=0 quote_ok=None 10.82s
+[A qwen 740/837] initiative=False score=0 quote_ok=None 11.45s
+[A qwen 741/837] initiative=False score=0 quote_ok=None 9.97s
+[A qwen 742/837] initiative=False score=0 quote_ok=None 10.08s
+[A qwen 743/837] initiative=False score=0 quote_ok=None 9.66s
+[A qwen 744/837] initiative=False score=0 quote_ok=None 10.02s
+[A qwen 745/837] initiative=False score=0 quote_ok=None 10.08s
+[A qwen 746/837] initiative=False score=0 quote_ok=None 10.89s
+[A qwen 747/837] initiative=False score=0 quote_ok=None 11.27s
+[A qwen 748/837] initiative=False score=0 quote_ok=None 10.18s
+[A qwen 749/837] initiative=False score=0 quote_ok=None 9.16s
+[A qwen 750/837] initiative=False score=0 quote_ok=None 10.99s
+[A qwen 751/837] initiative=False score=0 quote_ok=None 10.64s
+[A qwen 752/837] initiative=False score=0 quote_ok=None 9.86s
+[A qwen 753/837] initiative=False score=0 quote_ok=None 11.12s
+[A qwen 754/837] initiative=False score=0 quote_ok=None 11.15s
+[A qwen 755/837] initiative=False score=0 quote_ok=None 11.13s
+[A qwen 756/837] initiative=False score=0 quote_ok=None 10.75s
+[A qwen 757/837] initiative=False score=0 quote_ok=None 11.10s
+[A qwen 758/837] initiative=False score=0 quote_ok=None 10.06s
+[A qwen 759/837] initiative=False score=0 quote_ok=None 8.58s
+[A qwen 760/837] initiative=False score=0 quote_ok=None 11.05s
+[A qwen 761/837] initiative=False score=0 quote_ok=None 11.34s
+[A qwen 762/837] initiative=False score=0 quote_ok=None 10.66s
+[A qwen 763/837] initiative=False score=0 quote_ok=None 8.87s
+[A qwen 764/837] initiative=False score=0 quote_ok=None 10.40s
+[A qwen 765/837] initiative=False score=0 quote_ok=None 10.76s
+[A qwen 766/837] initiative=False score=0 quote_ok=None 11.21s
+[A qwen 767/837] initiative=False score=0 quote_ok=None 8.94s
+[A qwen 768/837] initiative=False score=0 quote_ok=None 11.38s
+[A qwen 769/837] initiative=False score=0 quote_ok=None 10.21s
+[A qwen 770/837] initiative=False score=0 quote_ok=None 10.19s
+[A qwen 771/837] initiative=False score=0 quote_ok=None 11.03s
+[A qwen 772/837] initiative=False score=0 quote_ok=None 11.92s
+[A qwen 773/837] initiative=False score=0 quote_ok=None 11.58s
+[A qwen 774/837] initiative=False score=0 quote_ok=None 7.99s
+[A qwen 775/837] initiative=False score=0 quote_ok=None 13.17s
+[A qwen 776/837] initiative=False score=0 quote_ok=None 13.25s
+[A qwen 777/837] initiative=False score=0 quote_ok=None 10.57s
+[A qwen 778/837] initiative=False score=0 quote_ok=None 10.77s
+[A qwen 779/837] initiative=False score=0 quote_ok=None 9.83s
+[A qwen 780/837] initiative=False score=0 quote_ok=None 11.11s
+[A qwen 781/837] initiative=False score=0 quote_ok=None 13.11s
+[A qwen 782/837] initiative=False score=0 quote_ok=None 12.50s
+[A qwen 783/837] initiative=False score=0 quote_ok=None 14.39s
+[A qwen 784/837] initiative=False score=0 quote_ok=None 13.95s
+[A qwen 785/837] initiative=False score=0 quote_ok=None 11.02s
+[A qwen 786/837] initiative=False score=0 quote_ok=None 13.62s
+[A qwen 787/837] initiative=False score=0 quote_ok=None 13.22s
+[A qwen 788/837] initiative=False score=0 quote_ok=None 14.45s
+[A qwen 789/837] initiative=False score=0 quote_ok=None 13.46s
+[A qwen 790/837] initiative=False score=0 quote_ok=None 12.23s
+[A qwen 791/837] initiative=False score=0 quote_ok=None 13.65s
+[A qwen 792/837] initiative=False score=0 quote_ok=None 10.57s
+[A qwen 793/837] initiative=False score=0 quote_ok=None 12.24s
+[A qwen 794/837] initiative=False score=0 quote_ok=None 11.49s
+[A qwen 795/837] initiative=False score=0 quote_ok=None 13.38s
+[A qwen 796/837] initiative=False score=0 quote_ok=None 14.24s
+[A qwen 797/837] initiative=False score=0 quote_ok=None 12.68s
+[A qwen 798/837] initiative=False score=0 quote_ok=None 13.06s
+[A qwen 799/837] initiative=False score=0 quote_ok=None 12.73s
+[A qwen 800/837] initiative=False score=0 quote_ok=None 11.87s
+[A qwen 801/837] initiative=False score=0 quote_ok=None 12.40s
+[A qwen 802/837] initiative=False score=0 quote_ok=None 11.53s
+[A qwen 803/837] initiative=False score=0 quote_ok=None 13.19s
+[A qwen 804/837] initiative=False score=0 quote_ok=None 12.04s
+[A qwen 805/837] initiative=False score=0 quote_ok=None 12.21s
+[A qwen 806/837] initiative=False score=0 quote_ok=None 12.08s
+[A qwen 807/837] initiative=False score=0 quote_ok=None 12.11s
+[A qwen 808/837] initiative=False score=0 quote_ok=None 11.82s
+[A qwen 809/837] initiative=False score=0 quote_ok=None 11.97s
+[A qwen 810/837] initiative=False score=0 quote_ok=None 11.09s
+[A qwen 811/837] initiative=False score=0 quote_ok=None 13.43s
+[A qwen 812/837] initiative=False score=0 quote_ok=None 13.28s
+[A qwen 813/837] initiative=False score=0 quote_ok=None 12.40s
+[A qwen 814/837] initiative=False score=0 quote_ok=None 8.67s
+[A qwen 815/837] initiative=False score=0 quote_ok=None 11.22s
+[A qwen 816/837] initiative=False score=0 quote_ok=None 9.77s
+[A qwen 817/837] initiative=False score=0 quote_ok=None 8.83s
+[A qwen 818/837] initiative=False score=0 quote_ok=None 11.45s
+[A qwen 819/837] initiative=False score=0 quote_ok=None 11.89s
+[A qwen 820/837] initiative=False score=0 quote_ok=None 11.18s
+[A qwen 821/837] initiative=False score=0 quote_ok=None 11.90s
+[A qwen 822/837] initiative=False score=0 quote_ok=None 13.94s
+[A qwen 823/837] initiative=False score=0 quote_ok=None 10.31s
+[A qwen 824/837] initiative=False score=0 quote_ok=None 11.77s
+[A qwen 825/837] initiative=False score=0 quote_ok=None 13.64s
+[A qwen 826/837] initiative=False score=0 quote_ok=None 11.07s
+[A qwen 827/837] initiative=False score=0 quote_ok=None 13.23s
+[A qwen 828/837] initiative=False score=0 quote_ok=None 12.17s
+[A qwen 829/837] initiative=False score=0 quote_ok=None 12.77s
+[A qwen 830/837] initiative=False score=0 quote_ok=None 11.81s
+[A qwen 831/837] initiative=False score=0 quote_ok=None 11.98s
+[A qwen 832/837] initiative=False score=0 quote_ok=None 10.63s
+[A qwen 833/837] initiative=False score=0 quote_ok=None 11.39s
+[A qwen 834/837] initiative=False score=0 quote_ok=None 13.61s
+[A qwen 835/837] initiative=False score=0 quote_ok=None 13.88s
+[A qwen 836/837] initiative=False score=0 quote_ok=None 15.28s
+[A qwen 837/837] initiative=False score=0 quote_ok=None 12.95s
+RunCounters(done=832, skipped=5, failed=0)
+
+Part B Jev: 450 pairs, model jev-1.14.0
+[B jev 6/450] model in use: jev-1.14.0
+[B jev 6/450] relevant=0.450 direct=0.330 score=2 0.36s
+[B jev 7/450] relevant=0.370 direct=0.160 score=2 0.29s
+[B jev 8/450] relevant=0.200 direct=0.110 score=0 0.32s
+[B jev 9/450] relevant=0.030 direct=0.030 score=0 0.29s
+[B jev 10/450] relevant=0.970 direct=0.920 score=5 0.28s
+[B jev 11/450] relevant=0.570 direct=0.480 score=5 0.30s
+[B jev 12/450] relevant=0.030 direct=0.020 score=0 0.29s
+[B jev 13/450] relevant=0.050 direct=0.030 score=0 0.28s
+[B jev 14/450] relevant=0.030 direct=0.050 score=0 0.32s
+[B jev 15/450] relevant=0.010 direct=0.020 score=0 0.30s
+[B jev 16/450] relevant=0.020 direct=0.010 score=0 0.30s
+[B jev 17/450] relevant=0.030 direct=0.020 score=0 0.30s
+[B jev 18/450] relevant=0.020 direct=0.020 score=0 0.31s
+[B jev 19/450] relevant=0.040 direct=0.040 score=1 0.29s
+[B jev 20/450] relevant=0.040 direct=0.030 score=0 0.34s
+[B jev 21/450] relevant=0.510 direct=0.340 score=2 0.30s
+[B jev 22/450] relevant=0.910 direct=0.590 score=3 0.31s
+[B jev 23/450] relevant=0.950 direct=0.830 score=4 0.32s
+[B jev 24/450] relevant=0.680 direct=0.410 score=5 0.29s
+[B jev 25/450] relevant=0.350 direct=0.240 score=2 0.32s
+[B jev 26/450] relevant=0.960 direct=0.940 score=2 0.29s
+[B jev 27/450] relevant=0.970 direct=0.950 score=3 0.29s
+[B jev 28/450] relevant=0.020 direct=0.030 score=0 0.39s
+[B jev 29/450] relevant=0.010 direct=0.050 score=0 0.29s
+[B jev 30/450] relevant=0.160 direct=0.070 score=0 0.28s
+[B jev 31/450] relevant=0.090 direct=0.020 score=0 0.32s
+[B jev 32/450] relevant=0.140 direct=0.040 score=2 0.31s
+[B jev 33/450] relevant=0.150 direct=0.030 score=0 0.30s
+[B jev 34/450] relevant=0.050 direct=0.030 score=0 0.28s
+[B jev 35/450] relevant=0.050 direct=0.020 score=0 0.32s
+[B jev 36/450] relevant=0.030 direct=0.020 score=0 0.29s
+[B jev 37/450] relevant=0.020 direct=0.010 score=0 0.29s
+[B jev 38/450] relevant=0.030 direct=0.030 score=0 0.29s
+[B jev 39/450] relevant=0.020 direct=0.020 score=0 0.31s
+[B jev 40/450] relevant=0.100 direct=0.090 score=0 0.32s
+[B jev 41/450] relevant=0.330 direct=0.220 score=2 0.26s
+[B jev 42/450] relevant=0.070 direct=0.040 score=0 0.33s
+[B jev 43/450] relevant=0.040 direct=0.040 score=0 0.29s
+[B jev 44/450] relevant=0.040 direct=0.030 score=0 0.37s
+[B jev 45/450] relevant=0.320 direct=0.110 score=2 0.29s
+[B jev 46/450] relevant=0.020 direct=0.030 score=0 0.35s
+[B jev 47/450] relevant=0.020 direct=0.040 score=0 0.32s
+[B jev 48/450] relevant=0.020 direct=0.040 score=0 0.30s
+[B jev 49/450] relevant=0.060 direct=0.030 score=2 0.32s
+[B jev 50/450] relevant=0.020 direct=0.010 score=0 0.33s
+[B jev 51/450] relevant=0.790 direct=0.720 score=3 0.33s
+[B jev 52/450] relevant=0.030 direct=0.020 score=0 0.30s
+[B jev 53/450] relevant=0.030 direct=0.020 score=0 0.29s
+[B jev 54/450] relevant=0.020 direct=0.030 score=0 0.30s
+[B jev 55/450] relevant=0.130 direct=0.080 score=0 0.30s
+[B jev 56/450] relevant=0.080 direct=0.040 score=0 0.32s
+[B jev 57/450] relevant=0.220 direct=0.160 score=2 0.28s
+[B jev 58/450] relevant=0.010 direct=0.020 score=0 0.30s
+[B jev 59/450] relevant=0.100 direct=0.100 score=0 0.32s
+[B jev 60/450] relevant=0.200 direct=0.270 score=0 0.31s
+[B jev 61/450] relevant=0.030 direct=0.050 score=0 0.29s
+[B jev 62/450] relevant=0.200 direct=0.070 score=0 0.30s
+[B jev 63/450] relevant=0.230 direct=0.110 score=1 0.29s
+[B jev 64/450] relevant=0.100 direct=0.030 score=2 0.30s
+[B jev 65/450] relevant=0.050 direct=0.020 score=0 0.29s
+[B jev 66/450] relevant=0.040 direct=0.030 score=0 0.30s
+[B jev 67/450] relevant=0.900 direct=0.730 score=3 0.29s
+[B jev 68/450] relevant=0.370 direct=0.130 score=2 0.29s
+[B jev 69/450] relevant=0.870 direct=0.840 score=4 0.30s
+[B jev 70/450] relevant=0.860 direct=0.700 score=2 0.31s
+[B jev 71/450] relevant=0.880 direct=0.840 score=4 0.31s
+[B jev 72/450] relevant=0.850 direct=0.730 score=4 0.27s
+[B jev 73/450] relevant=0.030 direct=0.090 score=0 0.31s
+[B jev 74/450] relevant=0.030 direct=0.040 score=0 0.39s
+[B jev 75/450] relevant=0.030 direct=0.050 score=0 0.30s
+[B jev 76/450] relevant=0.090 direct=0.050 score=0 0.47s
+[B jev 77/450] relevant=0.140 direct=0.080 score=0 0.34s
+[B jev 78/450] relevant=0.140 direct=0.060 score=0 0.32s
+[B jev 79/450] relevant=0.970 direct=0.950 score=2 0.30s
+[B jev 80/450] relevant=0.130 direct=0.150 score=0 0.31s
+[B jev 81/450] relevant=0.120 direct=0.140 score=0 0.32s
+[B jev 82/450] relevant=0.890 direct=0.790 score=2 0.30s
+[B jev 83/450] relevant=0.160 direct=0.140 score=2 0.30s
+[B jev 84/450] relevant=0.090 direct=0.120 score=0 0.30s
+[B jev 85/450] relevant=0.290 direct=0.190 score=2 0.27s
+[B jev 86/450] relevant=0.180 direct=0.130 score=2 0.29s
+[B jev 87/450] relevant=0.210 direct=0.080 score=0 0.30s
+[B jev 88/450] relevant=0.170 direct=0.140 score=0 0.30s
+[B jev 89/450] relevant=0.090 direct=0.070 score=0 0.31s
+[B jev 90/450] relevant=0.550 direct=0.190 score=5 0.31s
+[B jev 91/450] relevant=0.970 direct=0.890 score=4 0.28s
+[B jev 92/450] relevant=0.810 direct=0.400 score=3 0.28s
+[B jev 93/450] relevant=0.730 direct=0.450 score=3 0.29s
+[B jev 94/450] relevant=0.340 direct=0.110 score=1 0.30s
+[B jev 95/450] relevant=0.430 direct=0.150 score=2 0.44s
+[B jev 96/450] relevant=0.860 direct=0.660 score=5 0.28s
+[B jev 97/450] relevant=0.040 direct=0.020 score=0 0.31s
+[B jev 98/450] relevant=0.070 direct=0.040 score=0 0.29s
+[B jev 99/450] relevant=0.060 direct=0.020 score=0 0.31s
+[B jev 100/450] relevant=0.050 direct=0.020 score=0 0.26s
+[B jev 101/450] relevant=0.170 direct=0.040 score=2 0.30s
+[B jev 102/450] relevant=0.020 direct=0.010 score=0 0.29s
+[B jev 103/450] relevant=0.680 direct=0.180 score=3 0.31s
+[B jev 104/450] relevant=0.120 direct=0.040 score=2 0.29s
+[B jev 105/450] relevant=0.150 direct=0.030 score=2 0.30s
+[B jev 106/450] relevant=0.050 direct=0.030 score=0 0.31s
+[B jev 107/450] relevant=0.020 direct=0.020 score=0 0.31s
+[B jev 108/450] relevant=0.050 direct=0.030 score=0 0.30s
+[B jev 109/450] relevant=0.010 direct=0.020 score=0 0.30s
+[B jev 110/450] relevant=0.010 direct=0.020 score=0 0.28s
+[B jev 111/450] relevant=0.070 direct=0.030 score=0 0.28s
+[B jev 112/450] relevant=0.020 direct=0.020 score=0 0.30s
+[B jev 113/450] relevant=0.090 direct=0.040 score=0 0.30s
+[B jev 114/450] relevant=0.020 direct=0.020 score=0 0.31s
+[B jev 115/450] relevant=0.310 direct=0.100 score=2 0.30s
+[B jev 116/450] relevant=0.120 direct=0.040 score=0 0.32s
+[B jev 117/450] relevant=0.110 direct=0.050 score=0 0.29s
+[B jev 118/450] relevant=0.520 direct=0.090 score=4 0.32s
+[B jev 119/450] relevant=0.440 direct=0.080 score=2 0.30s
+[B jev 120/450] relevant=0.360 direct=0.050 score=2 0.29s
+[B jev 121/450] relevant=0.020 direct=0.020 score=0 0.30s
+[B jev 122/450] relevant=0.020 direct=0.030 score=0 0.30s
+[B jev 123/450] relevant=0.020 direct=0.020 score=0 0.29s
+[B jev 124/450] relevant=0.030 direct=0.010 score=0 0.29s
+[B jev 125/450] relevant=0.010 direct=0.010 score=0 0.32s
+[B jev 126/450] relevant=0.010 direct=0.010 score=0 0.30s
+[B jev 127/450] relevant=0.050 direct=0.030 score=0 0.31s
+[B jev 128/450] relevant=0.020 direct=0.020 score=0 0.28s
+[B jev 129/450] relevant=0.040 direct=0.020 score=0 0.31s
+[B jev 130/450] relevant=0.500 direct=0.250 score=2 0.32s
+[B jev 131/450] relevant=0.020 direct=0.030 score=0 0.31s
+[B jev 132/450] relevant=0.020 direct=0.030 score=0 0.29s
+[B jev 133/450] relevant=0.800 direct=0.290 score=4 0.29s
+[B jev 134/450] relevant=0.740 direct=0.210 score=3 0.30s
+[B jev 135/450] relevant=0.220 direct=0.080 score=2 0.36s
+[B jev 136/450] relevant=0.010 direct=0.020 score=0 0.28s
+[B jev 137/450] relevant=0.020 direct=0.020 score=0 0.28s
+[B jev 138/450] relevant=0.070 direct=0.030 score=0 0.30s
+[B jev 139/450] relevant=0.940 direct=0.820 score=3 0.30s
+[B jev 140/450] relevant=0.920 direct=0.890 score=3 0.29s
+[B jev 141/450] relevant=0.060 direct=0.030 score=0 0.30s
+[B jev 142/450] relevant=0.020 direct=0.010 score=0 0.30s
+[B jev 143/450] relevant=0.070 direct=0.020 score=0 0.30s
+[B jev 144/450] relevant=0.110 direct=0.030 score=2 0.31s
+[B jev 145/450] relevant=0.020 direct=0.020 score=0 0.29s
+[B jev 146/450] relevant=0.050 direct=0.040 score=0 0.29s
+[B jev 147/450] relevant=0.020 direct=0.020 score=0 0.28s
+[B jev 148/450] relevant=0.020 direct=0.010 score=0 0.33s
+[B jev 149/450] relevant=0.040 direct=0.020 score=0 0.33s
+[B jev 150/450] relevant=0.100 direct=0.050 score=2 0.28s
+[B jev 151/450] relevant=0.130 direct=0.040 score=2 0.30s
+[B jev 152/450] relevant=0.750 direct=0.240 score=2 0.28s
+[B jev 153/450] relevant=0.030 direct=0.010 score=0 0.30s
+[B jev 154/450] relevant=0.040 direct=0.020 score=0 0.28s
+[B jev 155/450] relevant=0.020 direct=0.010 score=0 0.27s
+[B jev 156/450] relevant=0.030 direct=0.020 score=0 0.30s
+[B jev 157/450] relevant=0.020 direct=0.020 score=0 0.29s
+[B jev 158/450] relevant=0.160 direct=0.070 score=2 0.33s
+[B jev 159/450] relevant=0.100 direct=0.040 score=0 0.32s
+[B jev 160/450] relevant=0.030 direct=0.020 score=0 0.30s
+[B jev 161/450] relevant=0.050 direct=0.020 score=0 0.32s
+[B jev 162/450] relevant=0.030 direct=0.020 score=0 0.28s
+[B jev 163/450] relevant=0.020 direct=0.010 score=0 0.34s
+[B jev 164/450] relevant=0.060 direct=0.020 score=0 0.31s
+[B jev 165/450] relevant=0.040 direct=0.020 score=0 0.33s
+[B jev 166/450] relevant=0.530 direct=0.150 score=2 0.32s
+[B jev 167/450] relevant=0.120 direct=0.030 score=1 0.29s
+[B jev 168/450] relevant=0.020 direct=0.010 score=0 0.31s
+[B jev 169/450] relevant=0.020 direct=0.020 score=0 0.32s
+[B jev 170/450] relevant=0.050 direct=0.020 score=0 0.30s
+[B jev 171/450] relevant=0.040 direct=0.020 score=0 0.30s
+[B jev 172/450] relevant=0.890 direct=0.690 score=3 0.30s
+[B jev 173/450] relevant=0.980 direct=0.950 score=3 0.29s
+[B jev 174/450] relevant=0.490 direct=0.180 score=2 0.29s
+[B jev 175/450] relevant=0.020 direct=0.020 score=0 0.33s
+[B jev 176/450] relevant=0.020 direct=0.020 score=0 0.32s
+[B jev 177/450] relevant=0.050 direct=0.020 score=0 0.28s
+[B jev 178/450] relevant=0.260 direct=0.050 score=2 0.30s
+[B jev 179/450] relevant=0.400 direct=0.070 score=2 0.31s
+[B jev 180/450] relevant=0.470 direct=0.060 score=2 0.31s
+[B jev 181/450] relevant=0.900 direct=0.580 score=5 0.31s
+[B jev 182/450] relevant=0.870 direct=0.450 score=3 0.29s
+[B jev 183/450] relevant=0.860 direct=0.530 score=5 0.31s
+[B jev 184/450] relevant=0.760 direct=0.590 score=5 0.30s
+[B jev 185/450] relevant=0.850 direct=0.670 score=5 0.29s
+[B jev 186/450] relevant=0.060 direct=0.040 score=0 0.41s
+[B jev 187/450] relevant=0.090 direct=0.030 score=2 0.30s
+[B jev 188/450] relevant=0.020 direct=0.020 score=0 0.31s
+[B jev 189/450] relevant=0.090 direct=0.030 score=2 0.28s
+[B jev 190/450] relevant=0.050 direct=0.040 score=0 0.30s
+[B jev 191/450] relevant=0.040 direct=0.030 score=0 0.27s
+[B jev 192/450] relevant=0.090 direct=0.050 score=0 0.32s
+[B jev 193/450] relevant=0.020 direct=0.020 score=0 0.31s
+[B jev 194/450] relevant=0.020 direct=0.020 score=0 0.30s
+[B jev 195/450] relevant=0.030 direct=0.020 score=0 0.31s
+[B jev 196/450] relevant=0.050 direct=0.030 score=0 0.28s
+[B jev 197/450] relevant=0.020 direct=0.030 score=0 0.30s
+[B jev 198/450] relevant=0.030 direct=0.040 score=0 0.30s
+[B jev 199/450] relevant=0.050 direct=0.020 score=0 0.29s
+[B jev 200/450] relevant=0.030 direct=0.010 score=0 0.30s
+[B jev 201/450] relevant=0.020 direct=0.020 score=0 0.30s
+[B jev 202/450] relevant=0.690 direct=0.410 score=5 0.29s
+[B jev 203/450] relevant=0.030 direct=0.050 score=0 0.27s
+[B jev 204/450] relevant=0.860 direct=0.610 score=5 0.32s
+[B jev 205/450] relevant=0.740 direct=0.280 score=4 0.32s
+[B jev 206/450] relevant=0.700 direct=0.170 score=3 0.35s
+[B jev 207/450] relevant=0.690 direct=0.180 score=4 0.31s
+[B jev 208/450] relevant=0.020 direct=0.030 score=0 0.31s
+[B jev 209/450] relevant=0.310 direct=0.040 score=1 0.27s
+[B jev 210/450] relevant=0.010 direct=0.030 score=0 0.31s
+[B jev 211/450] relevant=0.110 direct=0.030 score=1 0.30s
+[B jev 212/450] relevant=0.020 direct=0.040 score=0 0.33s
+[B jev 213/450] relevant=0.050 direct=0.020 score=0 0.29s
+[B jev 214/450] relevant=0.190 direct=0.040 score=2 0.29s
+[B jev 215/450] relevant=0.020 direct=0.020 score=0 0.28s
+[B jev 216/450] relevant=0.170 direct=0.060 score=2 0.31s
+[B jev 217/450] relevant=0.040 direct=0.020 score=0 0.29s
+[B jev 218/450] relevant=0.340 direct=0.070 score=3 0.29s
+[B jev 219/450] relevant=0.070 direct=0.030 score=2 0.31s
+[B jev 220/450] relevant=0.090 direct=0.030 score=0 0.31s
+[B jev 221/450] relevant=0.050 direct=0.040 score=0 0.29s
+[B jev 222/450] relevant=0.030 direct=0.020 score=0 0.30s
+[B jev 223/450] relevant=0.120 direct=0.070 score=2 0.30s
+[B jev 224/450] relevant=0.030 direct=0.020 score=0 0.29s
+[B jev 225/450] relevant=0.330 direct=0.150 score=2 0.32s
+[B jev 226/450] relevant=0.020 direct=0.020 score=0 0.29s
+[B jev 227/450] relevant=0.030 direct=0.020 score=0 0.30s
+[B jev 228/450] relevant=0.030 direct=0.030 score=0 0.28s
+[B jev 229/450] relevant=0.020 direct=0.010 score=0 0.31s
+[B jev 230/450] relevant=0.020 direct=0.020 score=0 0.30s
+[B jev 231/450] relevant=0.100 direct=0.090 score=2 0.29s
+[B jev 232/450] relevant=0.080 direct=0.030 score=2 0.31s
+[B jev 233/450] relevant=0.080 direct=0.040 score=2 0.27s
+[B jev 234/450] relevant=0.800 direct=0.390 score=3 0.28s
+[B jev 235/450] relevant=0.180 direct=0.060 score=2 0.32s
+[B jev 236/450] relevant=0.570 direct=0.150 score=2 0.30s
+[B jev 237/450] relevant=0.060 direct=0.040 score=0 0.29s
+[B jev 238/450] relevant=0.040 direct=0.030 score=0 0.33s
+[B jev 239/450] relevant=0.060 direct=0.040 score=0 0.36s
+[B jev 240/450] relevant=0.370 direct=0.180 score=2 0.31s
+[B jev 241/450] relevant=0.130 direct=0.040 score=2 0.31s
+[B jev 242/450] relevant=0.040 direct=0.020 score=1 0.31s
+[B jev 243/450] relevant=0.050 direct=0.020 score=0 0.30s
+[B jev 244/450] relevant=0.110 direct=0.050 score=2 0.29s
+[B jev 245/450] relevant=0.560 direct=0.150 score=2 0.30s
+[B jev 246/450] relevant=0.220 direct=0.100 score=2 0.27s
+[B jev 247/450] relevant=0.320 direct=0.170 score=2 0.30s
+[B jev 248/450] relevant=0.050 direct=0.040 score=0 0.28s
+[B jev 249/450] relevant=0.020 direct=0.020 score=0 0.30s
+[B jev 250/450] relevant=0.310 direct=0.240 score=2 0.31s
+[B jev 251/450] relevant=0.460 direct=0.310 score=2 0.30s
+[B jev 252/450] relevant=0.050 direct=0.040 score=0 0.30s
+[B jev 253/450] relevant=0.370 direct=0.140 score=2 0.27s
+[B jev 254/450] relevant=0.470 direct=0.290 score=1 0.29s
+[B jev 255/450] relevant=0.600 direct=0.230 score=2 0.30s
+[B jev 256/450] relevant=0.020 direct=0.010 score=0 0.30s
+[B jev 257/450] relevant=0.030 direct=0.020 score=0 0.29s
+[B jev 258/450] relevant=0.010 direct=0.010 score=0 0.29s
+[B jev 259/450] relevant=0.950 direct=0.890 score=3 0.31s
+[B jev 260/450] relevant=0.950 direct=0.840 score=4 0.32s
+[B jev 261/450] relevant=0.880 direct=0.770 score=4 0.29s
+[B jev 262/450] relevant=0.020 direct=0.030 score=0 0.30s
+[B jev 263/450] relevant=0.020 direct=0.030 score=0 0.28s
+[B jev 264/450] relevant=0.020 direct=0.020 score=0 0.29s
+[B jev 265/450] relevant=0.020 direct=0.020 score=0 0.29s
+[B jev 266/450] relevant=0.080 direct=0.030 score=0 0.30s
+[B jev 267/450] relevant=0.010 direct=0.010 score=0 0.32s
+[B jev 268/450] relevant=0.130 direct=0.030 score=0 0.29s
+[B jev 269/450] relevant=0.090 direct=0.020 score=0 0.31s
+[B jev 270/450] relevant=0.070 direct=0.030 score=2 0.31s
+[B jev 271/450] relevant=0.250 direct=0.080 score=2 0.30s
+[B jev 272/450] relevant=0.120 direct=0.050 score=0 0.29s
+[B jev 273/450] relevant=0.810 direct=0.460 score=4 0.31s
+[B jev 274/450] relevant=0.800 direct=0.610 score=5 0.30s
+[B jev 275/450] relevant=0.220 direct=0.100 score=2 0.32s
+[B jev 276/450] relevant=0.830 direct=0.570 score=5 0.29s
+[B jev 277/450] relevant=0.240 direct=0.050 score=1 0.29s
+[B jev 278/450] relevant=0.210 direct=0.050 score=2 0.30s
+[B jev 279/450] relevant=0.120 direct=0.050 score=2 0.30s
+[B jev 280/450] relevant=0.210 direct=0.040 score=2 0.30s
+[B jev 281/450] relevant=0.200 direct=0.060 score=2 0.29s
+[B jev 282/450] relevant=0.140 direct=0.040 score=2 0.34s
+[B jev 283/450] relevant=0.040 direct=0.020 score=0 0.30s
+[B jev 284/450] relevant=0.030 direct=0.020 score=0 0.31s
+[B jev 285/450] relevant=0.010 direct=0.010 score=0 0.32s
+[B jev 286/450] relevant=0.240 direct=0.070 score=2 0.29s
+[B jev 287/450] relevant=0.020 direct=0.010 score=0 0.27s
+[B jev 288/450] relevant=0.040 direct=0.020 score=0 0.30s
+[B jev 289/450] relevant=0.020 direct=0.010 score=0 0.31s
+[B jev 290/450] relevant=0.030 direct=0.020 score=0 0.31s
+[B jev 291/450] relevant=0.030 direct=0.020 score=0 0.27s
+[B jev 292/450] relevant=0.020 direct=0.010 score=0 0.29s
+[B jev 293/450] relevant=0.010 direct=0.010 score=0 0.32s
+[B jev 294/450] relevant=0.020 direct=0.010 score=0 0.30s
+[B jev 295/450] relevant=0.020 direct=0.030 score=0 0.30s
+[B jev 296/450] relevant=0.110 direct=0.060 score=0 0.32s
+[B jev 297/450] relevant=0.110 direct=0.060 score=2 0.31s
+[B jev 298/450] relevant=0.150 direct=0.070 score=1 0.31s
+[B jev 299/450] relevant=0.200 direct=0.070 score=2 0.30s
+[B jev 300/450] relevant=0.010 direct=0.010 score=0 0.30s
+[B jev 301/450] relevant=0.120 direct=0.010 score=0 0.30s
+[B jev 302/450] relevant=0.380 direct=0.090 score=2 0.31s
+[B jev 303/450] relevant=0.010 direct=0.010 score=0 0.30s
+[B jev 304/450] relevant=0.270 direct=0.050 score=2 0.30s
+[B jev 305/450] relevant=0.050 direct=0.020 score=2 0.33s
+[B jev 306/450] relevant=0.030 direct=0.010 score=0 0.31s
+[B jev 307/450] relevant=0.050 direct=0.020 score=0 0.31s
+[B jev 308/450] relevant=0.010 direct=0.020 score=0 0.33s
+[B jev 309/450] relevant=0.010 direct=0.010 score=0 0.30s
+[B jev 310/450] relevant=0.090 direct=0.020 score=0 0.31s
+[B jev 311/450] relevant=0.460 direct=0.070 score=4 0.30s
+[B jev 312/450] relevant=0.260 direct=0.070 score=2 0.29s
+[B jev 313/450] relevant=0.030 direct=0.030 score=0 0.30s
+[B jev 314/450] relevant=0.020 direct=0.020 score=0 0.28s
+[B jev 315/450] relevant=0.010 direct=0.010 score=0 0.31s
+[B jev 316/450] relevant=0.040 direct=0.020 score=0 0.31s
+[B jev 317/450] relevant=0.160 direct=0.020 score=0 0.32s
+[B jev 318/450] relevant=0.070 direct=0.020 score=0 0.29s
+[B jev 319/450] relevant=0.030 direct=0.020 score=0 0.31s
+[B jev 320/450] relevant=0.150 direct=0.040 score=1 0.30s
+[B jev 321/450] relevant=0.530 direct=0.090 score=3 0.31s
+[B jev 322/450] relevant=0.030 direct=0.010 score=0 0.30s
+[B jev 323/450] relevant=0.020 direct=0.010 score=0 0.28s
+[B jev 324/450] relevant=0.190 direct=0.040 score=2 0.30s
+[B jev 325/450] relevant=0.020 direct=0.010 score=0 0.32s
+[B jev 326/450] relevant=0.010 direct=0.010 score=0 0.28s
+[B jev 327/450] relevant=0.020 direct=0.010 score=0 0.29s
+[B jev 328/450] relevant=0.530 direct=0.130 score=2 0.31s
+[B jev 329/450] relevant=0.570 direct=0.120 score=2 0.30s
+[B jev 330/450] relevant=0.460 direct=0.160 score=5 0.29s
+[B jev 331/450] relevant=0.060 direct=0.020 score=0 0.32s
+[B jev 332/450] relevant=0.050 direct=0.020 score=0 0.27s
+[B jev 333/450] relevant=0.010 direct=0.010 score=0 0.29s
+[B jev 334/450] relevant=0.020 direct=0.020 score=0 0.30s
+[B jev 335/450] relevant=0.490 direct=0.100 score=2 0.30s
+[B jev 336/450] relevant=0.020 direct=0.010 score=0 0.32s
+[B jev 337/450] relevant=0.040 direct=0.020 score=0 0.31s
+[B jev 338/450] relevant=0.030 direct=0.020 score=0 0.32s
+[B jev 339/450] relevant=0.020 direct=0.020 score=0 0.30s
+[B jev 340/450] relevant=0.120 direct=0.030 score=0 0.30s
+[B jev 341/450] relevant=0.050 direct=0.010 score=0 0.31s
+[B jev 342/450] relevant=0.040 direct=0.010 score=0 0.30s
+[B jev 343/450] relevant=0.350 direct=0.070 score=2 0.30s
+[B jev 344/450] relevant=0.020 direct=0.010 score=0 0.27s
+[B jev 345/450] relevant=0.280 direct=0.100 score=2 0.30s
+[B jev 346/450] relevant=0.100 direct=0.020 score=2 0.32s
+[B jev 347/450] relevant=0.060 direct=0.030 score=0 0.30s
+[B jev 348/450] relevant=0.800 direct=0.220 score=3 0.28s
+[B jev 349/450] relevant=0.120 direct=0.020 score=2 0.32s
+[B jev 350/450] relevant=0.250 direct=0.030 score=2 0.31s
+[B jev 351/450] relevant=0.050 direct=0.020 score=0 0.30s
+[B jev 352/450] relevant=0.390 direct=0.080 score=0 0.30s
+[B jev 353/450] relevant=0.590 direct=0.150 score=3 0.30s
+[B jev 354/450] relevant=0.320 direct=0.070 score=2 0.29s
+[B jev 355/450] relevant=0.910 direct=0.700 score=3 0.31s
+[B jev 356/450] relevant=0.050 direct=0.040 score=0 0.26s
+[B jev 357/450] relevant=0.400 direct=0.200 score=2 0.31s
+[B jev 358/450] relevant=0.230 direct=0.130 score=2 0.28s
+[B jev 359/450] relevant=0.020 direct=0.010 score=0 0.29s
+[B jev 360/450] relevant=0.040 direct=0.020 score=0 0.30s
+[B jev 361/450] relevant=0.820 direct=0.470 score=4 0.30s
+[B jev 362/450] relevant=0.050 direct=0.030 score=0 0.30s
+[B jev 363/450] relevant=0.370 direct=0.120 score=2 0.32s
+[B jev 364/450] relevant=0.490 direct=0.250 score=2 0.30s
+[B jev 365/450] relevant=0.670 direct=0.330 score=5 0.30s
+[B jev 366/450] relevant=0.060 direct=0.030 score=0 0.27s
+[B jev 367/450] relevant=0.040 direct=0.020 score=0 0.29s
+[B jev 368/450] relevant=0.250 direct=0.080 score=2 0.30s
+[B jev 369/450] relevant=0.020 direct=0.010 score=0 0.29s
+[B jev 370/450] relevant=0.650 direct=0.220 score=3 0.31s
+[B jev 371/450] relevant=0.680 direct=0.280 score=5 0.30s
+[B jev 372/450] relevant=0.780 direct=0.450 score=5 0.47s
+[B jev 373/450] relevant=0.020 direct=0.010 score=0 0.29s
+[B jev 374/450] relevant=0.040 direct=0.020 score=0 0.30s
+[B jev 375/450] relevant=0.030 direct=0.020 score=0 0.32s
+[B jev 376/450] relevant=0.020 direct=0.020 score=0 0.29s
+[B jev 377/450] relevant=0.020 direct=0.020 score=0 0.30s
+[B jev 378/450] relevant=0.020 direct=0.020 score=0 0.31s
+[B jev 379/450] relevant=0.310 direct=0.100 score=2 0.29s
+[B jev 380/450] relevant=0.310 direct=0.140 score=2 0.30s
+[B jev 381/450] relevant=0.050 direct=0.040 score=0 0.30s
+[B jev 382/450] relevant=0.020 direct=0.010 score=0 0.30s
+[B jev 383/450] relevant=0.030 direct=0.010 score=0 0.30s
+[B jev 384/450] relevant=0.010 direct=0.010 score=0 0.32s
+[B jev 385/450] relevant=0.020 direct=0.010 score=0 0.33s
+[B jev 386/450] relevant=0.020 direct=0.020 score=0 0.28s
+[B jev 387/450] relevant=0.030 direct=0.020 score=0 0.31s
+[B jev 388/450] relevant=0.020 direct=0.020 score=0 0.31s
+[B jev 389/450] relevant=0.020 direct=0.010 score=0 0.29s
+[B jev 390/450] relevant=0.040 direct=0.020 score=0 0.51s
+[B jev 391/450] relevant=0.010 direct=0.010 score=0 0.31s
+[B jev 392/450] relevant=0.020 direct=0.010 score=0 0.30s
+[B jev 393/450] relevant=0.270 direct=0.070 score=2 0.30s
+[B jev 394/450] relevant=0.270 direct=0.040 score=2 0.29s
+[B jev 395/450] relevant=0.140 direct=0.040 score=2 0.31s
+[B jev 396/450] relevant=0.310 direct=0.060 score=2 0.30s
+[B jev 397/450] relevant=0.250 direct=0.130 score=2 0.43s
+[B jev 398/450] relevant=0.050 direct=0.040 score=0 0.30s
+[B jev 399/450] relevant=0.050 direct=0.040 score=0 0.30s
+[B jev 400/450] relevant=0.010 direct=0.010 score=0 0.29s
+[B jev 401/450] relevant=0.300 direct=0.050 score=0 0.30s
+[B jev 402/450] relevant=0.280 direct=0.040 score=0 0.31s
+[B jev 403/450] relevant=0.020 direct=0.010 score=0 0.32s
+[B jev 404/450] relevant=0.020 direct=0.010 score=0 0.29s
+[B jev 405/450] relevant=0.020 direct=0.010 score=0 0.35s
+[B jev 406/450] relevant=0.030 direct=0.020 score=0 0.27s
+[B jev 407/450] relevant=0.020 direct=0.010 score=0 0.30s
+[B jev 408/450] relevant=0.020 direct=0.010 score=0 0.30s
+[B jev 409/450] relevant=0.040 direct=0.010 score=0 0.28s
+[B jev 410/450] relevant=0.030 direct=0.010 score=0 0.29s
+[B jev 411/450] relevant=0.020 direct=0.010 score=0 0.29s
+[B jev 412/450] relevant=0.020 direct=0.010 score=0 0.31s
+[B jev 413/450] relevant=0.030 direct=0.020 score=0 0.30s
+[B jev 414/450] relevant=0.020 direct=0.020 score=0 0.28s
+[B jev 415/450] relevant=0.040 direct=0.020 score=0 0.31s
+[B jev 416/450] relevant=0.080 direct=0.030 score=0 0.28s
+[B jev 417/450] relevant=0.050 direct=0.020 score=0 0.30s
+[B jev 418/450] relevant=0.080 direct=0.040 score=0 0.31s
+[B jev 419/450] relevant=0.140 direct=0.060 score=0 0.29s
+[B jev 420/450] relevant=0.120 direct=0.120 score=0 0.30s
+[B jev 421/450] relevant=0.150 direct=0.070 score=2 0.31s
+[B jev 422/450] relevant=0.070 direct=0.030 score=0 0.30s
+[B jev 423/450] relevant=0.130 direct=0.040 score=0 0.29s
+[B jev 424/450] relevant=0.040 direct=0.040 score=0 0.30s
+[B jev 425/450] relevant=0.040 direct=0.030 score=0 0.29s
+[B jev 426/450] relevant=0.010 direct=0.020 score=0 0.30s
+[B jev 427/450] relevant=0.620 direct=0.410 score=5 0.31s
+[B jev 428/450] relevant=0.030 direct=0.030 score=0 0.29s
+[B jev 429/450] relevant=0.500 direct=0.160 score=4 0.30s
+[B jev 430/450] relevant=0.070 direct=0.060 score=0 0.29s
+[B jev 431/450] relevant=0.420 direct=0.510 score=3 0.30s
+[B jev 432/450] relevant=0.050 direct=0.060 score=0 0.31s
+[B jev 433/450] relevant=0.050 direct=0.050 score=0 0.29s
+[B jev 434/450] relevant=0.220 direct=0.120 score=1 0.29s
+[B jev 435/450] relevant=0.030 direct=0.030 score=0 0.31s
+[B jev 436/450] relevant=0.350 direct=0.080 score=3 0.29s
+[B jev 437/450] relevant=0.130 direct=0.060 score=2 0.30s
+[B jev 438/450] relevant=0.020 direct=0.030 score=0 0.30s
+[B jev 439/450] relevant=0.030 direct=0.020 score=0 0.31s
+[B jev 440/450] relevant=0.040 direct=0.030 score=0 0.30s
+[B jev 441/450] relevant=0.040 direct=0.020 score=0 0.30s
+[B jev 442/450] relevant=0.060 direct=0.020 score=0 0.30s
+[B jev 443/450] relevant=0.670 direct=0.290 score=5 0.30s
+[B jev 444/450] relevant=0.220 direct=0.070 score=2 0.30s
+[B jev 445/450] relevant=0.040 direct=0.030 score=0 0.28s
+[B jev 446/450] relevant=0.060 direct=0.040 score=0 0.30s
+[B jev 447/450] relevant=0.020 direct=0.010 score=0 0.29s
+[B jev 448/450] relevant=0.080 direct=0.050 score=2 0.34s
+[B jev 449/450] relevant=0.080 direct=0.030 score=0 0.28s
+[B jev 450/450] relevant=0.130 direct=0.050 score=2 0.28s
+RunCounters(done=445, skipped=5, failed=0)
+
+Jev vs Ollama comparison - Max Healthcare
+Generated (UTC)  2026-12-04T12:16:50.346023+00:00
+Jev model requested  jev-1.14.0
+Ollama model requested  qwen3.5:9b
+
+Part A: every chunk
+Chunks  837
+Scored by both  837
+Qwen said yes but quote not found in chunk (counted as no)  3
+Cut-off  Jev yes  Qwen yes  Both yes  Jev only  Qwen only  Both no  Agree %  Kappa  Maturity n  Exact %  Within 1 %  MAE
+0.3  41  31  30  11  1  795  98.6  0.826  30  36.7  86.7  0.767
+0.5  37  31  29  8  2  798  98.8  0.847  29  37.9  89.7  0.724
+0.7  28  31  25  3  6  803  98.9  0.842  25  40.0  92.0  0.68
+
+Part B: 450 saved question/passage pairs (Jev cut-off 0.5)
+Comparison  n  Relevance agree %  Relevance kappa  Evidence type agree %  Evidence type kappa  Score n  Exact %  Within 1 %  MAE  Left relevant  Right relevant
+jev_vs_qwen  450  82.0  0.524  78.0  0.454  67  40.3  71.6  0.896  69  146
+jev_vs_gpt_oss  450  89.8  0.655  86.0  0.552  58  29.3  75.9  1.052  69  93
+qwen_vs_gpt_oss  450  81.1  0.524  77.1  0.469  77  29.9  80.5  0.909  146  93
+
+Jev filter then Qwen: estimated time
+Part  Cut-off  Items  Kept for Qwen  Jev s  Qwen s on kept  Estimated total s  Qwen-only s  Time saved %  Qwen positives kept
+A  0.3  837  41  248.1  521.6  769.8  9525.9  91.9  30/31
+B  0.3  450  110  136.6  1938.7  2075.3  6680.5  68.9  95/146
+A  0.5  837  37  248.1  474.5  722.6  9525.9  92.4  29/31
+B  0.5  450  69  136.6  1260.9  1397.5  6680.5  79.1  67/146
+A  0.7  837  28  248.1  365.9  614.1  9525.9  93.6  25/31
+B  0.7  450  46  136.6  856.9  993.5  6680.5  85.1  46/146
+Assumes sequential calls. Part B Qwen times are per-question times from the saved run divided by 3.
+
+Report written: /home/ashok/Desktop/cis-fin/artifacts/jev_comparison/jev_comparison_report.xlsx
+exit=0

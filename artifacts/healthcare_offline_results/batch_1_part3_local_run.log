@@ -1,0 +1,4 @@
+START BATCH 1_part3 [1/11] 15:46:29: Glenmark Pharmaceuticals Limited
+Expanded RAG candidates: 79/449
+Glenmark Pharmaceuticals Limited: 79 chunks; strict + lenient; model=qwen3.5:9b
+[1/79] chunks reviewed; initiatives=0

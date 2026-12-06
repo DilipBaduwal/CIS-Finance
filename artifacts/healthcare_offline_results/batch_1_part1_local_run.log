@@ -1,0 +1,9 @@
+START BATCH 1_part1 [1/11] 15:45:39: Neuland Laboratories Limited
+Expanded RAG candidates: 128/421
+Neuland Laboratories Limited: 128 chunks; strict + lenient; model=qwen3.5:9b
+[1/128] chunks reviewed; initiatives=0
+[2/128] chunks reviewed; initiatives=0
+[3/128] chunks reviewed; initiatives=0
+[4/128] chunks reviewed; initiatives=0
+[5/128] chunks reviewed; initiatives=0
+[6/128] chunks reviewed; initiatives=0

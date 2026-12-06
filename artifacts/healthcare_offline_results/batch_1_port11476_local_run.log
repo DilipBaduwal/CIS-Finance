@@ -1,0 +1,3 @@
+START port 11476 15:50:13: Glenmark Pharmaceuticals Limited (79 chunks)
+Expanded RAG candidates: 79/449
+Glenmark Pharmaceuticals Limited: 79 chunks; strict + lenient; model=qwen3.5:9b

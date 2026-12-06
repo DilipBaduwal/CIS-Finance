@@ -1,0 +1,27 @@
+[
+  {
+    "company_id": "b8e80ec8-7834-4c92-a7a7-16995917eff8",
+    "company_name": "Laurus Labs Limited",
+    "rag_chunks": 70
+  },
+  {
+    "company_id": "f265cf5b-2571-48b6-a275-a57a87244c62",
+    "company_name": "Krishna Institute of Medical Sciences Limited",
+    "rag_chunks": 56
+  },
+  {
+    "company_id": "819eda5c-d1d1-4d17-b820-c24cb9f62ee1",
+    "company_name": "Pfizer Limited",
+    "rag_chunks": 38
+  },
+  {
+    "company_id": "502b474d-2794-451f-8783-861b39be0a7c",
+    "company_name": "Artemis Medicare Services Limited",
+    "rag_chunks": 25
+  },
+  {
+    "company_id": "ea07b7b7-a8f2-41c0-b459-9d64e413ab1c",
+    "company_name": "Shukra Pharmaceuticals Limited",
+    "rag_chunks": 19
+  }
+]

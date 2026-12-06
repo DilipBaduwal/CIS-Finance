@@ -1,0 +1,5 @@
+START port 11474 15:49:57: Neuland Laboratories Limited (128 chunks)
+Expanded RAG candidates: 128/421
+Neuland Laboratories Limited: 128 chunks; strict + lenient; model=qwen3.5:9b
+[1/128] chunks reviewed; initiatives=0
+[2/128] chunks reviewed; initiatives=0

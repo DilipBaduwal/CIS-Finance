@@ -1,0 +1,5 @@
+START BATCH 1_part2 [1/11] 15:46:11: HealthCare Global Enterprises Limited
+Expanded RAG candidates: 96/721
+HealthCare Global Enterprises Limited: 96 chunks; strict + lenient; model=qwen3.5:9b
+[1/96] chunks reviewed; initiatives=0
+[2/96] chunks reviewed; initiatives=0

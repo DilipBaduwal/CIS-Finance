@@ -1,0 +1,27 @@
+[
+  {
+    "company_id": "8ff22379-6306-464a-bece-8ac2fd546035",
+    "company_name": "HealthCare Global Enterprises Limited",
+    "rag_chunks": 96
+  },
+  {
+    "company_id": "b8b2053b-d15b-4d11-8b4a-8fdb972b769f",
+    "company_name": "Sanofi India Limited",
+    "rag_chunks": 44
+  },
+  {
+    "company_id": "9ddba6ec-b428-4a74-b0d8-bba015a4dbc0",
+    "company_name": "Kopran Limited",
+    "rag_chunks": 32
+  },
+  {
+    "company_id": "436f4bfc-cb18-4e68-8e80-c4be889fd535",
+    "company_name": "Gaudium I V F & Women Health Ltd",
+    "rag_chunks": 20
+  },
+  {
+    "company_id": "e3d63dbf-9161-49bb-bdd9-9034b21c4561",
+    "company_name": "Hester Biosciences Limited",
+    "rag_chunks": 10
+  }
+]
