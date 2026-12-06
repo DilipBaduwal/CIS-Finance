@@ -63,6 +63,17 @@ def ask(settings, text, mode):
 
 def similar(a,b):
  a=re.sub(r'[^a-z0-9 ]','',a.lower()).strip(); b=re.sub(r'[^a-z0-9 ]','',b.lower()).strip()
+ families=[
+  {'ai','training','education','talent','skills','skill','workforce','professionals','upskilling'},
+  {'feedback','analyser','analyzer','complaints','patient'},
+  {'symptom','search'}, {'preopd','assessment','preconsultation'},
+  {'icd','coding','medical','coding'}, {'journey','liver','transplant'},
+  {'ehr','emr','electronic','record'}, {'cybersecurity','cyber','privacy','security'},
+  {'chatbot','conversational','assistant'}, {'radiomics','computer','vision','imaging'},
+ ]
+ at=set(a.split()); bt=set(b.split())
+ for family in families:
+  if len(at & family) >= 2 and len(bt & family) >= 2: return True
  return a==b or a in b or b in a or SequenceMatcher(None,a,b).ratio() >= .86
 
 def synthesize(settings, topic, group):
@@ -147,13 +158,14 @@ def main():
   group=next((g for g in groups if similar(item.get('topic',''),g[0].get('topic',''))),None)
   if group is None: groups.append([item])
   else: group.append(item)
+ print(f'Stage 2: {len(records)} raw initiative records merged into {len(groups)} topics',flush=True)
  wb=Workbook(); stage1=wb.active; stage1.title='Stage 1 - chunk scores'
  stage1.append(['Company','Model','Review mode','Chunk ID','Pages','Chunk index','Topic','Initiative','Activity','Stage','Score','Confidence','Evidence','Rationale','Elapsed seconds','Source chunk'])
  for x in records:
   stage1.append([args.company_name,settings.ollama_model,x['mode'],x['chunk_id'],f"{x['page_start']}-{x['page_end']}",x['chunk_index'],x.get('topic'),x.get('initiative'),x.get('activity'),x.get('stage'),x.get('score'),x.get('confidence'),x.get('evidence_quote'),x.get('rationale'),x.get('elapsed_seconds'),' '+x['chunk_text']])
  ws=wb.create_sheet('Stage 2 - topic scores')
  ws.append(['Topic ID','Topic','Final status','Final score','Final confidence','Final topic rationale','Implementation pages','Initiatives','Activities','Stages','Individual model results','Evidence','AI rationale','Chunk IDs','Page ranges','Chunk indexes','Source chunks'])
- for group in groups:
+ for topic_num, group in enumerate(groups,1):
   def unique(field):
    out=[]
    for x in group:
@@ -162,6 +174,7 @@ def main():
    return '\n'.join(out)
   scores=[x['score'] for x in group if isinstance(x.get('score'),int)]
   topic=group[0].get('topic','')
+  print(f'Stage 2 topic [{topic_num}/{len(groups)}] synthesizing: {topic}',flush=True)
   try: summary=synthesize(settings,topic,group)
   except Exception as exc: summary={'final_status':'unclear','final_score':max(scores) if scores else 0,'confidence':0,'rationale':f'Synthesis failed: {type(exc).__name__}: {exc}','implementation_pages':[]}
   import uuid

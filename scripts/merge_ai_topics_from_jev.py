@@ -9,7 +9,8 @@ from cis_fin.settings import Settings
 from run_company_ai_initiatives_workflow import ask, synthesize, similar
 
 def main():
- p=argparse.ArgumentParser(); p.add_argument('--input',required=True); p.add_argument('--output',required=True); p.add_argument('--company-name',default='Unknown company'); p.add_argument('--min-probability',type=float,default=None); args=p.parse_args(); settings=Settings.from_env()
+ p=argparse.ArgumentParser(); p.add_argument('--input',required=True); p.add_argument('--output',required=True); p.add_argument('--company-name',default='Unknown company'); p.add_argument('--min-probability',type=float,default=None); p.add_argument('--shard',type=int,default=None); p.add_argument('--shards',type=int,default=1); args=p.parse_args(); settings=Settings.from_env()
+ if args.shard is not None and not 0 <= args.shard < args.shards: raise SystemExit('Invalid shard')
  wb=load_workbook(args.input,read_only=True,data_only=True)
  sheet=(wb['Chunks'] if args.min_probability is not None and 'Chunks' in wb.sheetnames else wb['AI chunks (0.5)'] if 'AI chunks (0.5)' in wb.sheetnames else wb['Jev Part A'] if 'Jev Part A' in wb.sheetnames else wb.active)
  headers=[c.value for c in next(sheet.iter_rows())]; ix={h:i for i,h in enumerate(headers)}
@@ -20,11 +21,17 @@ def main():
   prob_col=ix.get('jev_ai_probability')
   rows=[r for r in rows if prob_col is not None and float(r[prob_col] or 0) > args.min_probability]
  company_col=ix.get('company_name'); companies={str(r[company_col]) if company_col is not None and r[company_col] else args.company_name for r in rows}; print(f'Loaded {len(rows)} chunks for {len(companies)} companies (probability > {args.min_probability})',flush=True)
+ if args.shard is not None:
+  selected=sorted(companies); allowed=set(selected[args.shard::args.shards]); rows=[r for r in rows if (str(r[company_col]) if company_col is not None and r[company_col] else args.company_name) in allowed]; companies=allowed; print(f'Shard {args.shard+1}/{args.shards}: {len(rows)} chunks for {len(companies)} companies',flush=True)
  records=[]
  for n,r in enumerate(rows,1):
-  text=r[ix['chunk_text']] or ''; company=str(r[company_col]) if company_col and r[company_col] else args.company_name
+  text=r[ix['chunk_text']] or ''; company=str(r[company_col]) if company_col is not None and r[company_col] else args.company_name
   for mode in ('strict','lenient'):
-   result=ask(settings,text,mode)
+   try:
+    result=ask(settings,text,mode)
+   except Exception as exc:
+    print(f'  {mode} rejected {r[ix["chunk_id"]]}: {type(exc).__name__}: {exc}',flush=True)
+    result={'initiatives':[],'abstention_reason':f'{type(exc).__name__}: {exc}'}
    for item in result.get('initiatives',[]): records.append({**item,'company_name':company,'mode':mode,'chunk_id':str(r[ix['chunk_id']]),'page_start':r[ix['page_start']],'page_end':r[ix['page_end']],'chunk_text':text})
   print(f'[{n}/{len(rows)}] reviewed {r[ix["chunk_id"]]}',flush=True)
  groups=[]
