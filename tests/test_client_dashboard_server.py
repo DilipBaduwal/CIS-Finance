@@ -1,12 +1,33 @@
 from contextlib import nullcontext
 from io import BytesIO
 import json
+from pathlib import Path
+from tempfile import TemporaryDirectory
 from types import SimpleNamespace
 import unittest
 from unittest.mock import MagicMock, patch
 from time import time
 
 from client_dashboard import server
+
+
+class DatabaseUrlTests(unittest.TestCase):
+    def test_environment_database_url_takes_precedence(self):
+        with patch.dict(server.os.environ, {'DATABASE_URL': ' postgresql://env.example/db '}):
+            self.assertEqual(server.db_url(), 'postgresql://env.example/db')
+
+    def test_repository_env_file_remains_a_local_development_fallback(self):
+        with TemporaryDirectory() as directory:
+            repository = Path(directory)
+            dashboard_root = repository / 'client_dashboard'
+            dashboard_root.mkdir()
+            (repository / '.env').write_text(
+                'DATABASE_URL="postgresql://local.example/db"\n',
+                encoding='utf-8',
+            )
+            with patch.object(server, 'ROOT', dashboard_root):
+                with patch.dict(server.os.environ, {'DATABASE_URL': ''}):
+                    self.assertEqual(server.db_url(), 'postgresql://local.example/db')
 
 
 class DetailRowsCacheTests(unittest.TestCase):

@@ -21,10 +21,17 @@ import psycopg
 ROOT = Path(__file__).parent
 
 def db_url():
-    for line in (ROOT.parent / '.env').read_text().splitlines():
+    database_url = os.environ.get('DATABASE_URL')
+    if database_url:
+        return database_url.strip()
+
+    env_path = ROOT.parent / '.env'
+    if not env_path.is_file():
+        raise RuntimeError('DATABASE_URL must be set in the environment or repository .env file')
+    for line in env_path.read_text().splitlines():
         if line.startswith('DATABASE_URL='):
             return line.split('=', 1)[1].strip().strip('"').strip("'")
-    raise RuntimeError('DATABASE_URL not found')
+    raise RuntimeError('DATABASE_URL not found in the environment or repository .env file')
 
 MASTER = """select company_name, incorporation_year, industry_group,
  main_product_service_group, bse_basic_industry_classification,
@@ -1364,4 +1371,7 @@ class Handler(BaseHTTPRequestHandler):
             self.send_error(404)
 
 if __name__ == '__main__':
-    print('Dashboard: http://127.0.0.1:8080'); ThreadingHTTPServer(('127.0.0.1',8080),Handler).serve_forever()
+    host = os.environ.get('HOST', '127.0.0.1')
+    port = int(os.environ.get('PORT', '8080'))
+    print(f'Dashboard listening on {host}:{port}')
+    ThreadingHTTPServer((host, port), Handler).serve_forever()
