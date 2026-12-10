@@ -1,0 +1,104 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AI Initiatives | Company Intelligence</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .compact-toolbar{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:24px}
+    .compact-toolbar h1{margin:8px 0 4px;font-size:clamp(24px,3vw,38px)}
+    .compact-toolbar p{margin:0;color:var(--muted)}
+    .hero-search{flex:1;max-width:520px}
+    .search-label{display:block;color:var(--accent);font-size:11px;font-weight:800;letter-spacing:.16em;margin-bottom:9px}
+    .search-box input{width:100%;min-width:0;margin:0}
+    .hero-search small{display:block;color:var(--muted);font-size:11px;margin-top:8px}
+    @media(max-width:900px){.compact-toolbar{display:block}.hero-search{max-width:none;margin-top:20px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <span class="mark">C</span>
+      <div><b>COMPANY INTELLIGENCE</b><small>Financial & initiative discovery</small></div>
+    </div>
+    <div class="actions">
+      <a class="header-link" href="/">Overview</a>
+      <button id="theme">☼</button>
+      <button class="source active" data-source="jev">JEV results</button>
+      <button class="source" data-source="qwen">Qwen results</button>
+    </div>
+  </header>
+  <main>
+    <span id="rowCount" hidden>—</span>
+    <section class="compact-toolbar">
+      <div>
+        <span class="eyebrow">AI INITIATIVE DISCOVERY</span>
+        <h1>AI initiatives taken by companies</h1>
+        <p>Compare company activity and grouped initiatives across the selected results.</p>
+      </div>
+      <div class="hero-search">
+        <label class="search-label" for="company_search">SEARCH COMPANIES & INITIATIVES</label>
+        <div class="search-box">
+          <input id="company_search" type="search" placeholder="Search company or initiative">
+        </div>
+        <small>Results update as you type. Search company or initiative names.</small>
+      </div>
+    </section>
+    <section class="filters">
+      <div class="filter-head">
+        <div><b>Refine universe</b><span>Filters cross-connect across all company and initiative data.</span></div>
+        <button id="clear" class="ghost">Clear all</button>
+      </div>
+      <div class="filter-grid">
+        <label>Industry<select id="industry"><option value="">All industries</option></select></label>
+        <label>Category<select id="category"><option value="">All categories</option></select></label>
+        <label>Main product<select id="product"><option value="">All products</option></select></label>
+        <div class="financial-filter">
+          <label class="filter-label" for="financial_metric">FINANCIAL RANGE FILTER</label>
+          <div class="financial-range">
+            <label>Metric<select id="financial_metric">
+              <option value="l5y_total_income">L5Y total income</option>
+              <option value="l5y_avg_income">L5Y avg income</option>
+              <option value="l5y_pbt">L5Y total profit</option>
+              <option value="l5y_avg_pbt">L5Y avg profit</option>
+            </select></label>
+            <label>Minimum (crore)<input id="financial_min" type="number" min="0" step="any" placeholder="No minimum"></label>
+            <label>Maximum (crore)<input id="financial_max" type="number" min="0" step="any" placeholder="No maximum"></label>
+            <button id="apply_financial_range" type="button">Apply range</button>
+          </div>
+          <small>Filter companies by a financial metric range.</small>
+        </div>
+      </div>
+    </section>
+    <p id="dashboardStatus" class="dashboard-status" role="status" aria-live="polite"></p>
+    <section class="split">
+      <div class="panel">
+        <div class="panel-title">
+          <div><span class="kicker">COMPANIES</span><h2>Company activity</h2></div>
+          <span id="companyCount" class="pill">0</span>
+        </div>
+        <div class="list-columns">
+          <span class="sortable-heading">Company<button class="sort-arrow" type="button" data-list="companies" data-key="name" aria-label="Sort companies by name" title="Sort by company name">↕</button></span>
+          <span class="sortable-heading">Initiatives<button class="sort-arrow" type="button" data-list="companies" data-key="count" aria-label="Sort companies by initiative count" title="Sort by initiative count">↕</button></span>
+          <span class="sortable-heading">Avg score<button class="sort-arrow" type="button" data-list="companies" data-key="score" aria-label="Sort companies by average score" title="Sort by average score">↕</button></span>
+        </div>
+        <div id="companies" class="scroll-list"></div>
+      </div>
+      <div class="panel">
+        <div class="panel-title">
+          <div><span class="kicker">INITIATIVES</span><h2>Unique initiatives</h2></div>
+          <span id="initiativeCount" class="pill">0</span>
+        </div>
+        <div class="list-columns">
+          <span class="sortable-heading">Initiative<button class="sort-arrow" type="button" data-list="initiatives" data-key="name" aria-label="Sort initiatives by name" title="Sort by initiative name">↕</button></span>
+          <span class="sortable-heading">Initiatives<button class="sort-arrow" type="button" data-list="initiatives" data-key="count" aria-label="Sort initiative groups by count" title="Sort by initiative count">↕</button></span>
+          <span class="sortable-heading">Avg score<button class="sort-arrow" type="button" data-list="initiatives" data-key="score" aria-label="Sort initiative groups by average score" title="Sort by average score">↕</button></span>
+        </div>
+        <div id="initiatives" class="scroll-list"></div>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

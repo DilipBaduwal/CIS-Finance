@@ -11,7 +11,7 @@ from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 
 from cis_fin.postgres import secure_postgres_dsn
-from cis_fin.settings import Settings
+from cis_fin.settings import Settingsf
 
 
 PROMPT_VERSION = "grounded-questions-toe-v3"
