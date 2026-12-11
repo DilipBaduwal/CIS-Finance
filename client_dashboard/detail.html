@@ -1,0 +1,100 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Initiative details · Company Intelligence</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <span class="mark">C</span>
+      <div><b>COMPANY INTELLIGENCE</b><small>Financial & initiative discovery</small></div>
+    </div>
+    <div class="actions"><span id="sourceBadge" class="source active">JEV results</span></div>
+  </header>
+  <main class="detail-main">
+    <a id="backLink" class="back-link" href="/">← Back to dashboard</a>
+    <section class="detail-heading">
+      <div>
+        <span id="detailKind" class="eyebrow">INITIATIVE DETAILS</span>
+        <h1 id="detailTitle">Loading…</h1>
+        <p id="detailDescription">Loading company initiatives and evidence.</p>
+      </div>
+      <span id="resultCount" class="pill">0 rows</span>
+    </section>
+    <p id="dataCacheStatus" class="dashboard-status" role="status" aria-live="polite"></p>
+    <section class="detail-filters" aria-label="Filter initiatives">
+      <div class="detail-filter-controls">
+        <label>Score
+          <select id="scoreFilter"><option value="">All scores</option></select>
+        </label>
+        <label>Implementation stage
+          <select id="stageFilter"><option value="">All stages</option></select>
+        </label>
+        <button id="clearDetailFilters" class="ghost" type="button">Clear filters</button>
+      </div>
+      <aside class="executive-summary" aria-label="Executive summary">
+        <div>
+          <span class="eyebrow">EXECUTIVE SUMMARY</span>
+          <p>Generate an AI summary for this view.</p>
+          <p id="summaryStatus" class="summary-status" role="status" aria-live="polite"></p>
+        </div>
+        <button id="generateExecutiveSummary" class="summary-download" type="button">Generate summary</button>
+      </aside>
+    </section>
+    <section class="table-card">
+      <div id="detailLoading" class="table-message hidden" role="status" aria-live="polite"></div>
+      <div id="loadError" class="table-message hidden" role="status"></div>
+      <div class="table-scroll">
+        <table class="excel-table">
+          <thead>
+            <tr>
+              <th class="row-number">#</th>
+              <th>Company</th>
+              <th>Initiative</th>
+              <th>Score <button class="table-sort" type="button" data-sort-key="score" aria-label="Sort by score" title="Sort by score">↕</button></th>
+              <th>Implementation stage <button class="table-sort" type="button" data-sort-key="stage" aria-label="Sort by implementation stage" title="Sort by implementation stage">↕</button></th>
+              <th>AI explanation</th>
+              <th>Source chunk</th>
+            </tr>
+          </thead>
+          <tbody id="detailRows"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <div id="evidenceModal" class="evidence-modal hidden" role="dialog" aria-modal="true" aria-labelledby="evidenceTitle">
+    <article class="evidence-card">
+      <button id="closeEvidence" class="close" type="button" aria-label="Close evidence">×</button>
+      <span class="eyebrow">SOURCE EVIDENCE</span>
+      <h2 id="evidenceTitle">Initiative evidence</h2>
+      <div id="evidenceMeta" class="evidence-meta"></div>
+      <p id="evidenceLoadingStatus" class="dashboard-status hidden" role="status" aria-live="polite"></p>
+      <p id="evidenceError" class="dashboard-status error hidden" role="status"></p>
+      <div id="aiExplanationWrap" class="explanation-wrap hidden">
+        <h3>AI explanation</h3>
+        <p id="aiExplanation"></p>
+      </div>
+      <h3>Original source chunk</h3>
+      <pre id="evidenceChunk" class="chunk-text"></pre>
+      <div id="evidenceRationaleWrap" class="rationale-wrap hidden">
+        <h3>AI rationale</h3>
+        <p id="evidenceRationale"></p>
+      </div>
+    </article>
+  </div>
+  <div id="summaryModal" class="evidence-modal hidden" role="dialog" aria-modal="true" aria-labelledby="summaryTitle">
+    <article class="evidence-card executive-summary-modal">
+      <button id="closeSummary" class="close" type="button" aria-label="Close executive summary">×</button>
+      <span class="eyebrow">EXECUTIVE SUMMARY</span>
+      <h2 id="summaryTitle">Dashboard summary</h2>
+      <p id="summaryMeta" class="evidence-meta"></p>
+      <div id="summaryText" class="summary-text"></div>
+      <a id="downloadSummary" class="summary-download hidden" download="company-executive-summary.pdf">Download PDF</a>
+    </article>
+  </div>
+  <script src="detail.js"></script>
+</body>
+</html>

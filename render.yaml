@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: cis-finance-dashboard
+    runtime: python
+    plan: free
+    rootDir: client_dashboard
+    buildCommand: pip install -r requirements.txt
+    startCommand: HOST=0.0.0.0 python server.py
+    healthCheckPath: /
+    buildFilter:
+      paths:
+        - client_dashboard/**
+        - render.yaml
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false

@@ -18,3 +18,5 @@ artifacts/
 *.parquet
 *.backup
 *.dump
+.pptx-venv/
+.DS_Store
