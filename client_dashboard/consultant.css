@@ -156,3 +156,8 @@ body.dark .hero{border-color:#30394a;background:radial-gradient(circle at 84% 18
 .suggestion b{font-size:14px;font-weight:650}
 .suggestion small{color:var(--muted);font-size:12px;white-space:nowrap}
 .suggestion:hover,.suggestion.active{background:var(--accent-soft)}
+
+/* wide layout, aligned with the header edges */
+.hero{max-width:1720px;width:calc(100% - 2 * max(4vw,24px))}
+.workspace{max-width:1720px;padding-left:max(4vw,24px);padding-right:max(4vw,24px)}
+.intro{max-width:1720px;padding-left:max(4vw,24px);padding-right:max(4vw,24px)}

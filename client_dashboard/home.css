@@ -142,3 +142,17 @@ body.dark.home-page{background:#0d1117}
 body.dark .landing-hero{border-color:#30394a;background:radial-gradient(circle at 84% 18%,#302b56 0,transparent 34%),linear-gradient(120deg,#171b26,#211e3b)}
 body.dark .overview-section{border-color:var(--line);background:#121823}
 body.dark .overview-section .stat-card:not(.stat-card-primary){background:#1a2130;border-color:var(--line)}
+
+/* ---- no outer containers, wider layout (aligned with the header) ---- */
+.home-main{max-width:1720px;padding-left:max(4vw,24px);padding-right:max(4vw,24px);gap:34px}
+.landing-hero{border:0;border-radius:0;background:none !important;box-shadow:none;padding:6px 0;min-height:0}
+.overview-section,.analysis-section{padding:0;border:0 !important;border-radius:0;background:none !important;box-shadow:none}
+.analysis-section .section-intro .eyebrow{background:var(--accent2)}
+.overview-section .section-intro,.analysis-section .section-intro{margin-bottom:16px}
+.home-footer{padding:4px 0 0}
+body.dark .landing-hero,body.dark .overview-section,body.dark .analysis-section{background:none !important;border:0 !important}
+@media(max-width:700px){.home-main{padding-left:5vw;padding-right:5vw}}
+.landing-hero{overflow:visible}
+.landing-copy{max-width:760px}
+.landing-copy h1{max-width:760px}
+.node-care{right:3%}

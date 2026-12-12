@@ -35,11 +35,6 @@
   fab.addEventListener('click', () => toggle(pop.hidden));
   pop.querySelector('.adv-x').addEventListener('click', () => toggle(false));
   document.body.append(pop, fab);
-  const KEY = 'advisorClosed';
-  let closed = false;
-  try { closed = sessionStorage.getItem(KEY) === '1'; } catch (error) { /* storage unavailable */ }
-  pop.querySelector('.adv-x').addEventListener('click', () => {
-    try { sessionStorage.setItem(KEY, '1'); } catch (error) { /* storage unavailable */ }
-  });
-  if (!closed) toggle(true);
+  // Open on every page load and refresh. Closing it only hides it until the next load.
+  toggle(true);
 })();
