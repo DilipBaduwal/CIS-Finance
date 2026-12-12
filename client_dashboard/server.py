@@ -18,6 +18,11 @@ from threading import Lock, Thread
 from time import monotonic, time
 import psycopg
 
+if __package__:
+    from . import consultant
+else:
+    import consultant
+
 ROOT = Path(__file__).parent
 
 def db_url():
@@ -44,7 +49,7 @@ CACHE_TTL_SECONDS = 300
 RESPONSE_CACHE_DIRECTORY = Path.home() / '.cache' / 'cis_finance_dashboard'
 RESPONSE_CACHE_FILE = RESPONSE_CACHE_DIRECTORY / 'api_responses.json'
 RESPONSE_CACHE_LIMIT = 256
-RESPONSE_CACHE_VERSION = 2
+RESPONSE_CACHE_VERSION = 3
 
 _master_cache = None
 _master_lock = Lock()
@@ -227,7 +232,7 @@ def _dashboard_setting(name):
             return value.strip().strip('"').strip("'")
     return None
 
-def _summary_pdf(summary, source, company_count, initiative_count, generated_at, title=None):
+def _summary_pdf(summary, source, company_count, initiative_count, generated_at, title=None, report_year=None):
     def ascii_text(value):
         value = (
             value.replace('•', '-').replace('–', '-').replace('—', '-')
@@ -349,9 +354,10 @@ def _summary_pdf(summary, source, company_count, initiative_count, generated_at,
             draw_text(margin, title_y, title_line, 18, 'F2', dark)
             title_y -= 22
         meta = (
-            f"Company Intelligence  |  {source.upper()}  |  "
+            f"Healthcare Intelligence  |  {source.upper()}  |  "
             f"{company_count} {'company' if company_count == 1 else 'companies'}  |  "
-            f"{initiative_count} {'initiative' if initiative_count == 1 else 'initiatives'}"
+            f"{initiative_count} AI {'initiative' if initiative_count == 1 else 'initiatives'}"
+            + (f"  |  Source: Annual report {report_year}" if report_year else '  |  Source: Annual report')
         )
         draw_text(margin, title_y - 2, meta, 9, 'F1', muted)
         draw_text(margin, title_y - 16, f"Generated {ascii_text(generated_at)}", 8.5, 'F1', muted)
@@ -511,6 +517,9 @@ def _summary_filters(filters):
             if float(normalized[minimum]) > float(normalized[maximum]):
                 raise ValueError(f'{minimum} cannot exceed {maximum}')
     return normalized
+
+ANNUAL_REPORT_YEAR = '2025-2026'  # all uploaded annual reports are for this year
+
 
 def _summary_context(source, filters, scope=None):
     filtered_rows = rows(
@@ -910,7 +919,8 @@ def _groq_summary(context):
     payload = {
         'model': model,
         'temperature': 0.2,
-        'max_completion_tokens': 2000,
+        'max_completion_tokens': 4000,
+        'reasoning_effort': 'low',
         'messages': [
             {'role': 'system', 'content': system_message},
             {'role': 'user', 'content': user_message}
@@ -926,26 +936,30 @@ def _groq_summary(context):
         },
         method='POST'
     )
-    try:
-        with urllib.request.urlopen(request, timeout=90) as response:
-            result = json.loads(response.read())
-    except urllib.error.HTTPError as error:
-        if error.code in (401, 403):
-            message = 'Groq authorization failed.'
-        elif error.code == 429:
-            message = 'Groq rate limit reached.'
-        else:
-            message = 'Groq summary request failed.'
-        raise RuntimeError(message) from None
-    except urllib.error.URLError as error:
-        raise RuntimeError('Could not connect to Groq.') from None
-    except TimeoutError:
-        raise RuntimeError('Groq summary generation timed out. Please try again.') from None
-    try:
-        summary = result['choices'][0]['message']['content'].strip()
-    except (KeyError, IndexError, AttributeError, TypeError):
-        raise RuntimeError('Groq returned an invalid summary response.') from None
-    if len(summary) < 120:
+    summary = ''
+    for _attempt in range(3):  # the model occasionally returns an empty answer; retry
+        try:
+            with urllib.request.urlopen(request, timeout=90) as response:
+                result = json.loads(response.read())
+        except urllib.error.HTTPError as error:
+            if error.code in (401, 403):
+                message = 'Groq authorization failed.'
+            elif error.code == 429:
+                message = 'Groq rate limit reached.'
+            else:
+                message = 'Groq summary request failed.'
+            raise RuntimeError(message) from None
+        except urllib.error.URLError as error:
+            raise RuntimeError('Could not connect to Groq.') from None
+        except TimeoutError:
+            raise RuntimeError('Groq summary generation timed out. Please try again.') from None
+        try:
+            summary = (result['choices'][0]['message'].get('content') or '').strip()
+        except (KeyError, IndexError, AttributeError, TypeError):
+            raise RuntimeError('Groq returned an invalid summary response.') from None
+        if len(summary) >= 120:
+            break
+    else:
         raise RuntimeError('Groq returned an incomplete summary. Please try again.')
     if initiative_scope and (
         len(summary.split()) > 400
@@ -1015,6 +1029,7 @@ def create_executive_summary(source, filters, scope=None):
         if clean_scope and clean_scope['kind'] == 'initiative':
             summary = _initiative_summary(context, summary)
         generated_at = datetime.now().astimezone().strftime('%d %b %Y %H:%M %Z')
+        report_year = ANNUAL_REPORT_YEAR
         title = (
             f"{clean_scope['value']} — Industry Analysis"
             if clean_scope and clean_scope['kind'] == 'initiative'
@@ -1024,7 +1039,7 @@ def create_executive_summary(source, filters, scope=None):
         )
         pdf = _summary_pdf(
             summary, source, context['company_count'],
-            context['initiative_count'], generated_at, title
+            context['initiative_count'], generated_at, title, report_year
         )
         result = {
             'summary': summary,
@@ -1034,6 +1049,7 @@ def create_executive_summary(source, filters, scope=None):
             'title': title,
             'source': source,
             'generated_at': generated_at,
+            'report_year': report_year,
             'pdf_base64': base64.b64encode(pdf).decode('ascii')
         }
         expired = [key for key, entry in _summary_cache.items() if not _is_fresh(entry)]
@@ -1130,20 +1146,41 @@ def company_key(name):
     key = re.sub(r'(limited|ltd)$', '', key)
     return key.replace('industries', 'inds')
 
+# Checked in this order; the first match wins. The pages use the group sent with
+# each row, so this is the only place the rules live.
+INITIATIVE_GROUP_RULES = (
+    ('AI capability & training',
+     r'training|literacy|fluency|upskill|champion|\bskills\b|mastery|capability building|'
+     r'learning (and development|content)|applied learning|ai-enabled learning\b(?! platform)'),
+    ('AI governance, risk & security',
+     r'governance|compliance|\bpolicy\b|security|threat detection|endpoint protection|'
+     r'risk (management|and opportunity)|responsible ai'),
+    # People processes use words such as "screening" that are not clinical.
+    ('Other AI initiatives',
+     r'recruit|hiring|talent|\bhr\b|human resources|employee (listening|assessment|lifecycle)'),
+    # Research terms outrank clinical ones: enzyme "screening" is not patient care.
+    ('Drug discovery & R&D',
+     r'\bdrug|molecul|formulation|biologic|biosimilar|synthesis|enzyme|peptide|impurity|'
+     r'in-silico|route design|r&d|\btrials?\b|trialstat|clinical research|scientific workflow'),
+    ('Clinical care & diagnostics',
+     r'clinical|patient|diagnos|radiolog|radiograph|radiology|imaging|\bmri\b|\bct\b|oncology|cancer|'
+     r'microscopy|screening|patholog|hospital|surger|\bicu\b|endoscopy|\behr\b|glucose|embryology|'
+     r'symptom search|physician|prescription|medical coding|alzheimer|stroke|pre-opd|remote care|'
+     r'palliative|genomic|health (assistant|records|journey)|phlebo'),
+    ('Drug discovery & R&D', r'research|(?<!specialist )discovery|therapeutic'),
+    ('Operations & manufacturing',
+     r'manufactur|factory|\bplant\b|shop-floor|production|process (optimi|analytics|development|automation)|'
+     r'\bquality\b|supply|inventory|demand|predictive maintenance|route optimi|sourcing|industry 4\.0|'
+     r'operational (ai|analytics)|intelligent operations'),
+    ('Digital AI adoption & platforms',
+     r'platform|\bdata\b|digital|integration|adoption|deployment|enablement|roadmap'),
+)
+
 def initiative_group(topic):
     text = (topic or '').lower()
-    if re.search(r'clinical|trial|patient|diagnos|radiology|oncology|microscopy|screening|patholog|laboratory|hospital', text):
-        return 'Clinical care & diagnostics'
-    if re.search(r'drug|molecule|formulation|biologic|r&d|research|discovery|therapeutic', text):
-        return 'Drug discovery & R&D'
-    if re.search(r'manufactur|factory|process|quality|supply|inventory|demand', text):
-        return 'Operations & manufacturing'
-    if re.search(r'training|literacy|workforce|champion|capability', text):
-        return 'AI capability & training'
-    if re.search(r'governance|risk|compliance|policy|cybersecurity|security', text):
-        return 'AI governance, risk & security'
-    if re.search(r'platform|data|digital|integration|adoption|deployment|enablement|roadmap', text):
-        return 'Digital AI adoption & platforms'
+    for group, pattern in INITIATIVE_GROUP_RULES:
+        if re.search(pattern, text):
+            return group
     return 'Other AI initiatives'
 
 def evidence(source, company, topic):
@@ -1274,8 +1311,75 @@ def rows(source, filters, include_detail=False, detail_kind=None, detail_value=N
                 matches_numeric = False
                 break
         if matches_numeric:
+            topic = (row.get('merged_topic') or '').strip()
+            row['initiative_group'] = initiative_group(topic) if topic else None
             filtered_rows.append(row)
     return filtered_rows
+
+def _consultant_setting(name):
+    value = _dashboard_setting(name)
+    if value or name != 'TAVILY_API_KEY':
+        return value
+    # Locally the search key lives in the repository .env with the other services.
+    env_path = ROOT.parent / '.env'
+    if env_path.is_file():
+        for line in env_path.read_text().splitlines():
+            if line.startswith(f'{name}='):
+                return line.split('=', 1)[1].strip().strip('"').strip("'") or None
+    return None
+
+def consultant_request(action, payload):
+    def load_details(source, company_keys):
+        _, source_rows = _load_base_rows(source)
+        names = sorted({
+            row['company'] for row in source_rows if company_key(row['company']) in company_keys
+        })
+        cache_value = '|'.join(sorted(company_keys))
+        return _load_detail_rows(source, 'company', f'consultant:{cache_value}', names)
+
+    def load_chunk(source, record):
+        try:
+            found = evidence(source, record['source_company'], record['topic_raw'])
+        except (LookupError, ValueError):
+            return ''
+        return found.get('original_chunk_text') or ''
+
+    def load_texts(source, companies):
+        """Report text and evidence details, keyed by (company name, initiative)."""
+        _, source_rows = _load_base_rows(source)
+        wanted = {company_key(name): name for name in companies}
+        names = sorted({row['company'] for row in source_rows if company_key(row['company']) in wanted})
+        if not names:
+            return {}
+        with database_connection() as conn:
+            with conn.cursor() as cur:
+                cur.execute(
+                    f'''select company, merged_topic, ai_explanation, original_chunk_text
+                        from "{SOURCE_TABLES[source]}" where company = any(%s)''',
+                    (names,)
+                )
+                found = cur.fetchall()
+        return {
+            (wanted[company_key(company)], (topic or '').strip()): {
+                'chunk': chunk,
+                'record': {
+                    'explanation': explanation or '', 'has_source_chunk': bool(chunk),
+                    'source_company': company, 'topic_raw': topic,
+                },
+            }
+            for company, topic, explanation, chunk in found
+        }
+
+    return consultant.handle(
+        action, payload,
+        load_rows=lambda source: rows(source, {}),
+        load_details=load_details,
+        load_chunk=load_chunk,
+        load_texts=load_texts,
+        group_of=initiative_group,
+        key_of=company_key,
+        setting=_consultant_setting
+    )
 
 class Handler(BaseHTTPRequestHandler):
     def send_json(self, value, code=200, headers=None):
@@ -1324,7 +1428,13 @@ class Handler(BaseHTTPRequestHandler):
             self.send_response(200); self.send_header('Content-Type',content_type); self.send_header('Cache-Control','no-store'); self.send_header('Content-Length',str(len(data))); self.end_headers(); self.wfile.write(data)
     def do_POST(self):
         u=urllib.parse.urlparse(self.path)
-        if u.path != '/api/executive-summary':
+        consultant_action = {
+            '/api/consultant/companies': 'companies',
+            '/api/consultant/peers': 'peers',
+            '/api/consultant/pitch': 'pitch',
+            '/api/consultant/ask': 'ask'
+        }.get(u.path)
+        if u.path != '/api/executive-summary' and not consultant_action:
             self.send_error(404)
             return
         origin = self.headers.get('Origin')
@@ -1347,6 +1457,17 @@ class Handler(BaseHTTPRequestHandler):
             return
         if not isinstance(payload, dict):
             self.send_json({'error':'Summary request must be a JSON object.'},400)
+            return
+        if consultant_action:
+            try:
+                self.send_json(consultant_request(consultant_action, payload))
+            except ValueError as error:
+                self.send_json({'error':str(error)},400)
+            except consultant.ConsultantUnavailable as error:
+                self.send_json({'error':str(error)},503)
+            except Exception as error:
+                self.log_error('Consultant request failed (%s).', type(error).__name__)
+                self.send_json({'error':'The consultant could not load the data. Please try again.'},500)
             return
         try:
             result = create_executive_summary(

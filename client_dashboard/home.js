@@ -1,17 +1,6 @@
 const $ = id => document.getElementById(id);
 let source = new URLSearchParams(location.search).get('source') === 'qwen' ? 'qwen' : 'jev';
 
-function initiativeGroup(topic) {
-  const text = (topic || '').toLowerCase();
-  if (/clinical|trial|patient|diagnos|radiology|oncology|microscopy|screening|patholog|laboratory|hospital/.test(text)) return 'Clinical care & diagnostics';
-  if (/drug|molecule|formulation|biologic|r&d|research|discovery|therapeutic/.test(text)) return 'Drug discovery & R&D';
-  if (/manufactur|factory|process|quality|supply|inventory|demand/.test(text)) return 'Operations & manufacturing';
-  if (/training|literacy|workforce|champion|capability/.test(text)) return 'AI capability & training';
-  if (/governance|risk|compliance|policy|cybersecurity|security/.test(text)) return 'AI governance, risk & security';
-  if (/platform|data|digital|integration|adoption|deployment|enablement|roadmap/.test(text)) return 'Digital AI adoption & platforms';
-  return 'Other AI initiatives';
-}
-
 function formatNumber(value) {
   return new Intl.NumberFormat().format(value);
 }
@@ -29,10 +18,10 @@ function updateSourceLinks() {
 
 function renderStats(metrics) {
   const stats = [
-    { label: 'COMPANIES', value: formatNumber(metrics.companyCount), note: 'with initiative records', primary: true },
-    { label: 'INITIATIVES', value: formatNumber(metrics.initiativeCount), note: 'recorded across the dataset' },
-    { label: 'IMPLEMENTED', value: formatNumber(metrics.stageCounts.implemented), note: 'recorded as implemented' },
-    { label: 'PILOT / PLANNED', value: `${formatNumber(metrics.stageCounts.pilot)} / ${formatNumber(metrics.stageCounts.planned)}`, note: 'pilot / planned initiatives' }
+    { label: 'COMPANIES', value: `${formatNumber(metrics.companyCount)} / ${formatNumber(metrics.totalCompanies)}`, note: 'companies with AI initiative records', primary: true },
+    { label: 'AI INITIATIVES', value: formatNumber(metrics.initiativeCount), note: 'recorded across the dataset' },
+    { label: 'AI INITIATIVES IMPLEMENTED', value: `${formatNumber(metrics.stageCounts.implemented)} / ${formatNumber(metrics.initiativeCount)}`, note: 'recorded as implemented' },
+    { label: 'PILOT / PLANNED AI INITIATIVES', value: `${formatNumber(metrics.stageCounts.pilot)} / ${formatNumber(metrics.stageCounts.planned)}`, note: 'pilot / planned AI initiatives' }
   ];
   $('overviewStats').replaceChildren(...stats.map(stat => {
     const card = document.createElement('article');
@@ -80,7 +69,7 @@ function renderInsights(metrics) {
   const insights = [
     createInsight(
       '01',
-      'Portfolio focus',
+      'Top AI initiatives',
       topCategory
         ? `${topCategory.name} leads named themes with ${formatNumber(topCategory.count)} initiatives.`
         : unclassifiedCategory
@@ -94,7 +83,7 @@ function renderInsights(metrics) {
     ),
     createInsight(
       '02',
-      'Company activity',
+      'Top company in AI initiatives',
       topCompany
         ? `${topCompany.name} has the most recorded initiatives (${formatNumber(topCompany.count)}).`
         : 'Company-level activity is unavailable in this result set.',
@@ -158,7 +147,7 @@ function buildMetrics(rows) {
   initiatives.forEach(row => {
     const company = row.company_name || 'Company unavailable';
     companyCounts.set(company, (companyCounts.get(company) || 0) + 1);
-    const category = initiativeGroup(row.merged_topic);
+    const category = row.initiative_group;
     categories.set(category, (categories.get(category) || 0) + 1);
     const stage = String(row.status || '').trim().toLowerCase();
     if (stage.includes('implemented')) stageCounts.implemented += 1;
@@ -176,6 +165,7 @@ function buildMetrics(rows) {
 
   return {
     companyCount: companyCounts.size,
+    totalCompanies: new Set(rows.filter(row => row.is_master_company).map(row => row.company_name)).size,
     initiativeCount: initiatives.length,
     stageCounts,
     topCompany: rankedCompanies[0] || null,

@@ -4,19 +4,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Explore evidence-backed AI initiatives and company activity across healthcare.">
-  <title>Healthcare AI Overview | Company Intelligence</title>
+  <title>Healthcare AI Overview | Healthcare Intelligence</title>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="header.css">
 </head>
 <body class="home-page">
-  <header>
-    <a class="brand home-brand" href="/" aria-label="Company Intelligence overview">
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Healthcare Intelligence overview">
       <span class="mark">C</span>
-      <div><b>COMPANY INTELLIGENCE</b><small>Healthcare AI, in context</small></div>
+      <div><b>HEALTHCARE INTELLIGENCE</b><small>Healthcare AI, in context</small></div>
     </a>
     <nav class="actions" aria-label="Main navigation">
       <a class="header-link current" href="/" aria-current="page">Overview</a>
       <a id="headerExplore" class="header-cta" href="initiatives.html">AI initiatives <span aria-hidden="true">→</span></a>
+      <a class="header-link" href="click-here.html">AI Advisor</a>
       <button id="theme" type="button" aria-label="Toggle dark mode">☼</button>
       <button class="source active" data-source="jev" type="button">JEV results</button>
       <button class="source" data-source="qwen" type="button">Qwen results</button>
@@ -30,7 +32,6 @@
         <p>Explore company initiatives, implementation progress, and source-backed evidence across healthcare.</p>
         <div class="landing-actions">
           <a id="heroExplore" class="primary-link" href="initiatives.html">Explore AI initiatives <span aria-hidden="true">→</span></a>
-          <a class="text-link" href="#analysis">Read the overview <span aria-hidden="true">↓</span></a>
         </div>
       </div>
       <div class="hero-art" aria-label="AI initiatives connect discovery, care, and operations">
@@ -48,15 +49,15 @@
       <div class="section-intro">
         <div>
           <span class="eyebrow">THE LANDSCAPE</span>
-          <h2 id="snapshotTitle">Portfolio at a glance</h2>
+          <h2 id="snapshotTitle">Healthcare at a glance</h2>
         </div>
         <p id="overviewStatus" class="overview-status" role="status" aria-live="polite">Loading current results…</p>
       </div>
       <div id="overviewStats" class="overview-stats" aria-live="polite">
         <article class="stat-card stat-card-primary"><span class="stat-label">COMPANIES</span><strong>—</strong><small>with initiative records</small></article>
-        <article class="stat-card"><span class="stat-label">INITIATIVES</span><strong>—</strong><small>recorded across the dataset</small></article>
-        <article class="stat-card"><span class="stat-label">IMPLEMENTED</span><strong>—</strong><small>recorded as implemented</small></article>
-        <article class="stat-card"><span class="stat-label">PILOT / PLANNED</span><strong>— / —</strong><small>pilot / planned initiatives</small></article>
+        <article class="stat-card"><span class="stat-label">AI INITIATIVES</span><strong>—</strong><small>recorded across the dataset</small></article>
+        <article class="stat-card"><span class="stat-label">AI INITIATIVES IMPLEMENTED</span><strong>—</strong><small>recorded as implemented</small></article>
+        <article class="stat-card"><span class="stat-label">PILOT / PLANNED AI INITIATIVES</span><strong>— / —</strong><small>pilot / planned AI initiatives</small></article>
       </div>
     </section>
 
@@ -64,15 +65,15 @@
       <div class="section-intro analysis-intro">
         <div>
           <span class="eyebrow">KEY INSIGHTS</span>
-          <h2 id="analysisTitle">Progress and portfolio focus</h2>
+          <h2 id="analysisTitle">Progress in AI healthcare</h2>
         </div>
         <p>Source-record trends, not measures of clinical or commercial impact.</p>
       </div>
       <div class="insights-layout">
         <article class="chart-card" aria-labelledby="stageChartTitle">
           <div class="chart-card-heading">
-            <div><span class="eyebrow">IMPLEMENTATION STAGES</span><h3 id="stageChartTitle">Stage mix</h3></div>
-            <span class="chart-caption">by initiative count</span>
+            <div><span class="eyebrow">AI IMPLEMENTATION STAGES</span><h3 id="stageChartTitle">Stage mix</h3></div>
+            <span class="chart-caption">By AI initiative count</span>
           </div>
           <div class="stage-chart-content">
             <div id="stageDonut" class="stage-donut" role="img" aria-label="Implementation stage distribution">
@@ -84,17 +85,18 @@
           </div>
         </article>
         <div id="insightGrid" class="insight-grid">
-          <article class="insight-card insight-card-lead"><span class="insight-number">01</span><h3>Portfolio focus</h3><p>Loading initiative themes…</p></article>
-          <article class="insight-card"><span class="insight-number">02</span><h3>Company activity</h3><p>Loading company highlights…</p></article>
+          <article class="insight-card insight-card-lead"><span class="insight-number">01</span><h3>Top AI initiatives</h3><p>Loading initiative themes…</p></article>
+          <article class="insight-card"><span class="insight-number">02</span><h3>Top company in AI initiatives</h3><p>Loading company highlights…</p></article>
         </div>
       </div>
     </section>
     <footer class="home-footer">
-      <span>Company Intelligence</span>
+      <span>Healthcare Intelligence</span>
       <a id="footerExplore" class="text-link" href="initiatives.html">Explore all initiatives →</a>
       <span>Review source evidence for context.</span>
     </footer>
   </main>
   <script src="home.js"></script>
+  <script src="advisor-launcher.js"></script>
 </body>
 </html>

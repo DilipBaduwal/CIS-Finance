@@ -199,17 +199,6 @@ async function load() {
   preloadSource(selectedSource === 'jev' ? 'qwen' : 'jev');
 }
 
-function group(topic) {
-  const text = (topic || '').toLowerCase();
-  if (/clinical|trial|patient|diagnos|radiology|oncology|microscopy|screening|patholog|laboratory|hospital/.test(text)) return 'Clinical care & diagnostics';
-  if (/drug|molecule|formulation|biologic|r&d|research|discovery|therapeutic/.test(text)) return 'Drug discovery & R&D';
-  if (/manufactur|factory|process|quality|supply|inventory|demand/.test(text)) return 'Operations & manufacturing';
-  if (/training|literacy|workforce|champion|capability/.test(text)) return 'AI capability & training';
-  if (/governance|risk|compliance|policy|cybersecurity|security/.test(text)) return 'AI governance, risk & security';
-  if (/platform|data|digital|integration|adoption|deployment|enablement|roadmap/.test(text)) return 'Digital AI adoption & platforms';
-  return 'Other AI initiatives';
-}
-
 function averageScore(rows) {
   if (!rows.length) return '—';
   let total = 0;
@@ -257,7 +246,7 @@ function render() {
       if (hasInitiative) company.rows.push(row);
     }
     if (hasInitiative) {
-      (topics[group(row.merged_topic)] ??= []).push(row);
+      (topics[row.initiative_group] ??= []).push(row);
     }
   });
   const query = searchQuery.toLocaleLowerCase();
@@ -278,7 +267,7 @@ function render() {
   const companyItems = visibleCompanies.map(([name, company]) => {
     const nameMatches = matchingCompanyNames.has(name);
     const matchingInitiatives = company.rows.filter(row => matchingGroupNames.size
-      ? matchingGroupNames.has(group(row.merged_topic))
+      ? matchingGroupNames.has(row.initiative_group)
       : row.merged_topic?.toLocaleLowerCase().includes(query)
     );
     return {
@@ -357,7 +346,7 @@ function render() {
       if (matchingMasterCompanies.length === 1) {
         openDetail('company', matchingMasterCompanies[0]);
       } else {
-        openDetail('initiative', query ? group(name) : name);
+        openDetail('initiative', rows[0].initiative_group);
       }
     };
     return item;

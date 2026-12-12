@@ -17,17 +17,6 @@ function setLoading(element, message, loading) {
   else delete element.dataset.loading;
 }
 
-function group(topic) {
-  const text = (topic || '').toLowerCase();
-  if (/clinical|trial|patient|diagnos|radiology|oncology|microscopy|screening|patholog|laboratory|hospital/.test(text)) return 'Clinical care & diagnostics';
-  if (/drug|molecule|formulation|biologic|r&d|research|discovery|therapeutic/.test(text)) return 'Drug discovery & R&D';
-  if (/manufactur|factory|process|quality|supply|inventory|demand/.test(text)) return 'Operations & manufacturing';
-  if (/training|literacy|workforce|champion|capability/.test(text)) return 'AI capability & training';
-  if (/governance|risk|compliance|policy|cybersecurity|security/.test(text)) return 'AI governance, risk & security';
-  if (/platform|data|digital|integration|adoption|deployment|enablement|roadmap/.test(text)) return 'Digital AI adoption & platforms';
-  return 'Other AI initiatives';
-}
-
 function addCell(row, value, className = '') {
   const cell = document.createElement('td');
   if (className) cell.className = className;
@@ -155,7 +144,7 @@ function render() {
   rows.forEach((item, index) => {
     const row = document.createElement('tr');
     addCell(row, index + 1, 'row-number');
-    addCell(row, item.company_name);
+    if (kind !== 'company') addCell(row, item.company_name);
     addCell(row, item.merged_topic || 'Unassigned initiative');
     addCell(row, item.merged_score);
     addCell(row, item.status, 'stage-cell');
@@ -205,7 +194,6 @@ async function loadDetails() {
     throw new Error('This detail link is missing a company or initiative selection.');
   }
 
-  $('sourceBadge').textContent = source === 'jev' ? 'JEV results' : 'Qwen results';
   $('detailKind').textContent = kind === 'company' ? 'COMPANY INITIATIVES' : 'INITIATIVE COMPANIES';
   $('detailTitle').textContent = value;
   $('detailDescription').textContent = kind === 'company'
@@ -232,7 +220,7 @@ async function loadDetails() {
   const rows = result.rows || [];
   const matches = rows.filter(row => row.merged_topic?.trim() && (kind === 'company'
     ? row.company_name === value
-    : group(row.merged_topic) === value));
+    : row.initiative_group === value));
   matches.sort((left, right) =>
     String(left.company_name || '').localeCompare(String(right.company_name || '')) ||
     String(left.merged_topic || '').localeCompare(String(right.merged_topic || ''))
@@ -403,9 +391,10 @@ $('generateExecutiveSummary').addEventListener('click', async () => {
     }
 
     $('summaryTitle').textContent = result.title || `${result.source.toUpperCase()} executive summary`;
+    const sourceNote = `Source: Annual report${result.report_year ? ` ${result.report_year}` : ''}`;
     $('summaryMeta').textContent = result.scope?.kind === 'company'
-      ? `${result.initiative_count} initiatives · Generated ${result.generated_at}`
-      : `${result.company_count} companies · ${result.initiative_count} initiatives · Generated ${result.generated_at}`;
+      ? `${result.initiative_count} AI initiatives · ${sourceNote} · Generated ${result.generated_at}`
+      : `${result.company_count} companies · ${result.initiative_count} AI initiatives · ${sourceNote} · Generated ${result.generated_at}`;
     renderSummary(result.summary);
     const binary = atob(result.pdf_base64);
     const bytes = Uint8Array.from(binary, character => character.charCodeAt(0));
@@ -434,3 +423,16 @@ loadDetails().catch(error => {
   $('loadError').classList.remove('hidden');
   $('detailDescription').textContent = 'The detail view could not be loaded.';
 });
+
+document.querySelectorAll('.source').forEach(button => {
+  button.classList.toggle('active', button.dataset.source === source);
+  button.addEventListener('click', () => {
+    if (button.dataset.source === source) return;
+    const next = new URLSearchParams(location.search);
+    next.set('source', button.dataset.source);
+    location.search = next.toString();
+  });
+});
+$('theme').addEventListener('click', () => document.body.classList.toggle('dark'));
+
+if (kind === 'company') document.getElementById('companyHeading')?.remove();

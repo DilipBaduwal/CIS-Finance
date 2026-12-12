@@ -3,18 +3,50 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Initiative details · Company Intelligence</title>
+  <title>Initiative details · Healthcare Intelligence</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="header.css">
+  <style>
+    .detail-page{background:linear-gradient(180deg,#e6e3ff 0,#ebeefb 420px,#e8f0f8 100%) fixed}
+    .detail-page .detail-main{display:grid;gap:26px;max-width:1400px;padding-top:28px}
+    .detail-page .band-top{display:grid;gap:16px}
+    .detail-page .detail-heading,.detail-page .dashboard-status{margin:0}
+    .detail-page .dashboard-status:empty{display:none}
+    .detail-page .back-link{display:inline-block;margin-bottom:0}
+    .detail-page .detail-filters{margin:0}
+    .detail-page .pill{background:#fff}
+    .detail-page .back-link,.detail-page .detail-heading .eyebrow{color:#2f2b7a}
+    body.dark.detail-page .back-link,body.dark.detail-page .detail-heading .eyebrow{color:#aeb2f0}
+    .executive-summary-modal #downloadSummary{position:absolute;top:22px;right:66px;margin:0;z-index:2}
+    .executive-summary-modal #downloadSummary.hidden{display:none}
+    .executive-summary-modal h2{margin-right:190px}
+    .executive-summary-modal .close{top:20px;right:22px}
+    .detail-page .excel-table th{background:#2f2b7a;color:#fff;border-right-color:#4a46a0;border-bottom:0}
+    .detail-page .excel-table th .table-sort{color:#cfcaff;opacity:.9}
+    .detail-page .excel-table th .table-sort:hover,.detail-page .excel-table th .table-sort.active{color:#fff}
+    .detail-page .excel-table th.row-number{color:#cfcaff}
+    body.dark .detail-page .excel-table th,body.dark.detail-page .excel-table th{background:#3a3590}
+    body.dark.detail-page{background:#0d1117}
+    @media(max-width:700px){.executive-summary-modal #downloadSummary{position:static;display:inline-flex;margin:0 0 12px}.executive-summary-modal h2{margin-right:42px}}
+  </style>
 </head>
-<body>
-  <header>
-    <div class="brand">
+<body class="detail-page">
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Healthcare Intelligence overview">
       <span class="mark">C</span>
-      <div><b>COMPANY INTELLIGENCE</b><small>Financial & initiative discovery</small></div>
-    </div>
-    <div class="actions"><span id="sourceBadge" class="source active">JEV results</span></div>
+      <div><b>HEALTHCARE INTELLIGENCE</b><small>Healthcare AI, in context</small></div>
+    </a>
+    <nav class="actions" aria-label="Main navigation">
+      <a class="header-link" href="/">Overview</a>
+      <a class="header-cta current" href="initiatives.html" aria-current="page">AI initiatives <span aria-hidden="true">→</span></a>
+      <a class="header-link" href="click-here.html">AI Advisor</a>
+      <button id="theme" type="button" aria-label="Toggle dark mode">☼</button>
+      <button class="source" data-source="jev" type="button">JEV results</button>
+      <button class="source" data-source="qwen" type="button">Qwen results</button>
+    </nav>
   </header>
   <main class="detail-main">
+    <div class="band-top">
     <a id="backLink" class="back-link" href="/">← Back to dashboard</a>
     <section class="detail-heading">
       <div>
@@ -44,6 +76,8 @@
         <button id="generateExecutiveSummary" class="summary-download" type="button">Generate summary</button>
       </aside>
     </section>
+    </div>
+    <div class="band-table">
     <section class="table-card">
       <div id="detailLoading" class="table-message hidden" role="status" aria-live="polite"></div>
       <div id="loadError" class="table-message hidden" role="status"></div>
@@ -52,7 +86,7 @@
           <thead>
             <tr>
               <th class="row-number">#</th>
-              <th>Company</th>
+              <th id="companyHeading">Company</th>
               <th>Initiative</th>
               <th>Score <button class="table-sort" type="button" data-sort-key="score" aria-label="Sort by score" title="Sort by score">↕</button></th>
               <th>Implementation stage <button class="table-sort" type="button" data-sort-key="stage" aria-label="Sort by implementation stage" title="Sort by implementation stage">↕</button></th>
@@ -64,6 +98,7 @@
         </table>
       </div>
     </section>
+    </div>
   </main>
   <div id="evidenceModal" class="evidence-modal hidden" role="dialog" aria-modal="true" aria-labelledby="evidenceTitle">
     <article class="evidence-card">
@@ -88,13 +123,14 @@
   <div id="summaryModal" class="evidence-modal hidden" role="dialog" aria-modal="true" aria-labelledby="summaryTitle">
     <article class="evidence-card executive-summary-modal">
       <button id="closeSummary" class="close" type="button" aria-label="Close executive summary">×</button>
+      <a id="downloadSummary" class="summary-download hidden" download="company-executive-summary.pdf">Download PDF</a>
       <span class="eyebrow">EXECUTIVE SUMMARY</span>
       <h2 id="summaryTitle">Dashboard summary</h2>
       <p id="summaryMeta" class="evidence-meta"></p>
       <div id="summaryText" class="summary-text"></div>
-      <a id="downloadSummary" class="summary-download hidden" download="company-executive-summary.pdf">Download PDF</a>
     </article>
   </div>
   <script src="detail.js"></script>
+  <script src="advisor-launcher.js"></script>
 </body>
 </html>

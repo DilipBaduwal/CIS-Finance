@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AI Advisor | Healthcare Intelligence</title>
+  <link rel="stylesheet" href="consultant.css">
+  <link rel="stylesheet" href="header.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Healthcare Intelligence overview">
+      <span class="mark">C</span>
+      <div><b>HEALTHCARE INTELLIGENCE</b><small>Healthcare AI, in context</small></div>
+    </a>
+    <nav class="actions" aria-label="Main navigation">
+      <a class="header-link" href="/">Overview</a>
+      <a class="header-cta" href="initiatives.html">AI initiatives <span aria-hidden="true">→</span></a>
+      <a class="header-link current" href="click-here.html" aria-current="page">AI Advisor</a>
+      <button id="theme" type="button" aria-label="Toggle dark mode">☼</button>
+      <button class="source" data-source="jev" type="button">JEV results</button>
+      <button class="source" data-source="qwen" type="button">Qwen results</button>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div class="hero-body">
+      <p class="kicker">AI ADVISOR</p>
+      <h1>Find your next <em>AI move</em></h1>
+      <p class="lead">See what companies up to your size are doing with AI, then get a practical plan to do it yourself.</p>
+      <form id="consultForm" class="finder">
+        <label class="field grow"><span>Company name</span>
+          <input id="companyName" required maxlength="200" autocomplete="off" role="combobox" aria-autocomplete="list" aria-controls="suggest" placeholder="Max Hospital">
+          <div id="suggest" class="suggest hidden" role="listbox"></div>
+        </label>
+        <label class="field"><span>Annual revenue (₹ crore)</span>
+          <input id="revenue" type="number" min="0.01" step="any" placeholder="500">
+        </label>
+        <button id="submitButton" class="go" type="submit">Show my plan →</button>
+      </form>
+      <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+      <div id="tryRow" class="try-row"><span>Try one:</span></div>
+    </div>
+  </div>
+
+  <section id="intro" class="intro">
+    <div class="intro-stats" id="introStats"></div>
+    <h2 class="intro-title">How the AI Advisor works</h2>
+    <div class="how">
+      <article><span class="n">1</span><b>Tell us who you are</b><p>Enter your company and yearly revenue. If you are already in our database, we fill your revenue and open your own report.</p></article>
+      <article><span class="n">2</span><b>See what peers are doing</b><p>We compare you with every company up to your size (+10%) and rank the AI areas they use most, from their Annual report 2025-2026.</p></article>
+      <article><span class="n">3</span><b>Get your plan</b><p>For each area: how it can help, where to start and how to train your team. Then ask the AI consultant anything.</p></article>
+    </div>
+    <h2 class="intro-title">What you can explore</h2>
+    <div class="areas">
+      <span>Clinical care &amp; diagnostics</span><span>Drug discovery &amp; R&amp;D</span><span>Operations &amp; manufacturing</span>
+      <span>Digital AI adoption &amp; platforms</span><span>AI capability &amp; training</span><span>AI governance, risk &amp; security</span>
+    </div>
+  </section>
+
+  <main id="results" class="workspace hidden">
+    <div class="board">
+      <section class="verdict" aria-live="polite">
+        <h2 id="pitchHeadline"></h2>
+        <p id="pitchSituation"></p>
+        <div id="stats" class="stats"></div>
+        <p id="peerNote" class="fine"></p>
+      </section>
+
+      <h3 class="section-title">Pick an opportunity</h3>
+      <div id="themes" class="options" role="tablist"></div>
+
+      <section id="panel" class="panel"></section>
+
+      <section id="ownSection" class="panel hidden">
+        <p class="kicker" id="ownKicker"></p>
+        <h3 id="ownTitle">Your AI report</h3>
+        <div id="ownStats" class="stats"></div>
+        <div id="ownThemes" class="areas own-areas"></div>
+        <div id="ownList" class="examples"></div>
+      </section>
+    </div>
+
+    <aside id="advisor" class="advisor" aria-label="Your AI consultant">
+      <div class="advisor-head">
+        <span class="avatar">✦</span>
+        <div><b>Your AI consultant</b><small>Ask how to actually do it</small></div>
+      </div>
+      <div id="chat" class="chat" aria-live="polite"></div>
+      <div id="suggestions" class="chips"></div>
+      <form id="askForm" class="ask">
+        <input id="question" required maxlength="500" aria-label="Your question" placeholder="How do we start?">
+        <button id="askButton" type="submit" aria-label="Send">↑</button>
+      </form>
+      <p class="fine">Company facts come from annual reports. If they do not cover your question, we search the web and link the pages. Advice is AI-written, so confirm it with your team.</p>
+    </aside>
+  </main>
+
+  <div id="evidenceModal" class="drawer hidden" role="dialog" aria-modal="true" aria-labelledby="evidenceTitle">
+    <article>
+      <button id="closeEvidence" class="close" type="button" aria-label="Close">×</button>
+      <p class="kicker">FROM THE COMPANY'S ANNUAL REPORT</p>
+      <h2 id="evidenceTitle"></h2>
+      <p id="evidenceMeta" class="fine"></p>
+      <p id="evidenceExplanation"></p>
+      <h3>Original source text</h3>
+      <div id="evidenceChunk" class="chunk"></div>
+    </article>
+  </div>
+  <script src="consultant.js"></script>
+</body>
+</html>

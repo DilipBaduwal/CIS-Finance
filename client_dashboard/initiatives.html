@@ -3,8 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>AI Initiatives | Company Intelligence</title>
+  <title>AI Initiatives | Healthcare Intelligence</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="header.css">
   <style>
     .compact-toolbar{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:24px}
     .compact-toolbar h1{margin:8px 0 4px;font-size:clamp(24px,3vw,38px)}
@@ -14,23 +15,42 @@
     .search-box input{width:100%;min-width:0;margin:0}
     .hero-search small{display:block;color:var(--muted);font-size:11px;margin-top:8px}
     @media(max-width:900px){.compact-toolbar{display:block}.hero-search{max-width:none;margin-top:20px}}
+
+    .list-page{background:linear-gradient(180deg,#e6e3ff 0,#ebeefb 420px,#e8f0f8 100%) fixed}
+    .list-page main{display:grid;gap:26px;max-width:1320px;padding-top:28px}
+    .list-page .dashboard-status{margin:0 4px;min-height:0}
+    .list-page .dashboard-status:empty{display:none}
+    .list-page .compact-toolbar .eyebrow,.list-page .search-label{color:#2f2b7a}
+    body.dark.list-page .compact-toolbar .eyebrow,body.dark.list-page .search-label{color:#aeb2f0}
+    .list-page .list-columns,.list-page .dashboard-row{grid-template-columns:minmax(0,1fr) 104px 116px;gap:8px}
+    .list-page .list-columns{font-size:10px;letter-spacing:.02em}
+    .list-page .sortable-heading{white-space:nowrap}
+    .band{padding:0}
+    .band-top .compact-toolbar{margin-bottom:20px}
+    .band-top .filters{margin:0}
+    .list-page header{position:sticky;top:0;z-index:40;background:#ffffffeb;backdrop-filter:saturate(1.4) blur(10px)}
+    body.dark.list-page{background:#0d1117}
+    body.dark.list-page header{background:#151b24eb}
   </style>
 </head>
-<body>
-  <header>
-    <div class="brand">
+<body class="list-page">
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Healthcare Intelligence overview">
       <span class="mark">C</span>
-      <div><b>COMPANY INTELLIGENCE</b><small>Financial & initiative discovery</small></div>
-    </div>
-    <div class="actions">
+      <div><b>HEALTHCARE INTELLIGENCE</b><small>Healthcare AI, in context</small></div>
+    </a>
+    <nav class="actions" aria-label="Main navigation">
       <a class="header-link" href="/">Overview</a>
-      <button id="theme">☼</button>
-      <button class="source active" data-source="jev">JEV results</button>
-      <button class="source" data-source="qwen">Qwen results</button>
-    </div>
+      <a class="header-cta current" href="initiatives.html" aria-current="page">AI initiatives <span aria-hidden="true">→</span></a>
+      <a class="header-link" href="click-here.html">AI Advisor</a>
+      <button id="theme" type="button" aria-label="Toggle dark mode">☼</button>
+      <button class="source active" data-source="jev" type="button">JEV results</button>
+      <button class="source" data-source="qwen" type="button">Qwen results</button>
+    </nav>
   </header>
   <main>
     <span id="rowCount" hidden>—</span>
+    <div class="band band-top">
     <section class="compact-toolbar">
       <div>
         <span class="eyebrow">AI INITIATIVE DISCOVERY</span>
@@ -47,7 +67,7 @@
     </section>
     <section class="filters">
       <div class="filter-head">
-        <div><b>Refine universe</b><span>Filters cross-connect across all company and initiative data.</span></div>
+        <div><b>Refine universe</b></div>
         <button id="clear" class="ghost">Clear all</button>
       </div>
       <div class="filter-grid">
@@ -71,34 +91,38 @@
         </div>
       </div>
     </section>
+    </div>
     <p id="dashboardStatus" class="dashboard-status" role="status" aria-live="polite"></p>
+    <div class="band band-lists">
     <section class="split">
       <div class="panel">
         <div class="panel-title">
-          <div><span class="kicker">COMPANIES</span><h2>Company activity</h2></div>
+          <div><h2>Company</h2></div>
           <span id="companyCount" class="pill">0</span>
         </div>
         <div class="list-columns">
           <span class="sortable-heading">Company<button class="sort-arrow" type="button" data-list="companies" data-key="name" aria-label="Sort companies by name" title="Sort by company name">↕</button></span>
-          <span class="sortable-heading">Initiatives<button class="sort-arrow" type="button" data-list="companies" data-key="count" aria-label="Sort companies by initiative count" title="Sort by initiative count">↕</button></span>
-          <span class="sortable-heading">Avg score<button class="sort-arrow" type="button" data-list="companies" data-key="score" aria-label="Sort companies by average score" title="Sort by average score">↕</button></span>
+          <span class="sortable-heading">AI Initiatives<button class="sort-arrow" type="button" data-list="companies" data-key="count" aria-label="Sort companies by initiative count" title="Sort by initiative count">↕</button></span>
+          <span class="sortable-heading">Avg AI score<button class="sort-arrow" type="button" data-list="companies" data-key="score" aria-label="Sort companies by average score" title="Sort by average score">↕</button></span>
         </div>
         <div id="companies" class="scroll-list"></div>
       </div>
       <div class="panel">
         <div class="panel-title">
-          <div><span class="kicker">INITIATIVES</span><h2>Unique initiatives</h2></div>
+          <div><h2>Unique initiatives</h2></div>
           <span id="initiativeCount" class="pill">0</span>
         </div>
         <div class="list-columns">
           <span class="sortable-heading">Initiative<button class="sort-arrow" type="button" data-list="initiatives" data-key="name" aria-label="Sort initiatives by name" title="Sort by initiative name">↕</button></span>
-          <span class="sortable-heading">Initiatives<button class="sort-arrow" type="button" data-list="initiatives" data-key="count" aria-label="Sort initiative groups by count" title="Sort by initiative count">↕</button></span>
-          <span class="sortable-heading">Avg score<button class="sort-arrow" type="button" data-list="initiatives" data-key="score" aria-label="Sort initiative groups by average score" title="Sort by average score">↕</button></span>
+          <span class="sortable-heading">AI Initiatives<button class="sort-arrow" type="button" data-list="initiatives" data-key="count" aria-label="Sort initiative groups by count" title="Sort by initiative count">↕</button></span>
+          <span class="sortable-heading">Avg AI score<button class="sort-arrow" type="button" data-list="initiatives" data-key="score" aria-label="Sort initiative groups by average score" title="Sort by average score">↕</button></span>
         </div>
         <div id="initiatives" class="scroll-list"></div>
       </div>
     </section>
+    </div>
   </main>
   <script src="app.js"></script>
+  <script src="advisor-launcher.js"></script>
 </body>
 </html>
