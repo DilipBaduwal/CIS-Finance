@@ -1,0 +1,154 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AI Initiatives | Healthcare Intelligence</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="header.css">
+  <link rel="stylesheet" href="charts.css">
+  <style>
+    .compact-toolbar{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:24px}
+    .compact-toolbar h1{margin:8px 0 4px;font-size:clamp(24px,3vw,38px)}
+    .compact-toolbar p{margin:0;color:var(--muted)}
+    .hero-search{flex:1;max-width:520px}
+    .search-label{display:block;color:var(--accent);font-size:11px;font-weight:800;letter-spacing:.16em;margin-bottom:9px}
+    .search-box input{width:100%;min-width:0;margin:0}
+    .hero-search small{display:block;color:var(--muted);font-size:11px;margin-top:8px}
+    @media(max-width:900px){.compact-toolbar{display:block}.hero-search{max-width:none;margin-top:20px}}
+
+    .list-page{background:linear-gradient(180deg,#e6e3ff 0,#ebeefb 420px,#e8f0f8 100%) fixed}
+    .list-page main{display:grid;gap:26px;max-width:1720px;padding:28px max(4vw,24px) 40px}
+    .list-page .dashboard-status{margin:0 4px;min-height:0}
+    .list-page .dashboard-status:empty{display:none}
+    .list-page .compact-toolbar .eyebrow,.list-page .search-label{color:#2f2b7a}
+    body.dark.list-page .compact-toolbar .eyebrow,body.dark.list-page .search-label{color:#aeb2f0}
+    .list-page .list-columns,.list-page .dashboard-row{grid-template-columns:minmax(0,1fr) 104px 116px;gap:8px}
+    .list-page .list-columns{font-size:10px;letter-spacing:.02em}
+    .list-page .sortable-heading{white-space:nowrap}
+    .band{padding:0}
+    .band-top .compact-toolbar{margin-bottom:20px}
+    .band-top .filters{margin:0}
+    .list-page header{position:sticky;top:0;z-index:40;background:#ffffffeb;backdrop-filter:saturate(1.4) blur(10px)}
+    body.dark.list-page{background:#0d1117}
+    body.dark.list-page header{background:#151b24eb}
+    /* Same columns as the list below, so the Chart button sits above "AI Initiatives". */
+    .list-page .chart-title{display:grid;grid-template-columns:minmax(0,1fr) 104px 116px;gap:8px;padding:0 4px}
+    .chart-title>.chart-button,.chart-title>.pill{justify-self:end}
+    .chart-button{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--accent2);color:var(--accent);border-radius:20px;padding:6px 14px;font:700 13px/1.2 inherit;font-family:inherit;cursor:pointer}
+    .chart-button:hover{background:var(--accent);color:#fff}
+  </style>
+</head>
+<body class="list-page">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Healthcare Intelligence overview">
+      <span class="mark">C</span>
+      <div><b>HEALTHCARE INTELLIGENCE</b><small>Healthcare AI, in context</small></div>
+    </a>
+    <nav class="actions" aria-label="Main navigation">
+      <a class="header-link" href="index.html">Overview</a>
+      <a class="header-cta current" href="initiatives.html" aria-current="page">AI initiatives <span aria-hidden="true">→</span></a>
+      <a class="header-link" href="click-here.html">AI Advisor</a>
+      <button id="theme" type="button" aria-label="Toggle dark mode">☼</button>
+      <button class="source active" data-source="jev" type="button">JEV results</button>
+      <button class="source" data-source="qwen" type="button">Qwen results</button>
+    </nav>
+  </header>
+  <main>
+    <span id="rowCount" hidden>—</span>
+    <div class="band band-top">
+    <section class="compact-toolbar">
+      <div>
+        <span class="eyebrow">AI INITIATIVE DISCOVERY</span>
+        <h1>AI initiatives taken by companies</h1>
+        <p>Compare company activity and grouped initiatives across the selected results.</p>
+      </div>
+      <div class="hero-search">
+        <label class="search-label" for="company_search">SEARCH COMPANIES & INITIATIVES</label>
+        <div class="search-box">
+          <input id="company_search" type="search" placeholder="Max Healthcare or Clinical care &amp; diagnostics">
+        </div>
+        <small>Results update as you type. Search company or initiative names.</small>
+      </div>
+    </section>
+    <section class="filters">
+      <div class="filter-head">
+        <div><b>Refine universe</b></div>
+        <button id="clear" class="ghost">Clear all</button>
+      </div>
+      <div class="filter-grid">
+        <label>Industry<select id="industry"><option value="">All industries</option></select></label>
+        <label>Category<select id="category"><option value="">All categories</option></select></label>
+        <label>Main product<select id="product"><option value="">All products</option></select></label>
+        <div class="financial-filter">
+          <label class="filter-label" for="financial_metric">FINANCIAL RANGE FILTER</label>
+          <div class="financial-range">
+            <label>Metric<select id="financial_metric">
+              <option value="l5y_total_income">L5Y total income</option>
+              <option value="l5y_avg_income">L5Y avg income</option>
+              <option value="l5y_pbt">L5Y total profit</option>
+              <option value="l5y_avg_pbt">L5Y avg profit</option>
+            </select></label>
+            <label>Minimum (crore)<input id="financial_min" type="number" min="0" step="any" placeholder="No minimum"></label>
+            <label>Maximum (crore)<input id="financial_max" type="number" min="0" step="any" placeholder="No maximum"></label>
+            <button id="apply_financial_range" type="button">Apply range</button>
+          </div>
+          <small>Filter companies by a financial metric range.</small>
+        </div>
+      </div>
+    </section>
+    </div>
+    <p id="dashboardStatus" class="dashboard-status" role="status" aria-live="polite"></p>
+    <div class="band band-lists">
+    <section class="split">
+      <div class="panel">
+        <div class="panel-title chart-title">
+          <div><h2>Company</h2></div>
+          <button id="openInsights" class="chart-button" type="button" aria-haspopup="dialog">
+            <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M2 9h3v5H2zM6.500 2h3v12h-3zM11 6h3v8h-3z" fill="currentColor"/></svg>
+            Chart
+          </button>
+          <span id="companyCount" class="pill">0</span>
+        </div>
+        <div class="list-columns">
+          <span class="sortable-heading">Company<button class="sort-arrow" type="button" data-list="companies" data-key="name" aria-label="Sort companies by name" title="Sort by company name">↕</button></span>
+          <span class="sortable-heading">AI Initiatives<button class="sort-arrow" type="button" data-list="companies" data-key="count" aria-label="Sort companies by initiative count" title="Sort by initiative count">↕</button></span>
+          <span class="sortable-heading">Avg AI score<button class="sort-arrow" type="button" data-list="companies" data-key="score" aria-label="Sort companies by average score" title="Sort by average score">↕</button></span>
+        </div>
+        <div id="companies" class="scroll-list"></div>
+      </div>
+      <div class="panel">
+        <div class="panel-title chart-title">
+          <div><h2>Unique initiatives</h2></div>
+          <button id="openInitiativeInsights" class="chart-button" type="button" aria-haspopup="dialog">
+            <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M2 9h3v5H2zM6.500 2h3v12h-3zM11 6h3v8h-3z" fill="currentColor"/></svg>
+            Chart
+          </button>
+          <span id="initiativeCount" class="pill">0</span>
+        </div>
+        <div class="list-columns">
+          <span class="sortable-heading">Initiative<button class="sort-arrow" type="button" data-list="initiatives" data-key="name" aria-label="Sort initiatives by name" title="Sort by initiative name">↕</button></span>
+          <span class="sortable-heading">AI Initiatives<button class="sort-arrow" type="button" data-list="initiatives" data-key="count" aria-label="Sort initiative groups by count" title="Sort by initiative count">↕</button></span>
+          <span class="sortable-heading">Avg AI score<button class="sort-arrow" type="button" data-list="initiatives" data-key="score" aria-label="Sort initiative groups by average score" title="Sort by average score">↕</button></span>
+        </div>
+        <div id="initiatives" class="scroll-list"></div>
+      </div>
+    </section>
+    </div>
+  </main>
+  <div id="insights" class="insights-card hidden" role="dialog" aria-labelledby="insightsTitle">
+    <div id="insightsBar" class="insights-bar" title="Drag to move">
+      <div>
+        <h2 id="insightsTitle">Company AI insights</h2>
+        <p id="insightsScope" class="insights-scope"></p>
+      </div>
+      <button id="closeInsights" type="button" aria-label="Close">×</button>
+    </div>
+    <div id="insightsBody"></div>
+  </div>
+  <script src="app.js"></script>
+  <script src="charts.js"></script>
+  <script src="company-insights.js"></script>
+  <script src="advisor-launcher.js"></script>
+</body>
+</html>

@@ -410,3 +410,13 @@ class InitiativeSummaryTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+def test_chart_selection_is_accepted_and_applied_to_summaries():
+    filters = server._summary_filters({'area': 'Drug discovery & R&D', 'stage': 'pilot|planned', 'score': '5'})
+    assert filters == {'area': 'Drug discovery & R&D', 'stage': 'pilot|planned', 'score': '5'}
+    row = {'merged_topic': 'AI drug discovery', 'status': 'Planned', 'merged_score': 5}
+    area = server.initiative_group(row['merged_topic'])
+    assert server._matches_cross_filters(row, {'area': area, 'stage': 'pilot|planned', 'score': '5'})
+    assert not server._matches_cross_filters(row, {'area': area, 'stage': 'implemented'})
+    assert not server._matches_cross_filters(row, {'area': 'Another area'})

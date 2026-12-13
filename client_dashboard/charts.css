@@ -1,0 +1,53 @@
+/* The floating chart window and its charts, shared by the overview and initiatives pages. */
+.insights-card{position:absolute;z-index:30;width:min(500px,calc(100vw - 24px));overflow:auto;padding:0 22px 22px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 24px 70px #10182850}
+.insights-card.hidden{display:none}
+.insights-bar{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;align-items:start;gap:12px;padding:18px 0 12px;background:var(--card);cursor:move;touch-action:none;user-select:none}
+.insights-bar h2{margin:0;font-size:20px}
+.insights-bar button{border:0;background:none;color:var(--ink);font-size:25px;line-height:1;cursor:pointer}
+.insights-scope{margin:4px 0 0;color:var(--muted);font-size:13px}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.tiles div{padding:10px 12px;border-radius:12px;background:var(--accent2)}
+.tiles strong{display:block;white-space:nowrap;font-size:19px;line-height:1.2;color:var(--accent)}
+.tiles span{font-size:11px;color:var(--muted)}
+.chart-tabs{display:flex;gap:6px;margin:16px 0 6px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.chart-chip{border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:20px;padding:6px 14px;font:700 12px/1.2 inherit;font-family:inherit;cursor:pointer}
+.chart-chip:hover{border-color:var(--accent);color:var(--accent)}
+.chart-chip[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+.chart-note{margin:8px 0;color:var(--muted);font-size:12px}
+.chart>.chart-chip{margin-top:8px}
+.chart>.chart-back{margin:6px 0 0}
+.bar-row{display:grid;width:100%;grid-template-columns:minmax(0,230px) minmax(0,1fr) 34px;align-items:center;gap:12px;padding:6px;border:0;border-radius:8px;background:none;color:var(--ink);font:13px inherit;font-family:inherit;text-align:left;cursor:pointer}
+.bar-row:hover,.bar-row:focus-visible{background:var(--accent2)}
+.bar-label{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar-track i{display:block;height:14px;border-radius:0 4px 4px 0;background:var(--accent);animation:grow .45s ease-out}
+.bar-row:hover .bar-track i{filter:brightness(.85)}
+.bar-row b{text-align:right;font-variant-numeric:tabular-nums}
+@keyframes grow{from{width:0}}
+@media(prefers-reduced-motion:reduce){.bar-track i{animation:none}}
+.insights-card,.diagram-section{--series-1:#257de0;--series-2:#f47230;--series-3:#00b894;--series-4:#f2a600;--series-5:#ee7fac;--series-other:#98a2b3}
+body.dark .insights-card,body.dark .diagram-section{--series-1:#338ced;--series-2:#e76624;--series-3:#00a888;--series-4:#d28e05;--series-5:#e24d8b;--series-other:#667085}
+.donut-layout{display:grid;grid-template-columns:170px minmax(0,1fr);align-items:center;gap:18px}
+.donut{width:170px;height:170px}
+.donut circle{cursor:pointer;transition:stroke-width .15s}
+.donut circle:hover{stroke-width:26}
+.donut text{text-anchor:middle;fill:var(--ink)}
+.donut-total{font-size:22px;font-weight:800}
+.donut-caption{font-size:9px;fill:var(--muted)!important}
+.legend-row{display:grid;width:100%;grid-template-columns:12px minmax(0,1fr) auto 38px;align-items:center;gap:8px;padding:7px 6px;border:0;border-radius:8px;background:none;color:var(--ink);font:13px inherit;font-family:inherit;text-align:left;cursor:pointer}
+.legend-row:hover,.legend-row:focus-visible,.column:hover,.column:focus-visible{background:var(--accent2)}
+.legend-row i{width:12px;height:12px;border-radius:3px}
+.legend-row small{text-align:right;color:var(--muted)}
+.columns{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.column{display:flex;flex-direction:column;align-items:stretch;gap:6px;padding:6px 4px;border:0;border-radius:8px;background:none;color:var(--ink);font-family:inherit;cursor:pointer}
+.column-plot{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:4px;height:170px;border-bottom:1px solid var(--line);font-size:13px}
+.column-plot i{display:block;width:34px;max-height:calc(100% - 22px);border-radius:4px 4px 0 0;background:var(--accent)}
+.column-label,.axis-note{text-align:center;font-size:12px;color:var(--muted)}
+.axis-note{margin:4px 0 0}
+@media(max-width:600px){.donut-layout{grid-template-columns:1fr;justify-items:center}}
+.chart-tip{position:fixed;z-index:2100;display:grid;gap:3px;max-width:260px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);box-shadow:0 10px 30px #10182838;font-size:12px;pointer-events:none}
+.chart-tip.hidden{display:none}
+@media(max-width:600px){.tiles{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.bar-row{grid-template-columns:minmax(0,130px) minmax(0,1fr) 30px}}
+.insights-info{margin:0;padding:12px 14px;border-radius:12px;background:var(--accent2);font-size:13px;line-height:1.6}
+/* Above the AI Advisor popup, so the popup can stay open. */
+#insights{z-index:65}

@@ -1,0 +1,140 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Initiative details · Healthcare Intelligence</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="header.css">
+  <style>
+    .cross-note{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin:0;padding:11px 16px;border-radius:12px;background:var(--accent2);font-weight:700}
+    .cross-note a{color:var(--accent);margin-left:auto}
+    .cross-note.hidden{display:none}
+    .detail-page{background:linear-gradient(180deg,#e6e3ff 0,#ebeefb 420px,#e8f0f8 100%) fixed}
+    .detail-page .detail-main{display:grid;gap:26px;max-width:1720px;padding:28px max(4vw,24px) 40px}
+    .detail-page .band-top{display:grid;gap:16px}
+    .detail-page .detail-heading,.detail-page .dashboard-status{margin:0}
+    .detail-page .dashboard-status:empty{display:none}
+    .detail-page .back-link{display:inline-block;margin-bottom:0}
+    .detail-page .detail-filters{margin:0}
+    .detail-page .pill{background:#fff}
+    .detail-page .back-link,.detail-page .detail-heading .eyebrow{color:#2f2b7a}
+    body.dark.detail-page .back-link,body.dark.detail-page .detail-heading .eyebrow{color:#aeb2f0}
+    .executive-summary-modal #downloadSummary{position:absolute;top:22px;right:66px;margin:0;z-index:2}
+    .executive-summary-modal #downloadSummary.hidden{display:none}
+    .executive-summary-modal h2{margin-right:190px}
+    .executive-summary-modal .close{top:20px;right:22px}
+    .detail-page .excel-table th{background:#2f2b7a;color:#fff;border-right-color:#4a46a0;border-bottom:0}
+    .detail-page .excel-table th .table-sort{color:#cfcaff;opacity:.9}
+    .detail-page .excel-table th .table-sort:hover,.detail-page .excel-table th .table-sort.active{color:#fff}
+    .detail-page .excel-table th.row-number{color:#cfcaff}
+    body.dark .detail-page .excel-table th,body.dark.detail-page .excel-table th{background:#3a3590}
+    body.dark.detail-page{background:#0d1117}
+    @media(max-width:700px){.executive-summary-modal #downloadSummary{position:static;display:inline-flex;margin:0 0 12px}.executive-summary-modal h2{margin-right:42px}}
+  </style>
+</head>
+<body class="detail-page">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Healthcare Intelligence overview">
+      <span class="mark">C</span>
+      <div><b>HEALTHCARE INTELLIGENCE</b><small>Healthcare AI, in context</small></div>
+    </a>
+    <nav class="actions" aria-label="Main navigation">
+      <a class="header-link" href="index.html">Overview</a>
+      <a class="header-cta current" href="initiatives.html" aria-current="page">AI initiatives <span aria-hidden="true">→</span></a>
+      <a class="header-link" href="click-here.html">AI Advisor</a>
+      <button id="theme" type="button" aria-label="Toggle dark mode">☼</button>
+      <button class="source" data-source="jev" type="button">JEV results</button>
+      <button class="source" data-source="qwen" type="button">Qwen results</button>
+    </nav>
+  </header>
+  <main class="detail-main">
+    <div class="band-top">
+    <a id="backLink" class="back-link" href="index.html">← Back to dashboard</a>
+    <section class="detail-heading">
+      <div>
+        <span id="detailKind" class="eyebrow">INITIATIVE DETAILS</span>
+        <h1 id="detailTitle">Loading…</h1>
+        <p id="detailDescription">Loading company initiatives and evidence.</p>
+      </div>
+      <span id="resultCount" class="pill">0 rows</span>
+    </section>
+    <p id="crossNote" class="cross-note hidden" role="status"></p>
+    <p id="dataCacheStatus" class="dashboard-status" role="status" aria-live="polite"></p>
+    <section class="detail-filters" aria-label="Filter initiatives">
+      <div class="detail-filter-controls">
+        <label>Score
+          <select id="scoreFilter"><option value="">All scores</option></select>
+        </label>
+        <label>Implementation stage
+          <select id="stageFilter"><option value="">All stages</option></select>
+        </label>
+        <button id="clearDetailFilters" class="ghost" type="button">Clear filters</button>
+      </div>
+      <aside class="executive-summary" aria-label="Executive summary">
+        <div>
+          <span class="eyebrow">EXECUTIVE SUMMARY</span>
+          <p>Generate an AI summary for this view.</p>
+          <p id="summaryStatus" class="summary-status" role="status" aria-live="polite"></p>
+        </div>
+        <button id="generateExecutiveSummary" class="summary-download" type="button">Generate summary</button>
+      </aside>
+    </section>
+    </div>
+    <div class="band-table">
+    <section class="table-card">
+      <div id="detailLoading" class="table-message hidden" role="status" aria-live="polite"></div>
+      <div id="loadError" class="table-message hidden" role="status"></div>
+      <div class="table-scroll">
+        <table class="excel-table">
+          <thead>
+            <tr>
+              <th class="row-number">#</th>
+              <th id="companyHeading">Company</th>
+              <th>Initiative</th>
+              <th>Score <button class="table-sort" type="button" data-sort-key="score" aria-label="Sort by score" title="Sort by score">↕</button></th>
+              <th>Implementation stage <button class="table-sort" type="button" data-sort-key="stage" aria-label="Sort by implementation stage" title="Sort by implementation stage">↕</button></th>
+              <th>AI explanation</th>
+              <th>Source chunk</th>
+            </tr>
+          </thead>
+          <tbody id="detailRows"></tbody>
+        </table>
+      </div>
+    </section>
+    </div>
+  </main>
+  <div id="evidenceModal" class="evidence-modal hidden" role="dialog" aria-modal="true" aria-labelledby="evidenceTitle">
+    <article class="evidence-card">
+      <button id="closeEvidence" class="close" type="button" aria-label="Close evidence">×</button>
+      <span class="eyebrow">SOURCE EVIDENCE</span>
+      <h2 id="evidenceTitle">Initiative evidence</h2>
+      <div id="evidenceMeta" class="evidence-meta"></div>
+      <p id="evidenceLoadingStatus" class="dashboard-status hidden" role="status" aria-live="polite"></p>
+      <p id="evidenceError" class="dashboard-status error hidden" role="status"></p>
+      <div id="aiExplanationWrap" class="explanation-wrap hidden">
+        <h3>AI explanation</h3>
+        <p id="aiExplanation"></p>
+      </div>
+      <h3>Original source chunk</h3>
+      <pre id="evidenceChunk" class="chunk-text"></pre>
+      <div id="evidenceRationaleWrap" class="rationale-wrap hidden">
+        <h3>AI rationale</h3>
+        <p id="evidenceRationale"></p>
+      </div>
+    </article>
+  </div>
+  <div id="summaryModal" class="evidence-modal hidden" role="dialog" aria-modal="true" aria-labelledby="summaryTitle">
+    <article class="evidence-card executive-summary-modal">
+      <button id="closeSummary" class="close" type="button" aria-label="Close executive summary">×</button>
+      <a id="downloadSummary" class="summary-download hidden" download="company-executive-summary.pdf">Download PDF</a>
+      <span class="eyebrow">EXECUTIVE SUMMARY</span>
+      <h2 id="summaryTitle">Dashboard summary</h2>
+      <p id="summaryMeta" class="evidence-meta"></p>
+      <div id="summaryText" class="summary-text"></div>
+    </article>
+  </div>
+  <script src="detail.js"></script>
+  <script src="advisor-launcher.js"></script>
+</body>
+</html>

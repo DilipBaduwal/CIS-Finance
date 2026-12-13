@@ -68,14 +68,28 @@ async function openEvidence(record) {
 function renderSummary() {
   $('pitchHeadline').textContent = pitch?.headline || 'The AI that companies your size are putting to work';
   $('pitchSituation').textContent = pitch?.situation || '';
+  const companies = analysis.active_peer_count;
+  const useCases = analysis.initiative_count;
+  const live = analysis.initiatives.filter(item => item.stage === 'implemented').length;
   const stats = [
-    [analysis.active_peer_count, 'companies up to your size using AI'],
-    [analysis.initiative_count, 'real use cases to learn from'],
-    [analysis.initiatives.filter(item => item.stage === 'implemented').length, 'already in day-to-day operation']
+    [companies, 'companies up to your size using AI',
+      `There ${companies === 1 ? 'is' : 'are'} ${companiesLabel(companies)} with revenue up to ${crore(Math.round(analysis.ceiling))} using AI.`],
+    [useCases, 'real use cases to learn from',
+      `${companies === 1 ? 'This company reports' : `These ${companies} companies report`} ${useCases} AI ${useCases === 1 ? 'initiative' : 'initiatives'} you can learn from.`],
+    [live, 'already in day-to-day operation',
+      `${live} of those ${useCases} AI initiatives ${live === 1 ? 'is' : 'are'} already in day-to-day use.`]
   ];
-  $('stats').replaceChildren(...stats.map(([value, label]) => {
-    const stat = make('div');
-    stat.append(make('strong', '', value), make('span', '', label));
+  $('stats').replaceChildren(...stats.map(([value, label, meaning], index) => {
+    const stat = make('div', 'stat');
+    const tip = make('p', 'tip', meaning);
+    tip.id = `statHelp${index}`;
+    tip.setAttribute('role', 'tooltip');
+    // Opens on hover, keyboard focus or tap; Esc closes it.
+    const help = button('help', '?', () => help.focus());
+    help.setAttribute('aria-label', `What does "${label}" mean?`);
+    help.setAttribute('aria-describedby', tip.id);
+    help.onkeydown = event => { if (event.key === 'Escape') help.blur(); };
+    stat.append(make('strong', '', value), help, tip, make('span', '', label));
     return stat;
   }));
   $('peerNote').textContent = analysis.known
@@ -213,12 +227,12 @@ function renderOwn() {
   if (!known) return;
   document.querySelector('.verdict').after($('ownSection'));
   $('ownKicker').textContent = `FROM THE ${known.report.toUpperCase()}`;
-  $('ownTitle').textContent = `${known.name}: your AI today`;
+  $('ownTitle').textContent = known.name;
   const tiles = [
-    [known.initiative_count, 'AI initiatives in your report'],
-    [known.stages.implemented, 'in day-to-day operation'],
+    [known.initiative_count, 'AI initiatives'],
+    [known.stages.implemented, 'AI initiatives implemented'],
     [known.stages.pilot + known.stages.planned, 'pilot or planned'],
-    [known.average_score === null ? '—' : known.average_score, 'average score out of 5']
+    [known.average_score === null ? '—' : known.average_score, 'avg AI initiatives score out of 5']
   ];
   $('ownStats').replaceChildren(...tiles.map(([value, label]) => {
     const stat = make('div');

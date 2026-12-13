@@ -1,7 +1,7 @@
 (function () {
   const style = document.createElement('style');
   style.textContent = `
-.adv-fab{position:fixed;right:20px;bottom:20px;z-index:60;display:flex;align-items:center;gap:9px;border:0;border-radius:999px;padding:12px 18px 12px 12px;background:#6d5dfc;color:#fff;font:700 14px Inter,ui-sans-serif,system-ui,sans-serif;cursor:pointer;box-shadow:0 12px 28px #6d5dfc55}
+.adv-fab{position:fixed;right:20px;bottom:20px;z-index:60;display:flex;align-items:center;gap:9px;border:0;border-radius:999px;padding:12px 18px 12px 12px;background:#6d5dfc;color:#fff;font:700 14px Inter,ui-sans-serif,system-ui,sans-serif;cursor:pointer;text-decoration:none;box-shadow:0 12px 28px #6d5dfc55}
 .adv-fab:hover{background:#5b4be6}
 .adv-fab .adv-dot{width:28px;height:28px;border-radius:50%;background:#fff;color:#6d5dfc;display:grid;place-items:center;font-weight:800;font-size:12px}
 .adv-pop{position:fixed;right:20px;bottom:78px;z-index:60;width:min(320px,calc(100vw - 40px));background:#fff;color:#101828;border:1px solid #e4e7ec;border-radius:16px;padding:18px;box-shadow:0 18px 44px #10182826;font:14px/1.5 Inter,ui-sans-serif,system-ui,sans-serif}
@@ -23,18 +23,13 @@
     '<b>Get personalised AI for your needs</b>' +
     '<p>Tell us your company and revenue. We\'ll show what similar healthcare companies are doing with AI and where to start.</p>' +
     '<a href="click-here.html">Open AI Advisor →</a>';
-  const fab = document.createElement('button');
+  // The floating button goes straight to the AI Advisor page.
+  const fab = document.createElement('a');
   fab.className = 'adv-fab';
-  fab.type = 'button';
-  fab.setAttribute('aria-expanded', 'false');
+  fab.href = 'click-here.html';
   fab.innerHTML = '<span class="adv-dot">AI</span>AI Advisor';
-  const toggle = open => {
-    pop.hidden = !open;
-    fab.setAttribute('aria-expanded', String(open));
-  };
-  fab.addEventListener('click', () => toggle(pop.hidden));
-  pop.querySelector('.adv-x').addEventListener('click', () => toggle(false));
+  pop.querySelector('.adv-x').addEventListener('click', () => { pop.hidden = true; });
   document.body.append(pop, fab);
   // Open on every page load and refresh. Closing it only hides it until the next load.
-  toggle(true);
+  pop.hidden = false;
 })();

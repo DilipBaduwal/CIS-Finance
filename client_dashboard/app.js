@@ -1,6 +1,9 @@
 let source = new URLSearchParams(location.search).get('source') === 'qwen' ? 'qwen' : 'jev';
 let data = [];
 let financialRange = null;
+// What the two lists are showing now; the chart buttons read these.
+let visibleCompanyItems = [];
+let visibleInitiativeItems = [];
 let searchQuery = '';
 const sortState = {
   companies: { key: 'count', direction: 'desc' },
@@ -276,6 +279,7 @@ function render() {
       rows: query && !nameMatches ? matchingInitiatives : company.rows
     };
   });
+  visibleCompanyItems = companyItems;
   const companyCards = sortItems(companyItems, 'companies').map(({ name, company, rows: displayedRows }) => {
     const item = document.createElement('button');
     item.type = 'button';
@@ -358,6 +362,8 @@ function render() {
     initiativeCards.push(empty);
   }
   $('initiatives').replaceChildren(...initiativeCards);
+  visibleInitiativeItems = initiativeItems;
+  document.dispatchEvent(new Event('listschanged'));
   document.querySelectorAll('.sort-arrow').forEach(button => {
     const current = sortState[button.dataset.list];
     const active = current.key === button.dataset.key;
@@ -392,8 +398,8 @@ function applyFinancialRange() {
   load();
 }
 
-function openDetail(kind, value) {
-  const query = new URLSearchParams({ kind, value, source });
+function openDetail(kind, value, picked = {}) {
+  const query = new URLSearchParams({ kind, value, source, ...picked });
   categoricalFilters.forEach(id => {
     if ($(id).value) query.set(id, $(id).value);
   });

@@ -383,7 +383,7 @@ def _overview(analysis, priorities):
                 f"\u2013 natural next steps that build on this foundation."
             )
         return {
-            'headline': f"{known['name']}: your AI today and the best next moves",
+            'headline': known['name'],
             'situation': situation,
             'closing': 'Pick one next step, train a small team on it and start with a focused pilot. '
                        'Ask me below how to begin.',

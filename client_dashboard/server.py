@@ -478,13 +478,36 @@ def _summary_pdf(summary, source, company_count, initiative_count, generated_at,
     pdf.extend(f'trailer\n<< /Size {len(objects) + 1} /Root 1 0 R >>\nstartxref\n{xref_offset}\n%%EOF\n'.encode('ascii'))
     return bytes(pdf)
 
+# What was picked in a chart before opening a details page ("|" separates choices).
+CROSS_FILTERS = ('area', 'stage', 'score')
+
+def _matches_cross_filters(row, filters):
+    topic = (row.get('merged_topic') or '').strip()
+    if filters.get('area'):
+        areas = filters['area'].split('|')
+        if initiative_group(topic) not in areas and topic not in areas:
+            return False
+    if filters.get('stage'):
+        status = str(row.get('status') or '').strip().lower()
+        stage = next((name for name in ('implemented', 'pilot', 'planned') if name in status), 'other')
+        if stage not in filters['stage'].split('|'):
+            return False
+    if filters.get('score'):
+        try:
+            score = str(round(float(row.get('merged_score'))))
+        except (TypeError, ValueError, OverflowError):
+            return False
+        if score not in filters['score'].split('|'):
+            return False
+    return True
+
 def _summary_filters(filters):
     if not isinstance(filters, dict):
         raise ValueError('Summary filters must be an object')
     allowed = {
         'industry', 'category', 'product', 'income_min', 'income_max',
         'avg_income_min', 'avg_income_max', 'profit_min', 'profit_max',
-        'avg_profit_min', 'avg_profit_max'
+        'avg_profit_min', 'avg_profit_max', *CROSS_FILTERS
     }
     if set(filters) - allowed:
         raise ValueError('Summary request contains unsupported filters')
@@ -493,8 +516,8 @@ def _summary_filters(filters):
     for key, value in filters.items():
         if value is None or value == '':
             continue
-        if key in {'industry', 'category', 'product'}:
-            if not isinstance(value, str) or len(value) > 200:
+        if key in {'industry', 'category', 'product', *CROSS_FILTERS}:
+            if not isinstance(value, str) or len(value) > (600 if key == 'area' else 200):
                 raise ValueError(f'Invalid {key} summary filter')
             normalized[key] = value
             continue
@@ -535,6 +558,12 @@ def _summary_context(source, filters, scope=None):
     initiative_count = 0
     score_total = 0.0
     scored_count = 0
+
+    if any(filters.get(key) for key in CROSS_FILTERS):
+        filtered_rows = [
+            row for row in filtered_rows
+            if (row.get('merged_topic') or '').strip() and _matches_cross_filters(row, filters)
+        ]
 
     for row in filtered_rows:
         if row.get('is_master_company'):
@@ -1424,7 +1453,7 @@ class Handler(BaseHTTPRequestHandler):
                 self.send_error(404)
                 return
             data=path.read_bytes()
-            content_type={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.pdf':'application/pdf'}.get(path.suffix,'application/octet-stream')
+            content_type={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.pdf':'application/pdf','.png':'image/png'}.get(path.suffix,'application/octet-stream')
             self.send_response(200); self.send_header('Content-Type',content_type); self.send_header('Cache-Control','no-store'); self.send_header('Content-Length',str(len(data))); self.end_headers(); self.wfile.write(data)
     def do_POST(self):
         u=urllib.parse.urlparse(self.path)

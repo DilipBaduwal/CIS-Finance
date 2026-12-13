@@ -9,6 +9,34 @@ const value = params.get('value') || '';
 const source = params.get('source') === 'qwen' ? 'qwen' : 'jev';
 $('backLink').href = `initiatives.html?source=${source}`;
 let allRows = [];
+// What was picked in a chart before opening this page: area, stage and/or score ("|" separates choices).
+const CROSS_KEYS = ['area', 'stage', 'score'];
+const STAGE_NAMES = { implemented: 'In operation', pilot: 'Pilot', planned: 'Planned', other: 'Stage not specified' };
+const cross = Object.fromEntries(CROSS_KEYS.filter(key => params.get(key)).map(key => [key, params.get(key).split('|')]));
+const stageOf = row => {
+  const stage = String(row.status || '').trim().toLowerCase();
+  return ['implemented', 'pilot', 'planned'].find(name => stage.includes(name)) || 'other';
+};
+const matchesCross = row =>
+  (!cross.area || cross.area.includes(row.initiative_group) || cross.area.includes(row.merged_topic)) &&
+  (!cross.stage || cross.stage.includes(stageOf(row))) &&
+  (!cross.score || cross.score.includes(String(Math.round(Number(row.merged_score)))));
+
+function showCross(total) {
+  if (!Object.keys(cross).length) return;
+  const picked = [
+    ...(cross.area || []),
+    ...(cross.stage || []).map(stage => STAGE_NAMES[stage] || stage),
+    ...(cross.score || []).map(score => `AI score ${score}`)
+  ];
+  const all = new URLSearchParams(params);
+  CROSS_KEYS.forEach(key => all.delete(key));
+  const link = document.createElement('a');
+  link.href = `detail.html?${all}`;
+  link.textContent = `Show all ${total} initiatives`;
+  $('crossNote').replaceChildren(`Showing only: ${picked.join(' · ')}`, link);
+  $('crossNote').classList.remove('hidden');
+}
 let detailSort = { key: null, direction: 'asc' };
 
 function setLoading(element, message, loading) {
@@ -225,7 +253,8 @@ async function loadDetails() {
     String(left.company_name || '').localeCompare(String(right.company_name || '')) ||
     String(left.merged_topic || '').localeCompare(String(right.merged_topic || ''))
   );
-  allRows = matches;
+  allRows = matches.filter(matchesCross);
+  showCross(matches.length);
   populateFilters(allRows);
   render();
 }

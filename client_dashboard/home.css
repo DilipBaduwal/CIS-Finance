@@ -156,3 +156,45 @@ body.dark .landing-hero,body.dark .overview-section,body.dark .analysis-section{
 .landing-copy{max-width:760px}
 .landing-copy h1{max-width:760px}
 .node-care{right:3%}
+
+/* AI illustration moved 15% to the right. The Care card and caption move inwards so they stay on screen. */
+@media(min-width:1001px){body{overflow-x:clip}.hero-art{transform:translateX(15%)}.node-care{right:9%}.art-label{right:12%}}
+
+/* Each number card opens its explanation and charts on hover. */
+.stat-card[data-insight]{cursor:pointer;transition:transform .15s,box-shadow .15s}
+.stat-card[data-insight]:hover,.stat-card[data-insight]:focus-visible{transform:translateY(-3px);box-shadow:0 14px 30px #6d5dfc30}
+/* Above the AI Advisor popup, so the popup can stay open. */
+#insights{z-index:65;width:min(540px,calc(100vw - 24px))}
+#insights .insights-bar{padding:14px 0 10px}
+#insights .insights-info{padding:10px 14px}
+#insights .chart-tabs{margin:12px 0 4px;padding-bottom:8px}
+#insights .donut-layout{grid-template-columns:150px minmax(0,1fr)}
+#insights .donut{width:150px;height:150px}
+@media(max-width:600px){#insights .donut-layout{grid-template-columns:1fr}}
+
+/* "AI healthcare in diagrams". */
+.diagram-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:14px}
+.diagram-card{padding:20px 22px;border:1px solid var(--line);border-radius:16px;background:var(--card);box-shadow:0 8px 24px #10182808;min-width:0}
+.diagram-card h3{margin:0 0 8px;font-size:17px}
+.diagram-wide{grid-column:1/-1}
+.flow{display:flex;align-items:stretch;gap:10px;margin-top:12px}
+.flow-step{flex:1;display:flex;flex-direction:column;justify-content:center;gap:4px;padding:16px;border-radius:14px;background:var(--accent2);text-align:center}
+.flow-step strong{font-size:30px;line-height:1.1;color:var(--accent)}
+.flow-step span{font-size:12px;color:var(--muted)}
+.flow-step:last-child{background:var(--accent)}
+.flow-step:last-child strong,.flow-step:last-child span{color:#fff}
+.flow-arrow{align-self:center;color:var(--accent);font-size:22px;font-weight:800}
+.flow-note{margin:12px 0 0;text-align:center;font-size:12px;color:var(--muted)}
+@media(max-width:900px){.diagram-grid{grid-template-columns:minmax(0,1fr)}.flow{flex-direction:column}.flow-arrow{transform:rotate(90deg)}}
+.combo-scroll{overflow-x:auto}
+.combo{display:block;max-width:none;font-size:12px;fill:var(--ink)}
+.combo-title{font-weight:700;text-anchor:middle}
+.combo-axis{stroke:var(--muted)}
+.combo-grid{stroke:var(--line)}
+.combo-tick{text-anchor:end;fill:var(--muted)}
+.combo-name{text-anchor:end;font-size:11px;fill:var(--muted)}
+.combo-value{text-anchor:middle;font-weight:700;font-size:11px}
+.combo-line{fill:none;stroke:var(--series-2);stroke-width:2}
+.combo-dot{fill:var(--series-2);stroke:var(--card);stroke-width:2}
+.combo-hit{fill:var(--accent);fill-opacity:0;cursor:pointer;outline:none}
+.combo-hit:hover,.combo-hit:focus-visible{fill-opacity:.08}
