@@ -275,7 +275,8 @@ async function loadPitch() {
 
 async function analyse() {
   const current = ++version;
-  $('submitButton').disabled = true;
+  searching = true;
+  syncSubmit();
   $('askButton').disabled = false;
   $('formStatus').classList.remove('error');
   $('formStatus').textContent = 'Looking at companies up to your size…';
@@ -288,10 +289,12 @@ async function analyse() {
     if (current !== version) return;
     $('formStatus').textContent = error.message;
     $('formStatus').classList.add('error');
-    $('submitButton').disabled = false;
+    searching = false;
+    syncSubmit();
     return;
   }
-  $('submitButton').disabled = false;
+  searching = false;
+  syncSubmit();
   if (!analysis.initiatives.length) {
     $('formStatus').textContent = 'We have no published examples at this revenue level yet. Try a higher figure.';
     return;
@@ -300,7 +303,13 @@ async function analyse() {
   pitch = null;
   pitchError = '';
   conversation = [];
-  selected = analysis.themes[0].theme;
+  const asked = wanted;
+  wanted = null;
+  const found = analysis.themes.some(theme => theme.theme === asked);
+  selected = found ? asked : analysis.themes[0].theme;
+  if (asked && !found) {
+    $('formStatus').textContent = `No published ${asked} examples up to this revenue yet, so the most used area is shown.`;
+  }
   filter = 'all';
   showAll = false;
   $('chat').replaceChildren(make('div', 'reply', analysis.known
@@ -313,7 +322,7 @@ async function analyse() {
   renderSuggestions(['What should we start with?', 'Give us a 90-day plan', 'What team do we need?']);
   $('intro').classList.add('hidden');
   $('results').classList.remove('hidden');
-  $('results').scrollIntoView({ behavior: 'smooth' });
+  (found ? $('panel') : $('results')).scrollIntoView({ behavior: 'smooth' });
   loadPitch();
 }
 
@@ -397,6 +406,21 @@ function knownCompany(name) {
   return near.length === 1 ? near[0] : null;
 }
 
+// The button stays faded until there is both a company name and a revenue, and while a search runs.
+let searching = false;
+// The area clicked under "What you can explore", opened once the results arrive.
+let wanted = null;
+const MIN_REVENUE = 10; // ₹ crore
+// A typed revenue must reach the minimum; a listed company keeps its own reported figure.
+function revenueAllowed(revenue) {
+  const listed = knownCompany($('companyName').value);
+  return revenue >= MIN_REVENUE || Boolean(listed && revenue > 0 && revenue === listed.revenue);
+}
+function syncSubmit() {
+  $('explore').classList.toggle('hidden', !$('companyName').value.trim());
+  $('submitButton').disabled = searching || !$('companyName').value.trim() || !revenueAllowed(Number($('revenue').value));
+}
+
 function noteKnown() {
   const match = knownCompany($('companyName').value);
   const status = $('formStatus');
@@ -404,11 +428,13 @@ function noteKnown() {
   if (!match) {
     if (status.dataset.known) status.textContent = '';
     delete status.dataset.known;
+    syncSubmit();
     return match;
   }
   if (!revenueTyped && match.revenue !== null) $('revenue').value = match.revenue;
   status.dataset.known = '1';
   status.textContent = `${match.name} is in our database. We will open its Annual report 2025-2026${match.revenue !== null ? ` (revenue ${crore(match.revenue)})` : ''}.`;
+  syncSubmit();
   return match;
 }
 
@@ -490,22 +516,42 @@ $('companyName').addEventListener('keydown', event => {
   }
 });
 $('companyName').addEventListener('change', noteKnown);
-$('revenue').addEventListener('input', () => { revenueTyped = $('revenue').value !== ''; });
+$('revenue').addEventListener('input', () => { revenueTyped = $('revenue').value !== ''; syncSubmit(); });
+$('revenue').addEventListener('change', () => {
+  const value = $('revenue').value;
+  if (value && !revenueAllowed(Number(value))) {
+    $('formStatus').textContent = `Annual revenue starts from ₹${MIN_REVENUE} crore.`;
+  }
+});
 $('consultForm').addEventListener('submit', event => {
   event.preventDefault();
   const name = $('companyName').value.trim();
   const match = knownCompany(name);
   let revenue = Number($('revenue').value);
   if (!$('revenue').value && match && match.revenue !== null) revenue = match.revenue;
-  if (!revenue || revenue <= 0) {
-    $('formStatus').textContent = 'Enter your annual revenue in ₹ crore.';
+  if (!name || !revenueAllowed(revenue)) {
+    $('formStatus').textContent = `Enter your annual revenue, ₹${MIN_REVENUE} crore or more.`;
     $('formStatus').classList.add('error');
     return;
   }
   client = { source, company: match ? match.name : name, revenue };
   analyse();
 });
+$('explore').addEventListener('click', event => {
+  const area = event.target.closest('button[data-theme]');
+  if (!area) return;
+  if (!(Number($('revenue').value) > 0)) {
+    $('formStatus').classList.remove('error');
+    $('formStatus').textContent = `Enter your annual revenue to explore ${area.dataset.theme}.`;
+    $('revenue').focus();
+    return;
+  }
+  wanted = area.dataset.theme;
+  $('consultForm').requestSubmit();
+});
 loadDirectory();
+// The browser may restore typed values when you come back to the page.
+window.addEventListener('pageshow', syncSubmit);
 $('askForm').addEventListener('submit', event => {
   event.preventDefault();
   const question = $('question').value.trim();

@@ -28,15 +28,15 @@
       <p class="kicker">AI ADVISOR</p>
       <h1>Find your next <em>AI Mantra</em></h1>
       <p class="lead">See what companies up to your size are doing with AI, then get a practical plan to do it yourself.</p>
-      <form id="consultForm" class="finder">
+      <form id="consultForm" class="finder" novalidate>
         <label class="field grow"><span>Company name</span>
           <input id="companyName" required maxlength="200" autocomplete="off" role="combobox" aria-autocomplete="list" aria-controls="suggest" placeholder="Max Hospital">
           <div id="suggest" class="suggest hidden" role="listbox"></div>
         </label>
         <label class="field"><span>Annual revenue (₹ crore)</span>
-          <input id="revenue" type="number" min="0.01" step="any" placeholder="500">
+          <input id="revenue" type="number" min="10" step="any" placeholder="500">
         </label>
-        <button id="submitButton" class="go" type="submit">Show my plan →</button>
+        <button id="submitButton" class="go" type="submit" disabled>Show my plan →</button>
       </form>
       <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
       <div id="tryRow" class="try-row"><span>Try one:</span></div>
@@ -51,10 +51,16 @@
       <article><span class="n">2</span><b>See what peers are doing</b><p>We compare you with every company up to your size (+10%) and rank the AI areas they use most, from their Annual report 2025-2026.</p></article>
       <article><span class="n">3</span><b>Get your plan</b><p>For each area: how it can help, where to start and how to train your team. Then ask the AI consultant anything.</p></article>
     </div>
-    <h2 class="intro-title">What you can explore</h2>
-    <div class="areas">
-      <span>Clinical care &amp; diagnostics</span><span>Drug discovery &amp; R&amp;D</span><span>Operations &amp; manufacturing</span>
-      <span>Digital AI adoption &amp; platforms</span><span>AI capability &amp; training</span><span>AI governance, risk &amp; security</span>
+    <div id="explore" class="hidden">
+      <h2 class="intro-title">What you can explore</h2>
+      <div class="areas">
+        <button type="button" data-theme="Clinical care &amp; diagnostics">Clinical care &amp; diagnostics</button>
+        <button type="button" data-theme="Drug discovery &amp; R&amp;D">Drug discovery &amp; R&amp;D</button>
+        <button type="button" data-theme="Operations &amp; manufacturing">Operations &amp; manufacturing</button>
+        <button type="button" data-theme="Digital AI adoption &amp; platforms">Digital AI adoption &amp; platforms</button>
+        <button type="button" data-theme="AI capability &amp; training">AI capability &amp; training</button>
+        <button type="button" data-theme="AI governance, risk &amp; security">AI governance, risk &amp; security</button>
+      </div>
     </div>
   </section>
 
