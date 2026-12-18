@@ -22,11 +22,11 @@
   pop.innerHTML = '<button class="adv-x" type="button" aria-label="Close">×</button>' +
     '<b>Get personalised AI for your needs</b>' +
     '<p>Tell us your company and revenue. We\'ll show what similar healthcare companies are doing with AI and where to start.</p>' +
-    '<a href="click-here.html">Open AI Advisor →</a>';
+    '<a href="AssistantAi.html">Open AI Advisor →</a>';
   // The floating button goes straight to the AI Advisor page.
   const fab = document.createElement('a');
   fab.className = 'adv-fab';
-  fab.href = 'click-here.html';
+  fab.href = 'AssistantAi.html';
   fab.innerHTML = '<span class="adv-dot">AI</span>AI Advisor';
   pop.querySelector('.adv-x').addEventListener('click', () => { pop.hidden = true; });
   document.body.append(pop, fab);

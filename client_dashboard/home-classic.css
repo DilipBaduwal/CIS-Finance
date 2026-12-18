@@ -1,5 +1,6 @@
 .home-main{max-width:1440px;padding-top:24px;padding-bottom:24px}
 .home-brand{text-decoration:none;color:inherit}
+.home-brand .brand-logo{display:block;width:auto;height:46px;max-width:72px;object-fit:contain;padding:3px 4px;border-radius:8px;background:#fff}
 .header-link.current{color:var(--accent);background:var(--accent2)}
 .header-cta{display:inline-flex;align-items:center;gap:8px;padding:10px 15px;border-radius:9px;background:var(--accent);color:#fff;font-size:13px;font-weight:750;text-decoration:none}
 .header-cta:hover,.primary-link:hover{filter:brightness(.96);transform:translateY(-1px)}
